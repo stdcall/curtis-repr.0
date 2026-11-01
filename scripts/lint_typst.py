@@ -1189,8 +1189,9 @@ def lint(root=ROOT):
                              'message': f'Missing {cmd[0]}; install with '
                                         'brew install tinymist typstyle'})
             continue
+        # Full-book analysis can spill to swap on memory-limited runners.
         checked = subprocess.run(cmd, cwd=root, env=tool_env(root),
-                                 capture_output=True, text=True, timeout=300)
+                                 capture_output=True, text=True, timeout=900)
         output = checked.stdout + checked.stderr
         upstream.append({'command': cmd, 'exit_code': checked.returncode,
                          'diagnostics': output,
