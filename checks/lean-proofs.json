@@ -1,0 +1,24 @@
+[
+  {
+    "file": "checks/lean/CurtisReiner/Dihedral.lean",
+    "declarations": [
+      "CurtisReiner.Dihedral.split_when_two_ne_zero",
+      "CurtisReiner.Dihedral.targets_coincide_in_characteristic_two",
+      "CurtisReiner.Dihedral.matrices_distinct_in_characteristic_two",
+      "CurtisReiner.Dihedral.no_simultaneous_split_in_characteristic_two"
+    ],
+    "book": "Section 9, Example 3: an explicit simultaneous change of basis splits the displayed four-dimensional dihedral representation when 2 is nonzero. The matrices S and W are proved to be mutual inverses. Over the field with two elements, the two proposed target matrices coincide, while the two original matrices are distinct, so no simultaneous conjugation can give those targets.",
+    "limitations": "The declarations concern exactly the displayed generator matrices. They do not formalize the dihedral group presentation, the construction of all its representations, or the corresponding obstruction over every field of characteristic two. The counterexample is over ZMod 2; the splitting identity is over an arbitrary field in which 2 is nonzero.",
+    "passages": ["exm:dihedral-square-representations"]
+  },
+  {
+    "file": "checks/lean/CurtisReiner/CompletionDiagonal.lean",
+    "declarations": [
+      "CurtisReiner.CompletionDiagonal.cauchy_of_vanishing_error",
+      "CurtisReiner.CompletionDiagonal.same_limit_of_vanishing_error"
+    ],
+    "book": "Section 19, the completeness argument following the definition of a complete valued field: if a diagonal sequence approximates a Cauchy sequence with an error tending to zero, then the diagonal is Cauchy. Two sequences separated by such a vanishing error have the same limit whenever one converges. The hypotheses apply after selecting the representatives with error less than 1/n.",
+    "limitations": "Only the metric estimates are formalized, in an arbitrary pseudometric space. Choosing representatives, constructing the field of Cauchy classes, extending its valuation, and identifying the original field with its image are outside these declarations. The vanishing error bound is an explicit hypothesis.",
+    "passages": ["sec:valuations-p-adic-numbers", "def:complete-valued-field"]
+  }
+]

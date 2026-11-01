@@ -1,0 +1,2754 @@
+{
+  "entries": [
+    {
+      "printed_page": "xiii",
+      "section": "Notation",
+      "place": "Normalizer",
+      "original": "normalizer H",
+      "corrected": "normalizer of H",
+      "reason": "The preposition is missing.",
+      "verified_by": "The entry and Definition 3.9.",
+      "id": "C001"
+    },
+    {
+      "printed_page": "2",
+      "section": "Chapter I, §1",
+      "place": "Rotation orbits",
+      "original": "the concentric circles about the origin",
+      "corrected": "the concentric circles of positive radius about the origin, together with the origin itself",
+      "reason": "Every rotation fixes zero. For a nonzero point its orbit consists of all points with the same absolute value.",
+      "verified_by": "Direct proof from the rotation action on the complex plane.",
+      "id": "C002"
+    },
+    {
+      "printed_page": "2",
+      "section": "Chapter I, §1",
+      "place": "Proof of (1.1)",
+      "original": "Let $X_1, dots.c, X_m$ be the distinct orbits of $[sigma]$. (We must agree to set $pi_i=1$ if $X_i$ consists of a single element, and still refer to $pi_i$ as a cycle.)",
+      "corrected": "Let $X_1, dots.c, X_m$ be the distinct non-trivial orbits of $[sigma]$. The parenthetical convention about one-element orbits is omitted.",
+      "reason": "Only the nontrivial orbits define cycles under the given definition. Including fixed points also invalidates the later equality of the numbers of cycles.",
+      "verified_by": "Disjoint nontrivial orbits partition the support; the remaining points are fixed. For the original wording, the transposition (12) on three points is a counterexample.",
+      "id": "C003"
+    },
+    {
+      "printed_page": "3",
+      "section": "Chapter I, §1",
+      "place": "Uniqueness in the proof of (1.1)",
+      "original": "Then the $lr({X'_i})$ give the orbits of $sigma$;",
+      "corrected": "Then the $lr({X'_i})$ give the non-trivial orbits of $sigma$;",
+      "reason": "The supports of the nonidentity cycles exclude the fixed points.",
+      "verified_by": "The support argument in the preceding correction.",
+      "id": "C004"
+    },
+    {
+      "printed_page": "10",
+      "section": "Chapter I, §3",
+      "place": "After Definition (3.9)",
+      "original": "This concept of conjugates does not arise from orbits",
+      "corrected": "This concept of conjugates does not arise from orbits in $G$",
+      "reason": "Conjugate subgroups are an orbit in the set of subgroups, although they are not an orbit in the underlying set of elements of $G$.",
+      "verified_by": "The conjugation action on the set of subgroups.",
+      "id": "C005"
+    },
+    {
+      "printed_page": "12",
+      "section": "Chapter I, §4",
+      "place": "Theorem (4.2)(ii)",
+      "original": "prime power order $a_i$, $a_i>0$",
+      "corrected": "prime power order $p_i^(a_i)$, $a_i>0$",
+      "reason": "The integer $a_i$ is the exponent, not the order. The following line of the theorem gives the same powers.",
+      "verified_by": "The cyclic group of order eight has exponent parameter three, not order three.",
+      "id": "C006"
+    },
+    {
+      "printed_page": "12",
+      "section": "Chapter I, §4",
+      "place": "Lemma (4.4)",
+      "original": "Conversely, any cyclic group is so expressible.",
+      "corrected": "Conversely, any finite cyclic group is so expressible.",
+      "reason": "A finite product of finite groups cannot be an infinite cyclic group.",
+      "verified_by": "Finiteness of the displayed product; prime factorization of a finite cyclic group order.",
+      "id": "C007"
+    },
+    {
+      "printed_page": "12",
+      "section": "Chapter I, §4",
+      "place": "Proof of (4.4)",
+      "original": "if $x$ and $y$ commute, the order of $x y$ is the L. C. M.",
+      "corrected": "if $x$ and $y$ commute and have relatively prime orders, the order of $x y$ is the L. C. M.",
+      "reason": "Commutativity alone is insufficient: taking $x=y$ of order two gives $x y=1$. The relatively prime orders needed here are powers of distinct primes.",
+      "verified_by": "If commuting elements have coprime orders m,n, their cyclic subgroups intersect trivially; (xy)^k=1 therefore implies both m and n divide k. Conversely (xy)^(mn)=1.",
+      "id": "C008"
+    },
+    {
+      "printed_page": "16",
+      "section": "Chapter I, §5",
+      "place": "After the proof of (5.11)",
+      "original": "This example also show that",
+      "corrected": "This example also shows that",
+      "reason": "Subject and verb must agree.",
+      "verified_by": "Grammar.",
+      "id": "C009"
+    },
+    {
+      "printed_page": "17",
+      "section": "Chapter I, §6",
+      "place": "Opening paragraph",
+      "original": "Sylow’s remarkable theorem, proved in 1873",
+      "corrected": "Sylow’s remarkable theorem, published in 1872",
+      "reason": "The article containing the proofs was published in December 1872.",
+      "verified_by": "Publisher: https://link.springer.com/article/10.1007/BF01442913, Math. Ann. 5 (1872), 584–594.",
+      "id": "C010"
+    },
+    {
+      "printed_page": "17",
+      "section": "Chapter I, §6",
+      "place": "Definition (6.2)",
+      "original": "$P$ is a $p$-group such that $p ∤ [G:P]$",
+      "corrected": "$P$ has order a power of $p$ and $p ∤ [G:P]$",
+      "reason": "Definition (3.5) requires a positive exponent. Here the exponent zero is needed when $p$ does not divide the group order.",
+      "verified_by": "For G cyclic of order two and p=3 the Sylow subgroup is the identity subgroup.",
+      "id": "C011"
+    },
+    {
+      "printed_page": "19",
+      "section": "Chapter I, §6",
+      "place": "After the proof of (6.10)",
+      "original": "the direct product its $p$-Sylow subgroups",
+      "corrected": "the direct product of its $p$-Sylow subgroups",
+      "reason": "The preposition is missing.",
+      "verified_by": "Grammar.",
+      "id": "C012"
+    },
+    {
+      "printed_page": "20",
+      "section": "Chapter I, §6",
+      "place": "Proposition (6.11)",
+      "original": "Then $H$ properly contained in its normalizer $N(H)$.",
+      "corrected": "Then $H$ is properly contained in its normalizer $N(H)$.",
+      "reason": "The verb is missing.",
+      "verified_by": "Grammar.",
+      "id": "C013"
+    },
+    {
+      "printed_page": "21",
+      "section": "Chapter I, §7",
+      "place": "Definition (7.1)",
+      "original": "the group of automorphism of $A$",
+      "corrected": "the group of automorphisms of $A$",
+      "reason": "The plural is required.",
+      "verified_by": "Grammar and Theorem (7.2).",
+      "id": "C014"
+    },
+    {
+      "printed_page": "23",
+      "section": "Chapter I, §7",
+      "place": "Geometric interpretation of the dihedral group",
+      "original": "Geometrically, $D_m$ arises as the group of symmetries of the $m$-sided regular polygon",
+      "corrected": "For $m>=3$, $D_m$ arises geometrically as the group of symmetries of the $m$-sided regular polygon",
+      "reason": "The preceding algebraic definition permits every positive integer. The usual polygon interpretation as permutations of its vertices applies for $m>=3$.",
+      "verified_by": "For m=2 there are only two permutations of the vertices, whereas D_2 has order four; m=1 fails similarly.",
+      "id": "C015"
+    },
+    {
+      "printed_page": "23",
+      "section": "Chapter I, §7",
+      "place": "Generalized quaternion groups",
+      "original": "For each positive integer $t$",
+      "corrected": "For each integer $t>=2$",
+      "reason": "At $t=1$ the presentation defines the cyclic group of order four, contrary to the subsequent statement that the smallest group in this family has order eight.",
+      "verified_by": "Eliminating x from the t=1 presentation gives x=y² and y⁴=1.",
+      "id": "C016"
+    },
+    {
+      "printed_page": "23",
+      "section": "Chapter I, §7",
+      "place": "Before the quaternion normal form",
+      "original": "Any element $w in Q$",
+      "corrected": "Any element $w in Q_t$",
+      "reason": "The parameter subscript is missing.",
+      "verified_by": "The immediately preceding definition and the following formulas.",
+      "id": "C017"
+    },
+    {
+      "printed_page": "24",
+      "section": "Chapter I, §7",
+      "place": "After Definition (7.4)",
+      "original": "a semi-direct product of $G$ and $H$",
+      "corrected": "a semi-direct product of $H$ and $G$",
+      "reason": "Definition (7.1) puts the normal factor first. Here that factor is the kernel $H$.",
+      "verified_by": "Apply Theorem (7.2) with A=H and B the image of the splitting map. S_3 with kernel C_3 and quotient C_2 also distinguishes the two orders.",
+      "id": "C018"
+    },
+    {
+      "printed_page": "24",
+      "section": "Chapter I, §7",
+      "place": "Theorem (7.5)",
+      "original": "a semi-direct product of $S$ and $H$",
+      "corrected": "a semi-direct product of $H$ and $S$",
+      "reason": "The given normal subgroup is $H$, and $S$ is its complement. Definition (7.1) requires this order.",
+      "verified_by": "The split extension S_3 with H=A_3 and a subgroup S of order two; S is not normal.",
+      "id": "C019"
+    },
+    {
+      "printed_page": "24",
+      "section": "Chapter I, §7",
+      "place": "Reference for the proof of (7.5)",
+      "original": "Zassenhaus \\[3, p. 132\\]",
+      "corrected": "Zassenhaus \\[4, p. 162\\]",
+      "reason": "Item 3 is an article on pages 276–288. Theorem 25 (Schur) in the cited book gives the required coprime splitting result and proof on page 162 of the available reprint.",
+      "verified_by": "Dover 1999 unabridged reprint of the second edition, Theorem 25, p. 162; publisher preview https://books.google.com/books?id=5TaoAAAAQBAJ&pg=PA162.",
+      "id": "C020"
+    },
+    {
+      "printed_page": "35",
+      "section": "Chapter II, §9",
+      "place": "Example 3, equivalence of the representations",
+      "original": "The reader may verify that there exists an invertible $4 times 4$ matrix $S$ such that",
+      "corrected": "If $\"char\" K != 2$, the reader may verify that there exists an invertible $4 times 4$ matrix $S$ such that",
+      "reason": "The two representations are defined in every characteristic, but the asserted simultaneous conjugation fails in characteristic two.",
+      "verified_by": "In characteristic two the two target generators coincide whereas the original generators differ. For characteristic different from two, the explicit block conjugating matrix is invertible. The identities and the obstruction over the field of two elements are also proved in Dihedral.lean.",
+      "id": "C021"
+    },
+    {
+      "printed_page": "48",
+      "section": "Chapter II, §10",
+      "place": "Definition (10.19)",
+      "original": "for all $a in A$ and $m in N$",
+      "corrected": "for all $a in A$ and $n in N$",
+      "reason": "The quantified variable must be the variable occurring in the product $a n$.",
+      "verified_by": "The definition and the same quantifier in Definition (11.1).",
+      "id": "C022"
+    },
+    {
+      "printed_page": "49",
+      "section": "Chapter II, §10",
+      "place": "Exercise 9",
+      "original": "a $p$-dimentional vector space",
+      "corrected": "a $p$-dimensional vector space",
+      "reason": "The word is misspelled.",
+      "verified_by": "Spelling.",
+      "id": "C023"
+    },
+    {
+      "printed_page": "52",
+      "section": "Chapter II, §11",
+      "place": "Definition (11.4)",
+      "original": "thus $M$ is a cyclic if and only if",
+      "corrected": "thus $M$ is cyclic if and only if",
+      "reason": "The article has no following noun.",
+      "verified_by": "Grammar.",
+      "id": "C024"
+    },
+    {
+      "printed_page": "52",
+      "section": "Chapter II, §11",
+      "place": "Definition (11.5)",
+      "original": "A $R$-free set of generators",
+      "corrected": "An $R$-free set of generators",
+      "reason": "The letter R begins with a vowel sound.",
+      "verified_by": "Grammar.",
+      "id": "C025"
+    },
+    {
+      "printed_page": "53",
+      "section": "Chapter II, §11",
+      "place": "Example following Definition (11.6)",
+      "original": "$W$ contains no elements of finite order",
+      "corrected": "$W$ contains no non-zero elements of finite order",
+      "reason": "Zero always has finite additive order one. Torsion-freeness excludes nonzero elements of finite order.",
+      "verified_by": "The additive group of the integers is torsion-free and contains zero. The corrected condition is equivalent to the preceding definition.",
+      "id": "C026"
+    },
+    {
+      "printed_page": "57",
+      "section": "Chapter II, §11",
+      "place": "Proof of (11.16)",
+      "original": "$s-s' in S$ Further,",
+      "corrected": "$s-s' in S$. Further,",
+      "reason": "The sentences need a separating period.",
+      "verified_by": "Grammar.",
+      "id": "C027"
+    },
+    {
+      "printed_page": "62",
+      "section": "Chapter II, §12",
+      "place": "End of the proof of (12.7)",
+      "original": "$mu paren.l t' lr((m,n))=t(m,n)$",
+      "corrected": "$mu(t'(m,n))=t(m,n)$",
+      "reason": "The closing parenthesis of the composite is missing.",
+      "verified_by": "The definition of the two maps in the same proof.",
+      "id": "C028"
+    },
+    {
+      "printed_page": "65",
+      "section": "Chapter II, §12",
+      "place": "Proof of (12.12)",
+      "original": "$m_1 in M$",
+      "corrected": "$m_1 in M_1$",
+      "reason": "The map $phi$ has just been defined on $M_1 times N$.",
+      "verified_by": "Domain of the displayed map in the preceding sentence.",
+      "id": "C029"
+    },
+    {
+      "printed_page": "70",
+      "section": "Chapter II, §12",
+      "place": "Warning concerning the diagonal action",
+      "original": "In fact, $M ⊗_K N$ is not a left $A$-module under this operation.",
+      "corrected": "In fact, $M ⊗_K N$ is not, in general, a left $A$-module under this operation.",
+      "reason": "The diagonal operation is not a general construction, but it does define an action in special cases.",
+      "verified_by": "For A=K equal to the field of two elements and M=N=K, the operation is the usual scalar action because every scalar satisfies a²=a.",
+      "id": "C030"
+    },
+    {
+      "printed_page": "76",
+      "section": "Chapter II, §12",
+      "place": "Exercise 4",
+      "original": "bilinear mapping of $M times N$ into $Hom(M,N)$",
+      "corrected": "bilinear mapping of $M^* times N$ into $Hom(M,N)$",
+      "reason": "The first argument is the functional $psi in M^*$ used to construct the rank-one map.",
+      "verified_by": "The formula for the bilinear map and the stated domain of psi.",
+      "id": "C031"
+    },
+    {
+      "printed_page": "76",
+      "section": "Chapter II, §12",
+      "place": "Exercise 3",
+      "original": "Prove that $M ∘ N ≅ M ⊗_K N$.",
+      "corrected": "Assume also that $M ∘ N$ is generated by the elements $m ∘ n$. Prove that $M ∘ N ≅ M ⊗_K N$.",
+      "reason": "The stated independence condition gives injectivity of the induced map, but not surjectivity.",
+      "verified_by": "For M=N=K, take M circle N=K² and (m,n)↦(mn,0). The independence condition holds, but the dimensions differ. With generation added, the induced tensor map is surjective, and the given independence condition makes its kernel zero.",
+      "id": "C032"
+    },
+    {
+      "printed_page": "77",
+      "section": "Chapter II, §13",
+      "place": "Proof of (13.4)",
+      "original": "From this statement follows that",
+      "corrected": "From this statement it follows that",
+      "reason": "The grammatical subject is missing.",
+      "verified_by": "Grammar.",
+      "id": "C033"
+    },
+    {
+      "printed_page": "79",
+      "section": "Chapter II, §13",
+      "place": "Proof of (13.7)",
+      "original": "the result is immediately by the induction hypothesis",
+      "corrected": "the result follows immediately from the induction hypothesis",
+      "reason": "The predicate and its preposition are incomplete.",
+      "verified_by": "Grammar.",
+      "id": "C034"
+    },
+    {
+      "printed_page": "80",
+      "section": "Chapter II, §13",
+      "place": "Exercise 6",
+      "original": "If the $R$-module has a composition series",
+      "corrected": "If the $R$-module $M$ has a composition series",
+      "reason": "The module is denoted by $M$ in the rest of the exercise.",
+      "verified_by": "The two subsequent references to M in the same exercise.",
+      "id": "C035"
+    },
+    {
+      "printed_page": "80",
+      "section": "Chapter II, §13",
+      "place": "Display before the description of (13.11)",
+      "original": "$g in G.$ where $T(g)$ is given by (13.11)",
+      "corrected": "$g in G,$ where $T(g)$ is given by (13.11)",
+      "reason": "The where-clause continues the same sentence.",
+      "verified_by": "Punctuation.",
+      "id": "C036"
+    },
+    {
+      "printed_page": "87",
+      "section": "Chapter II, §15",
+      "place": "Proof of (15.3)",
+      "original": "union of any ascending sequence of modules",
+      "corrected": "union of any ascending chain of modules",
+      "reason": "The maximum principle requires an upper bound for every totally ordered family, not only for sequences.",
+      "verified_by": "The union of a chain is a submodule because any two of its elements lie in comparable members; it remains disjoint from the specified submodule.",
+      "id": "C037"
+    },
+    {
+      "printed_page": "90",
+      "section": "Chapter II, §15",
+      "place": "Hint to Exercise 4",
+      "original": "letting $f_j$ vanish outside $N_j$",
+      "corrected": "letting $f_j$ vanish on every $N_s$ with $s != j$",
+      "reason": "A linear extension vanishes on the other direct summands, rather than on every vector outside one summand.",
+      "verified_by": "In a direct sum of two nonzero spaces, linearity at x+y and y would otherwise force the prescribed value at x to vanish. The corrected prescription defines the unique required extension.",
+      "id": "C038"
+    },
+    {
+      "printed_page": "90",
+      "section": "Chapter II, §15",
+      "place": "Hint to Exercise 4",
+      "original": "a map $f_j$ defined $V$",
+      "corrected": "a map $f_j$ defined on $V$",
+      "reason": "The preposition is missing.",
+      "verified_by": "Grammar.",
+      "id": "C039"
+    },
+    {
+      "printed_page": "95",
+      "section": "Chapter III, §16",
+      "place": "Proof of (16.6), Case (1)",
+      "original": "Let $X$ and $Y$ be $s times s$ and $t times t$ matrices",
+      "corrected": "Let $X$ and $Y$ be $t times t$ and $s times s$ matrices",
+      "reason": "The matrix $C$ is $s times t$, so $Y C X$ requires these dimensions.",
+      "verified_by": "The block matrices diag(1,X₁), diag(1,Y₁) and the product Y₁C₁X₁ in the proof.",
+      "id": "C040"
+    },
+    {
+      "printed_page": "99",
+      "section": "Chapter III, §16",
+      "place": "Proof of (16.10)",
+      "original": "$alpha_i divides alpha_(i+1), quad 1<=i<=r$",
+      "corrected": "$alpha_i divides alpha_(i+1), quad 1<=i<=r-1$",
+      "reason": "Only $alpha_1, dots.c, alpha_r$ have been defined. The same upper bound occurs in the statements (16.6), (16.8) and (16.10).",
+      "verified_by": "The definitions in the proof and the cited statements; r=1 gives no divisibility condition.",
+      "id": "C041"
+    },
+    {
+      "printed_page": "99",
+      "section": "Chapter III, §16",
+      "place": "Proof of (16.10)",
+      "original": "Now apply Theorem (16.8) to the pair $(F,F_0)$.",
+      "corrected": "If $F_0=0$, then $M ≅ F$ is free and the result is immediate. Otherwise apply Theorem (16.8) to the pair $(F,F_0)$.",
+      "reason": "Theorem (16.8) assumes a nonzero submodule; the zero-kernel case must be treated separately.",
+      "verified_by": "A quotient of F by the zero submodule is F itself.",
+      "id": "C042"
+    },
+    {
+      "printed_page": "101",
+      "section": "Chapter III, §16",
+      "place": "Paragraph preceding (16.21)",
+      "original": "from a knowledge of the elementary divisors",
+      "corrected": "from a knowledge of the rank and the elementary divisors",
+      "reason": "Elementary divisors alone do not determine the number of unit invariant factors.",
+      "verified_by": "Over the integers, diag(2,0) and diag(1,2) have the same elementary divisor 2 but different ranks. With the rank known, unit factors fill the rank and zero factors fill the prescribed matrix size.",
+      "id": "C043"
+    },
+    {
+      "printed_page": "101",
+      "section": "Chapter III, §16",
+      "place": "Theorem (16.21)",
+      "original": "The elementary divisors of $A$ and $B$ are the same if and only if $A ∼ B$.",
+      "corrected": "$A$ and $B$ have the same rank and elementary divisors if and only if $A ∼ B$.",
+      "reason": "Equivalence preserves rank as well as the nonunit elementary divisors.",
+      "verified_by": "The counterexample and invariant-factor reconstruction in the preceding correction.",
+      "id": "C044"
+    },
+    {
+      "printed_page": "102",
+      "section": "Chapter III, §16",
+      "place": "Exercise 5",
+      "original": "where the $u$’s, $f$’s, and entries of $C$ are in $bold(Z)$",
+      "corrected": "where $C$ is nonsingular and the $u$’s, $f$’s, and entries of $C$ are in $bold(Z)$",
+      "reason": "A singular matrix can annihilate a coordinate of least valuation, invalidating the asserted bound.",
+      "verified_by": "Take C=diag(p,0), f=(p¹⁰⁰,1), u=(p¹⁰¹,0). Then a=101, b=0, c=1. For nonsingular C, Smith form proves the bound by choosing a coordinate of transformed f of minimum valuation.",
+      "id": "C045"
+    },
+    {
+      "printed_page": "102",
+      "section": "Chapter III, §16",
+      "place": "Exercise 5, definition of c",
+      "original": "$p^c$ = highest power of $p$ which is an elementary divisor of $C$",
+      "corrected": "$p^c$ = highest power of $p$ which is an elementary divisor of $C$ (with $c=0$ if no elementary divisor is a positive power of $p$)",
+      "reason": "The value must also be defined when there is no positive p-power elementary divisor.",
+      "verified_by": "The identity matrix has no nonunit elementary divisors; its maximum p-adic invariant-factor valuation is zero.",
+      "id": "C046"
+    },
+    {
+      "printed_page": "121",
+      "section": "Chapter III, §19",
+      "place": "Completeness proof",
+      "original": "One proves easily that ${a_n^((n))}$ is a Cauchy sequence",
+      "corrected": "By passing to subsequences if necessary, we may arrange that $abs(a_n^((m))-alpha_m)<1/n$ for all $m,n$. One proves easily that ${a_n^((n))}$ is a Cauchy sequence",
+      "reason": "Arbitrary representatives need not have a Cauchy diagonal.",
+      "verified_by": "Rows eventually zero but with initial entries (−1)^m represent zero and have a non-Cauchy diagonal in the usual absolute value. After the indicated choices, the triangle inequality bounds diagonal distances by 1/n+|alpha_n−alpha_k|+1/k and gives the same limit. These two metric estimates are formalized in CompletionDiagonal.lean.",
+      "id": "C047"
+    },
+    {
+      "printed_page": "122",
+      "section": "Chapter III, §19",
+      "place": "Adic expansion paragraph",
+      "original": "The elements of $tilde(K)$ are then of the form; Each $beta in tilde(K)$ is uniquely expressible in this form",
+      "corrected": "The non-zero elements of $tilde(K)$ are then of the form; Each non-zero $beta in tilde(K)$ is uniquely expressible in this form",
+      "reason": "The displayed expansion requires a nonzero leading digit and therefore excludes zero.",
+      "verified_by": "A series with nonzero leading digit has a nonzero value of the stated valuation.",
+      "id": "C048"
+    },
+    {
+      "printed_page": "122",
+      "section": "Chapter III, §19",
+      "place": "Exercise 4",
+      "original": "Every element of $tilde(K)$ is uniquely expressible",
+      "corrected": "Every non-zero element of $tilde(K)$ is uniquely expressible, with $x_0 != 0$; zero is represented by the zero series",
+      "reason": "Without a nonzero leading digit the initial power of p is not unique; zero has no such leading digit.",
+      "verified_by": "Shifting an initial zero into the power of p gives two expressions. The nonzero-leading-digit condition restores the valuation normalization.",
+      "id": "C049"
+    },
+    {
+      "printed_page": "123",
+      "section": "Chapter III, §19",
+      "place": "Exercise 7",
+      "original": "at the begining of this section",
+      "corrected": "at the beginning of this section",
+      "reason": "The word is misspelled.",
+      "verified_by": "The printed exercise and spelling.",
+      "id": "C050"
+    },
+    {
+      "printed_page": "123",
+      "section": "Chapter III, §19",
+      "place": "Exercise 7",
+      "original": "$alpha,beta in K$ with $nu_P lr((alpha))>=nu_P lr((beta))$",
+      "corrected": "$alpha,beta in K$, $beta != 0$, with $nu_P lr((alpha))>=nu_P lr((beta))$",
+      "reason": "The quotient in the conclusion requires a nonzero denominator.",
+      "verified_by": "The convention nu(0)=infinity makes alpha=beta=0 satisfy the original premise, but alpha/beta is undefined.",
+      "id": "C051"
+    },
+    {
+      "printed_page": "123",
+      "section": "Chapter III, §19",
+      "place": "Exercise 8",
+      "original": "$alpha_1+dots+alpha_m=0$",
+      "corrected": "$alpha_1+dots+alpha_m=0$, where $m>=2$",
+      "reason": "The conclusion requires two distinct indices.",
+      "verified_by": "For m=1 and alpha_1=0 the premise holds but there are no two indices. For m≥2 an all-zero sum attains the same infinite valuation at least twice; otherwise a unique minimum would contradict the valuation inequality.",
+      "id": "C052"
+    },
+    {
+      "printed_page": "127",
+      "section": "Chapter III, §20",
+      "place": "Lemma (20.9)",
+      "original": "For $u in L_0$ we have",
+      "corrected": "For $u in L_0$, $u != 0$, we have",
+      "reason": "The zero-generated module is not a fractional ideal and its additive index is infinite.",
+      "verified_by": "Right multiplication by nonzero u is injective and has the finite determinant index used in the proof; zero does not.",
+      "id": "C053"
+    },
+    {
+      "printed_page": "131",
+      "section": "Chapter III, §20",
+      "place": "Matrix of multiplication used to compute the norm",
+      "original": "$rho_(i j)=sum_(k=1)^r alpha_(i j k) u_k$",
+      "corrected": "$rho_(i j)=sum_(k=1)^n alpha_(i j k) u_k$",
+      "reason": "The basis has n elements. The symbol r is introduced later for a different field degree.",
+      "verified_by": "The n-dimensional multiplication matrix in (20.8) and the stated basis.",
+      "id": "C054"
+    },
+    {
+      "printed_page": "141",
+      "section": "Chapter III, §21",
+      "place": "Proof of (21.13)",
+      "original": "$nu(a) ≡ 0 (mod M)$ for all $a in bold(Z)$; the values $nu(x_j lr((1-zeta))^j)$ are distinct",
+      "corrected": "Restrict the congruence to $a != 0$ and the distinct values to $x_j != 0$; first treat $alpha=0$ separately",
+      "reason": "The valuation of zero is infinity, so its congruence is undefined and two zero coefficients have equal infinite valuation.",
+      "verified_by": "Nonzero terms have distinct residues j modulo M, hence one has a unique finite minimum. The valuation inequality gives the required divisibility for those terms; zero coefficients already satisfy it.",
+      "id": "C055"
+    },
+    {
+      "printed_page": "145",
+      "section": "Chapter III, §22",
+      "place": "Rank and finite generation",
+      "original": "The converse is false, however, as is evident from the example $M=K$.",
+      "corrected": "When $R != K$, the converse is false, as is evident from the example $M=K$.",
+      "reason": "The definition of a Dedekind domain permits fields. For R=K a finite-rank vector space is finitely generated.",
+      "verified_by": "If a nonfield R had K finitely generated as an R-module, (22.4) would force every element of K into R.",
+      "id": "C056"
+    },
+    {
+      "printed_page": "146",
+      "section": "Chapter III, §22",
+      "place": "Lemma (22.4)",
+      "original": "Let $M$ be a finitely generated torsion-free $R$-module, and embed $M$ in $K M$.",
+      "corrected": "Let $M$ be a non-zero finitely generated torsion-free $R$-module, and embed $M$ in $K M$.",
+      "reason": "For the zero module the scalar-stability premise is vacuous and need not imply that the scalar belongs to R.",
+      "verified_by": "Take M=0 and any scalar in K outside R. The proof requires the choice of a nonzero element of M.",
+      "id": "C057"
+    },
+    {
+      "printed_page": "151",
+      "section": "Chapter III, §22",
+      "place": "Proof of (22.12), before Step 1",
+      "original": "The proof will be carried out in six steps.",
+      "corrected": "The case $k=0$ is immediate. The proof will be carried out in six steps.",
+      "reason": "The construction in the steps requires positive rank.",
+      "verified_by": "A torsion-free rank-zero module is zero; both decompositions and the ideal list are empty.",
+      "id": "C058"
+    },
+    {
+      "printed_page": "151",
+      "section": "Chapter III, §22",
+      "place": "Proof of (22.12), Step 2",
+      "original": "$n=sum_(i=1)^s mu_i n_i in N$. We claim",
+      "corrected": "$n=sum_(i=1)^s mu_i n_i in N$. If $s=0$, choose any non-zero $n in N$ instead. We claim",
+      "reason": "When no prime ideal needs to be avoided, the displayed empty sum is zero, but the next step needs a rank-one summand.",
+      "verified_by": "For M=N the list of primes is empty. A nonzero n exists because the zero-rank case has been separated, and the avoidance conditions are then vacuous.",
+      "id": "C059"
+    },
+    {
+      "printed_page": "153",
+      "section": "Chapter III, §22",
+      "place": "Proof of (22.12), Step 5",
+      "original": "We now apply the induction hypothesis",
+      "corrected": "If $k=1$, the existence assertion is now proved. Otherwise we apply the induction hypothesis",
+      "reason": "For rank one the complement is zero and there is no ideal $E_1$ to compare with the last ideal.",
+      "verified_by": "The rank-one summand already gives the desired existence result; the uniqueness proof still applies.",
+      "id": "C060"
+    },
+    {
+      "printed_page": "153",
+      "section": "Chapter III, §22",
+      "place": "Proof of (22.12), last generator",
+      "original": "$M_1=B n$",
+      "corrected": "$M_1=B n$; choose $b in B$, $b != 0$, and take $b n in M$ as the last generator, replacing $B$ by $b^(-1) B$",
+      "reason": "The construction has n in N, whereas the theorem requires each final generator to belong to M.",
+      "verified_by": "Since M_1=B n is contained in M, the nonzero element b gives b n in M, and B n=(b⁻¹B)(b n). The ideal E and the summands are unchanged.",
+      "id": "C061"
+    },
+    {
+      "printed_page": "154",
+      "section": "Chapter III, §22",
+      "place": "Exercise 6",
+      "original": "of rank $k$; if $l<k$",
+      "corrected": "of rank $k>=1$; if $l<k$, assume in addition that $K N inter M$ is free",
+      "reason": "Rank zero cannot have the required last nonzero ideal, and in unequal ranks the determinant class of the pure hull is an obstruction.",
+      "verified_by": "For a nonprincipal ideal J, M=J direct-sum R and N=J direct-sum 0 contradict the original assertion. When the pure hull P=KN intersection M is free, apply (22.12) to (P,N), use (22.5) to combine its ideal factors, and rescale the principal last factor. The complementary factors combine in the same way. When l=k no additional assumption is needed.",
+      "id": "C062"
+    },
+    {
+      "printed_page": "154",
+      "section": "Chapter III, §22",
+      "place": "After Corollary (22.16)",
+      "original": "similar to the proof Theorem (16.10)",
+      "corrected": "similar to the proof of Theorem (16.10)",
+      "reason": "The preposition is missing.",
+      "verified_by": "Grammar.",
+      "id": "C063"
+    },
+    {
+      "printed_page": "158",
+      "section": "Chapter IV, §23",
+      "place": "Representations and modules",
+      "original": "is equivalent of the study of modules",
+      "corrected": "is equivalent to the study of modules",
+      "reason": "The preposition is incorrect.",
+      "verified_by": "Grammar.",
+      "id": "C064"
+    },
+    {
+      "printed_page": "159",
+      "section": "Chapter IV, §23",
+      "place": "Description and formula (23.3)",
+      "original": "all finite sums of products of $n$ elements of $S$; $sum_i (s_(i 1) dots s_(i n))$",
+      "corrected": "all finite sums of signed products of $n$ elements of $S$; $sum_i (±s_(i 1) dots s_(i n))$",
+      "reason": "The product was defined as the additive subgroup generated by the indicated products, which requires additive inverses.",
+      "verified_by": "For S={1} in the integers and n≥2, the subgroup is all integers, but unsigned finite sums omit −1. Empty sums give zero; no empty products are introduced.",
+      "id": "C065"
+    },
+    {
+      "printed_page": "166",
+      "section": "Chapter IV, §25",
+      "place": "After (25.10)",
+      "original": "isomorphic (as $R$-module)",
+      "corrected": "isomorphic (as an $R$-module)",
+      "reason": "The article is missing.",
+      "verified_by": "Grammar.",
+      "id": "C066"
+    },
+    {
+      "printed_page": "167",
+      "section": "Chapter IV, §25",
+      "place": "Proof of (25.11)",
+      "original": "$R L_1$ is left ideal of $R$",
+      "corrected": "$R L_1$ is a left ideal of $R$",
+      "reason": "The article is missing.",
+      "verified_by": "Grammar.",
+      "id": "C067"
+    },
+    {
+      "printed_page": "171",
+      "section": "Chapter IV, §25",
+      "place": "Proof of (25.24)",
+      "original": "$M$ can be viewed as $overline(R)$-module $overline(M)$",
+      "corrected": "$M$ can be viewed as an $overline(R)$-module $overline(M)$",
+      "reason": "The article is missing.",
+      "verified_by": "Grammar.",
+      "id": "C068"
+    },
+    {
+      "printed_page": "172",
+      "section": "Chapter IV, §25",
+      "place": "Exercise 7",
+      "original": "addition and multiplication of $m$-tuples is performed",
+      "corrected": "addition and multiplication of $m$-tuples are performed",
+      "reason": "The plural subject requires a plural verb.",
+      "verified_by": "Grammar.",
+      "id": "C069"
+    },
+    {
+      "printed_page": "189",
+      "section": "Chapter IV, §27",
+      "place": "Proof of (27.28)",
+      "original": "Let $N$ be the $K$-subspace of $G$ generated by the elements",
+      "corrected": "Let $N$ be the $K$-subspace of $K G$ generated by the elements",
+      "reason": "G is a group rather than a K-vector space; the elements g−1 lie in its group algebra.",
+      "verified_by": "The augmentation ideal and the rest of the same proof.",
+      "id": "C070"
+    },
+    {
+      "printed_page": "196",
+      "section": "Chapter IV, §28",
+      "place": "Proof that ideals from different tables are non-isomorphic",
+      "original": "Finally, let $D,D'$ be diagrams with different tables, and let $A u,A u'$ be the minimal left ideals associated with them. We shall show that",
+      "corrected": "Finally, let $D,D'$ be diagrams with different tables, and let $A u,A u'$ be the minimal left ideals associated with them. Interchanging $D$ and $D'$ if necessary, assume that the partition associated with $D$ is greater than that associated with $D'$. We shall show that",
+      "reason": "The application of (28.12) in the following calculation requires this order of the two partitions.",
+      "verified_by": "Distinct partitions are comparable in the stated order, and the non-isomorphism assertion is symmetric. Conjugation preserves the table, so (28.12) then gives the product zero in the required order.",
+      "id": "C071"
+    },
+    {
+      "printed_page": "197",
+      "section": "Chapter IV, §28",
+      "place": "Continuation of the non-isomorphism proof",
+      "original": "If suffices in fact to prove",
+      "corrected": "It suffices in fact to prove",
+      "reason": "The pronoun is misprinted.",
+      "verified_by": "Grammar.",
+      "id": "C072"
+    },
+    {
+      "printed_page": "197",
+      "section": "Chapter IV, §28",
+      "place": "Theorem (28.15)",
+      "original": "gives a full set",
+      "corrected": "give a full set",
+      "reason": "The plural subject ideals requires the verb give.",
+      "verified_by": "Grammar.",
+      "id": "C073"
+    },
+    {
+      "printed_page": "200",
+      "section": "Chapter IV, §29",
+      "place": "Before (29.5)",
+      "original": "isomorphic (as $K$-space)",
+      "corrected": "isomorphic (as a $K$-space)",
+      "reason": "The article is missing.",
+      "verified_by": "Grammar.",
+      "id": "C074"
+    },
+    {
+      "printed_page": "204",
+      "section": "Chapter IV, §29",
+      "place": "Theorem (29.21)",
+      "original": "let $K$ be a splitting field for the $K$-algebra $A$",
+      "corrected": "let $K$ be a splitting field for the finite-dimensional $K$-algebra $A$",
+      "reason": "Finite dimensionality of the modules does not imply finite dimensionality of the algebra. The scalar-extension assertion can fail for an infinite-dimensional algebra.",
+      "verified_by": "Take K=C, A=C[x], and L=C(t). Every finite-dimensional simple A-module is one-dimensional and absolutely irreducible, so K is a splitting field. But L[x]/(x²−t) is simple of dimension two, since t has odd valuation at zero and is not a square. It splits after adjoining a square root of t. For finite-dimensional A the stated proof by its split semisimple quotient applies. Corollary (29.22) inherits this hypothesis.",
+      "id": "C075"
+    },
+    {
+      "printed_page": "205",
+      "section": "Chapter IV, §29",
+      "place": "Corollary (29.23)",
+      "original": "Let $A$ be an algebra over a field $K$",
+      "corrected": "Let $A$ be a finite-dimensional algebra over a field $K$",
+      "reason": "The splitting-field extension result needs the same hypothesis as Theorem (29.21).",
+      "verified_by": "The counterexample to (29.21), with E=K, also contradicts the original corollary. The corrected corollary follows from that theorem.",
+      "id": "C076"
+    },
+    {
+      "printed_page": "206",
+      "section": "Chapter IV, §29",
+      "place": "Exercise 7",
+      "original": "$(A slash rad A:K)=sum_(i=1)^r (D_i:K)(V_i:K)^2$",
+      "corrected": "$(A slash rad A:K)=sum_(i=1)^r (D_i:K)^(-1)(V_i:K)^2$",
+      "reason": "The division-algebra dimension is a divisor, rather than a multiplier, in the component dimension.",
+      "verified_by": "A simple component D_n has dimension n² dim_K D, while its simple module has dimension n dim_K D. For A=Q(i), K=Q, the original right side is 8 rather than 2; the corrected factor gives 2.",
+      "id": "C077"
+    },
+    {
+      "printed_page": "206",
+      "section": "Chapter IV, §29",
+      "place": "Exercise 7, hypothesis",
+      "original": "Let $A$ be a $K$-algebra",
+      "corrected": "Let $A$ be a finite-dimensional $K$-algebra",
+      "reason": "The displayed finite dimension formula uses the finite-dimensional Wedderburn decomposition.",
+      "verified_by": "For finite-dimensional A, its semisimple quotient is a finite direct sum of matrix algebras over finite-dimensional division algebras, giving the corrected formula in the separate entry for this exercise.",
+      "id": "C078"
+    },
+    {
+      "printed_page": "209",
+      "section": "Chapter V, §30",
+      "place": "Proof of (30.2)",
+      "original": "$alpha^(-1)$",
+      "corrected": "$alpha_1^(-1)$",
+      "reason": "The eigenvalue subscript is missing.",
+      "verified_by": "The restriction of A to W is multiplication by alpha_1, so its inverse restricts to multiplication by alpha_1 inverse.",
+      "id": "C079"
+    },
+    {
+      "printed_page": "210",
+      "section": "Chapter V, §30",
+      "place": "Regular-character calculation",
+      "original": "for each $j$ the coefficient of $g_j$ in the expression for $g g_i$",
+      "corrected": "for each $j$ the coefficient of $g_j$ in the expression for $g g_j$",
+      "reason": "The trace uses the diagonal coefficient with equal row and column index j.",
+      "verified_by": "The preceding expansion defines the jth matrix column from g g_j; its diagonal entry is the coefficient of g_j.",
+      "id": "C080"
+    },
+    {
+      "printed_page": "212",
+      "section": "Chapter V, §30",
+      "place": "Proof of (30.11)",
+      "original": "for complex numbers $xi,eta$",
+      "corrected": "for non-zero complex numbers $xi,eta$",
+      "reason": "The stated equivalence for equality in the triangle inequality, with a strictly positive proportionality factor, fails when exactly one number is zero.",
+      "verified_by": "All numbers to which this assertion is applied are roots of unity and are nonzero. For two nonzero complex numbers, equality holds exactly when their ratio is positive real.",
+      "id": "C081"
+    },
+    {
+      "printed_page": "215",
+      "section": "Chapter V, §30",
+      "place": "Proof of (30.16)",
+      "original": "Theorem (30.14)",
+      "corrected": "Corollary (30.14)",
+      "reason": "The referenced result is a corollary.",
+      "verified_by": "The statement and heading of (30.14).",
+      "id": "C082"
+    },
+    {
+      "printed_page": "226",
+      "section": "Chapter V, §32",
+      "place": "Example 2, fourth conjugate class of A_4",
+      "original": "$frak(C)_4={132 paren.r,(241),(314),(423)}$",
+      "corrected": "$frak(C)_4={(132),(241),(314),(423)}$",
+      "reason": "The opening parenthesis of the first cycle is missing.",
+      "verified_by": "The displayed fourth class consists of the inverses of the cycles in the third class.",
+      "id": "C083"
+    },
+    {
+      "printed_page": "230",
+      "section": "Chapter V, §32",
+      "place": "Theorem (32.5)",
+      "original": "Let $G$ be a doubly transitive permutation group, with permutation representation $T$",
+      "corrected": "Let $G$ be a doubly transitive permutation group on at least two symbols, with permutation representation $T$",
+      "reason": "The printed condition on ordered distinct pairs is vacuous for one symbol, but the claimed irreducible complement then has dimension zero.",
+      "verified_by": "For a singleton set the permutation module is the trivial one-dimensional module, whose complement is zero. With at least two symbols the orthogonality argument gives a nonzero irreducible complement.",
+      "id": "C084"
+    },
+    {
+      "printed_page": "232",
+      "section": "Chapter V, §32",
+      "place": "Theorem (32.9)",
+      "original": "Let $T:G->GL(M)$ be a faithful representation of a finite group $G$",
+      "corrected": "Let $T:G->GL(M)$, $M!=(0)$, be a faithful representation of a finite group $G$",
+      "reason": "Only positive tensor powers are included, and they cannot supply the trivial module when M is zero.",
+      "verified_by": "For the trivial group and M=0 the representation is faithful, but every positive tensor power is zero. Nonzero M also makes the dimension m used in the proof positive.",
+      "id": "C085"
+    },
+    {
+      "printed_page": "240",
+      "section": "Chapter V, §34",
+      "place": "Proof, Step 4",
+      "original": "earlier in this section",
+      "corrected": "earlier in the preceding section",
+      "reason": "The integrality assertion used here was established in Section 33.",
+      "verified_by": "The proof of (33.5) and its application to the central character.",
+      "id": "C086"
+    },
+    {
+      "printed_page": "241",
+      "section": "Chapter V, §34",
+      "place": "Exercise 1",
+      "original": "a power of a prime",
+      "corrected": "a positive power of a prime",
+      "reason": "The intended class size must exceed one. Allowing the zeroth power includes the identity class in every nonabelian simple group.",
+      "verified_by": "The proof uses a nonidentity conjugacy class of prime-power size; the added word makes the intended convention explicit.",
+      "id": "C087"
+    },
+    {
+      "printed_page": "244",
+      "section": "Chapter V, §35",
+      "place": "Conjugates of H minus H*, before (35.8)",
+      "original": "either are disjoint or coincide, according to whether or not $y in H x$",
+      "corrected": "either coincide or are disjoint, according to whether or not $y in H x$",
+      "reason": "The two alternatives are printed in the reverse order.",
+      "verified_by": "For x=y the conjugate sets coincide. Conjugating back and applying (35.6) gives disjointness in the other case.",
+      "id": "C088"
+    },
+    {
+      "printed_page": "245",
+      "section": "Chapter V, §35",
+      "place": "Norm calculation in the proof of (35.8)",
+      "original": "the second equality holding because $omega$ vanishes outside $H$",
+      "corrected": "the second equality holding because $omega$ vanishes on $S$ and is a class function",
+      "reason": "The function can be nonzero on conjugates of H outside H. Its class invariance and vanishing on S are the properties needed in the norm calculation.",
+      "verified_by": "The disjoint conjugates of H minus H* partition G minus S. For S3, H a transposition subgroup and its sign character, omega is nonzero on every transposition, including those outside H.",
+      "id": "C089"
+    },
+    {
+      "printed_page": "250",
+      "section": "Chapter V, §36",
+      "place": "Opening paragraph",
+      "original": "but recently a negative answer example to this conjecture been announced",
+      "corrected": "but recently a negative example to this conjecture has been announced",
+      "reason": "The word answer is intrusive and the auxiliary verb has is missing.",
+      "verified_by": "Grammar. The historical statement about Novikov's announcement is preserved.",
+      "id": "C090"
+    },
+    {
+      "printed_page": "251",
+      "section": "Chapter V, §36",
+      "place": "Proof of (36.1)",
+      "original": "has $T^m lr((g))$ and $U^m lr((g))$ as diagonal blocks",
+      "corrected": "has $T^m lr((g))$ and $V^m lr((g))$ as diagonal blocks",
+      "reason": "U is the off-diagonal block; the second diagonal block is V.",
+      "verified_by": "Multiplication of the displayed block-upper-triangular matrix gives diagonal powers T^m and V^m. U may even be rectangular.",
+      "id": "C091"
+    },
+    {
+      "printed_page": "259",
+      "section": "Chapter V, §36",
+      "place": "Proof of (36.15), two sum limits",
+      "original": "$r_(i m) in bold(R)_i$ and $r_(k t) in bold(R)_k$",
+      "corrected": "$r_(i m) in bold(R)_alpha$ and $r_(k t) in bold(R)_beta$",
+      "reason": "The indices $i,k$ number rows, not diagonal blocks. The next sentence identifies the corresponding blocks as $bold(R)_alpha,bold(R)_beta$.",
+      "verified_by": "With diagonal block sizes two and one, the third row belongs to the second block and R_3 is undefined. The corrected restrictions select the two unitary row norms used below.",
+      "id": "C092"
+    },
+    {
+      "printed_page": "260",
+      "section": "Chapter V, §36",
+      "place": "Proof of (36.16), estimate after the commutator identity",
+      "original": "for each $i$ and $j$",
+      "corrected": "for $i != j$; the final bound is trivial when $i=j$",
+      "reason": "The intermediate bound by twice the squared Frobenius norm counts two distinct diagonal entries. For i=j it counts the same entry twice.",
+      "verified_by": "For n=1 and A=-1, the last intermediate comparison would read 16≤8. When i=j the initial squared difference is zero, so the final bound needed in the proof remains valid.",
+      "id": "C093"
+    },
+    {
+      "printed_page": "263",
+      "section": "Chapter V, §37",
+      "place": "Formula (37.5) and the next two displays",
+      "original": "The two factors $zeta^((i)) lr((g))$ in (37.5), and $zeta^((1)) lr((g))$ through $zeta^((n)) lr((g))$ in the next display, have no conjugation bars; the following display reads $beta_i=alpha_g overline(zeta^((i)) lr((g)))$.",
+      "corrected": "Conjugate both factors in (37.5) and every character value in the next display; in the following display use $beta_i=alpha_g zeta^((i)) lr((g))$.",
+      "reason": "The proof must use the conjugated inverse-coordinate formula (37.3). Equality in the triangle inequality then gives $beta_i$ times the conjugated character value equal to $alpha_g$.",
+      "verified_by": "Substitution in (37.3) gives alpha_h=alpha_g delta_(g h) by character orthogonality. For a=g in the cyclic group of order three, the printed final formula incorrectly replaces the character value at g by its inverse.",
+      "id": "C094"
+    },
+    {
+      "printed_page": "273",
+      "section": "Chapter VI, §38",
+      "place": "Proof of (38.10)",
+      "original": "$f_H in T(E)$",
+      "corrected": "$f_E in T(E)$",
+      "reason": "The induction hypothesis is applied to the proper subgroup E, so the restricted function must be defined on E.",
+      "verified_by": "The definition of T(E), the preceding choice of E, and the next expression (f_E)^H. The native printed subscript is H.",
+      "id": "C095"
+    },
+    {
+      "printed_page": "274",
+      "section": "Chapter VI, §38",
+      "place": "Proof of (38.13)",
+      "original": "since the restriction of $theta$ to $H_1$ is irreducible",
+      "corrected": "since the restriction of $theta$ to $H_1$ is reducible",
+      "reason": "The previous paragraph proved that this restriction has squared character norm at least two. Its reducibility gives the strict degree drop used here.",
+      "verified_by": "The preceding inner-product calculation and the choice of an irreducible constituent phi of the restricted character.",
+      "id": "C096"
+    },
+    {
+      "printed_page": "277",
+      "section": "Chapter VI, §38",
+      "place": "Generalization attributed to Feit, after (38.16)",
+      "original": "$sum_(i=1)^(m-1) n_i u_i^2 > 2 u_m$, $1<=m<=k$",
+      "corrected": "$sum_(i=1)^(m-1) n_i u_i^2 > 2 u_m$, $2<=m<=k$",
+      "reason": "At $m=1$ the printed condition would require the empty sum zero to be greater than two, since $u_1=1$. The initial degree class is the base case; the inequality is needed for the later degree classes.",
+      "verified_by": "Feit, On a class of doubly transitive permutation groups, Illinois J. Math. 4 (1960), 170–186, proof of Theorem 2 on pp. 176–178, especially equations (12)–(16). The proof selects a new relative degree z>1 and uses the sum of squares of lower relative degrees greater than 2z. Its norm and inner-product relations follow here from (38.15); (38.16) supplies the initial equal-degree class. The displayed general criterion is the abstraction of that argument, rather than a verbatim statement in Feit. DOI https://doi.org/10.1215/ijm/1255455862.",
+      "id": "C097"
+    },
+    {
+      "printed_page": "280",
+      "section": "Chapter VI, §39",
+      "place": "Proof of (39.3), vanishing condition",
+      "original": "$f^G lr((x))=0$ if $x$ is not conjugate to some generator of $H$",
+      "corrected": "$f^G lr((x))=0$ if $x$ is not conjugate to any generator of $H$",
+      "reason": "The zero case requires nonconjugacy to every generator, as already stated correctly in the lemma. The word some gives the wrong existential condition.",
+      "verified_by": "For G=H cyclic of order three and x a generator, x is not conjugate to its inverse, but f_H^H(x)=3. The induction sum vanishes exactly when no conjugate of x generates H.",
+      "id": "C098"
+    },
+    {
+      "printed_page": "289",
+      "section": "Chapter VI, §40",
+      "place": "Proof of (40.7), Frobenius-power calculation",
+      "original": "$lr({tilde(eta)(g)})^(p^d)=sum_i alpha_i^(p^d) mu_i lr((g^(p^d)))$",
+      "corrected": "$lr({tilde(eta)(g)})^(p^d) ≡ sum_i alpha_i^(p^d) mu_i lr((g^(p^d))) (mod p R)$",
+      "reason": "The Frobenius-power expansion is a congruence in the ring of algebraic integers modulo pR, rather than an equality in characteristic zero.",
+      "verified_by": "Binomial mixed terms are divisible by p. The coefficients alpha_i are algebraic integers and their p^d powers must be retained. For a suitable character of C3 times C2 the printed two sides are 9 and 3. The subsequent passage to integers uses pR intersection Z=pZ.",
+      "id": "C099"
+    },
+    {
+      "printed_page": "296",
+      "section": "Chapter VI, §41",
+      "place": "Remark following Corollary (41.9)",
+      "original": "Corollary (49.9) implies Theorem (41.8)",
+      "corrected": "Corollary (41.9) implies Theorem (41.8)",
+      "reason": "The referenced character-sum corollary is (41.9), immediately above.",
+      "verified_by": "The power-character-sum assertion of (41.9) yields (41.8) by specializing its class function. Section 49 concerns restriction to normal subgroups.",
+      "id": "C100"
+    },
+    {
+      "printed_page": "297",
+      "section": "Chapter VI, §41",
+      "place": "Reduction to elementary subgroups",
+      "original": "Corollary (49.9)",
+      "corrected": "Corollary (40.9)",
+      "reason": "The stated generalized-character conclusion uses the elementary-subgroup restriction criterion (40.9).",
+      "verified_by": "Corollary (40.9) says that an R-valued class function is an R-generalized character when its elementary-subgroup restrictions are R-generalized characters. This is exactly the reduction made here.",
+      "id": "C101"
+    },
+    {
+      "printed_page": "302",
+      "section": "Chapter VI, §42",
+      "place": "Introduction",
+      "original": "Asana [1]",
+      "corrected": "Asano [1]",
+      "reason": "The cited author's name is Asano.",
+      "verified_by": "The original article first page 501 reads Keizo Asano: Einfacher Beweis eines Brauerschen Satzes über Gruppencharaktere, Proceedings of the Japan Academy 31 (1955), 501–503, DOI https://doi.org/10.3792/pja/1195525612. The bibliography also has Asano.",
+      "id": "C102"
+    },
+    {
+      "printed_page": "303",
+      "section": "Chapter VI, §42",
+      "place": "Cyclic modules, definition of M_j",
+      "original": "$M_j=K[u] slash (f_j lr((u)))$, $1<=u<=s$",
+      "corrected": "$M_j=K[u] slash (f_j lr((u)))$, $1<=j<=s$",
+      "reason": "The range indexes the s irreducible factors and their modules, whereas u is the polynomial indeterminate.",
+      "verified_by": "The immediately preceding factorization into f_1 through f_s and the following component notation.",
+      "id": "C103"
+    },
+    {
+      "printed_page": "303",
+      "section": "Chapter VI, §42",
+      "place": "After the cyclic-module construction",
+      "original": "This shows that there exactly $s$ non-isomorphic irreducible $K A$-modules",
+      "corrected": "This shows that there are exactly $s$ non-isomorphic irreducible $K A$-modules",
+      "reason": "The verb are is missing.",
+      "verified_by": "Grammar and the printed sentence.",
+      "id": "C104"
+    },
+    {
+      "printed_page": "309",
+      "section": "Chapter VI, §42",
+      "place": "Proof of (42.9), induced value at a",
+      "original": "$eta^G lr((a))=m^(-1)[B:1] sum_(x in N) m=[N:B]$",
+      "corrected": "$eta^G lr((a))=m^(-1)[B:1]^(-1) sum_(x in N) m=[N:B]$",
+      "reason": "The induction formula divides by the subgroup order [B:1]. The printed multiplier is inconsistent with the final index.",
+      "verified_by": "The preceding induction formula already has [B:1] inverse. The sum is m[N:1], so dividing by m[B:1] gives [N:B], whereas multiplying gives [B:1][N:1].",
+      "id": "C105"
+    },
+    {
+      "printed_page": "321",
+      "section": "Chapter VII, §43",
+      "place": "Example preceding (43.18)",
+      "original": "if $T$ and $U$ are matrix representations of $G$",
+      "corrected": "if $T$ and $U$ are matrix representations of $G$ such that $T^* ⊗ U$ is completely reducible",
+      "reason": "The number of occurrences defined in (43.17) counts direct summands of a completely reducible module. Invariants need not be direct summands in modular characteristic.",
+      "verified_by": "Over the field of two elements take G cyclic of order two, T trivial and U the regular module. The invariant space has dimension one, but U is indecomposable with no trivial direct summand. Under the added hypothesis, the multiplicity of the trivial summand equals the invariant-space dimension, since its endomorphism ring is K.",
+      "id": "C106"
+    },
+    {
+      "printed_page": "321",
+      "section": "Chapter VII, §43",
+      "place": "Exercise 1, monomial generalization",
+      "original": "a subgroup $H$ of $G$ defined as in (43.19)",
+      "corrected": "the subgroup $H={g in G:T(g)m_1 in K m_1}$ of $G$",
+      "reason": "For a monomial representation the inducing subgroup stabilizes the basis line, rather than the basis vector. Formula (43.19) is appropriate only for the preceding permutation case.",
+      "verified_by": "The one-dimensional sign representation of the cyclic group of order two over Q has a transitive action on its single basis line. Its vector stabilizer is trivial, which would induce a two-dimensional module. For the line stabilizer the scalar action gives the correct one-dimensional inducing representation, and cosets correspond to basis lines.",
+      "id": "C107"
+    },
+    {
+      "printed_page": "322",
+      "section": "Chapter VII, §43",
+      "place": "Exercise 8, hypothesis",
+      "original": "a permutation matrix representation of a finite group $G$",
+      "corrected": "a permutation matrix representation of a finite group $G$ over a field $K$ with $\"char\" K ∤ [G:1]$",
+      "reason": "The asserted direct-summand multiplicity requires complete reducibility; the added nonmodular hypothesis supplies it by Maschke's theorem.",
+      "verified_by": "The regular permutation module of the cyclic group of order two over the field of two elements has one orbit and a one-dimensional fixed space, but has no trivial direct summand. In the nonmodular case the orbit sums form a basis of invariants and count exactly the trivial summands.",
+      "id": "C108"
+    },
+    {
+      "printed_page": "322",
+      "section": "Chapter VII, §43",
+      "place": "Exercise 8, parenthetical reference",
+      "original": "\\[(See (32.3).\\]",
+      "corrected": "\\[See (32.3).\\]",
+      "reason": "The opening round parenthesis has no matching closing parenthesis.",
+      "verified_by": "The printed bracketed reference and its target (32.3).",
+      "id": "C109"
+    },
+    {
+      "printed_page": "324",
+      "section": "Chapter VII, §44",
+      "place": "Theorem (44.2)",
+      "original": "and $L$ let be a left $K R$-module",
+      "corrected": "and let $L$ be a left $K R$-module",
+      "reason": "The words let and L are transposed.",
+      "verified_by": "The printed theorem and its module construction.",
+      "id": "C110"
+    },
+    {
+      "printed_page": "326",
+      "section": "Chapter VII, §44",
+      "place": "Proof of (44.3), double-coset correspondence",
+      "original": "in $G_1 times G_2$",
+      "corrected": "in $G times G$",
+      "reason": "The tensor-product formula specializes the preceding dictionary to two copies of G. The diagonal subgroup is a subgroup of G times G.",
+      "verified_by": "The four-row dictionary and the map (x,y) to x inverse times y, whose double cosets are those of H1 and H2 in G.",
+      "id": "C111"
+    },
+    {
+      "printed_page": "327",
+      "section": "Chapter VII, §44",
+      "place": "Proof of (44.5), tensor decomposition",
+      "original": "by Theorem (44.2)",
+      "corrected": "by Theorem (44.3)",
+      "reason": "The direct-sum tensor-product decomposition is Theorem (44.3); (44.2) is the subgroup theorem.",
+      "verified_by": "The displayed induced tensor product is exactly the decomposition stated in (44.3).",
+      "id": "C112"
+    },
+    {
+      "printed_page": "327",
+      "section": "Chapter VII, §44",
+      "place": "Proof of (44.5), final tensor factor",
+      "original": "$(L_2^((x)))^* ⊗ L_1^((y))$",
+      "corrected": "$(L_1^((x)))^* ⊗ L_2^((y))$",
+      "reason": "The two module indices are interchanged. The preceding invariant-space calculation uses the conjugate contragredient of L1 and the conjugate of L2.",
+      "verified_by": "Their intertwining number is i(L1 conjugated by x,L2 conjugated by y), and the preceding line has exactly these two tensor factors.",
+      "id": "C113"
+    },
+    {
+      "printed_page": "328",
+      "section": "Chapter VII, §45",
+      "place": "Proof of (45.2), after (45.3)",
+      "original": "all $(H,H)$-double cosets $D$ in $H$",
+      "corrected": "all $(H,H)$-double cosets $D$ in $G$",
+      "reason": "Mackey's sum ranges over the double cosets of H in the ambient group G. The following condition explicitly considers x outside H.",
+      "verified_by": "The sum in (45.3). For H trivial and G nontrivial the printed range would have only the identity coset and falsely imply that the regular induced representation is irreducible.",
+      "id": "C114"
+    },
+    {
+      "printed_page": "346",
+      "section": "Chapter VII, §50",
+      "place": "Definition (50.1) and the following induced-module construction",
+      "original": "$K$-subspaces $M_1,dots.c,M_r$; let $L$ be a left $K H$-module",
+      "corrected": "non-zero $K$-subspaces $M_1,dots.c,M_r$; let $L$ be a non-zero left $K H$-module",
+      "reason": "Zero summands must be excluded. Otherwise the system consisting of M and zero is imprimitive and intransitive even for a simple M, contradicting (50.4). The following construction must use a nonzero inducing module for the same definition.",
+      "verified_by": "Take any nonzero simple trivial KG-module M and the direct sum M plus zero. The zero space is its own orbit, so the system is not transitive. With all summands nonzero, a direct sum has distinct summands, the coset correspondence in (50.2) applies, and the proof of (50.4) is valid. The author's allowance of a single summand is unchanged.",
+      "id": "C115"
+    },
+    {
+      "printed_page": "347",
+      "section": "Chapter VII, §50",
+      "place": "Proof of (50.3), set of summands",
+      "original": "$X={M_1,dots.c,M_n}$",
+      "corrected": "$X={M_1,dots.c,M_r}$",
+      "reason": "The system of imprimitivity has r summands, as in the definition and the preceding statement; n is not its index.",
+      "verified_by": "Definition (50.1), statement (50.3) and the original subscript on printed347, independently read.",
+      "id": "C116"
+    },
+    {
+      "printed_page": "351",
+      "section": "Chapter VII, §51",
+      "place": "Introduction to Theorem (51.7)",
+      "original": "Now we come the main theorem",
+      "corrected": "Now we come to the main theorem",
+      "reason": "The preposition to is missing.",
+      "verified_by": "Grammar and the printed sentence.",
+      "id": "C117"
+    },
+    {
+      "printed_page": "351",
+      "section": "Chapter VII, §51",
+      "place": "Proof of (51.7), fixed-i isomorphism",
+      "original": "$sum xi_j l_j -> sum xi_j m_(j i)$",
+      "corrected": "$sum xi_j l_j -> sum xi_j m_(i j)$",
+      "reason": "The first index labels the chosen copy of L and is fixed; the second indexes the basis of that copy.",
+      "verified_by": "The basis is indexed by1≤i≤t and1≤j≤d. Holding i fixed gives the KH-isomorphism into its copy of L; the next displayed tensor-basis identification uses m_ij. With t=1,d=2 the printed m_21 is not even a defined basis element.",
+      "id": "C118"
+    },
+    {
+      "printed_page": "355",
+      "section": "Chapter VII, §51",
+      "place": "Exercise 1, lifting a PGL homomorphism",
+      "original": "$pi^(-1) lr((g))$",
+      "corrected": "$pi^(-1) lr((rho(g)))$",
+      "reason": "The domain of pi inverse is PGL(M), whereas g belongs to G. The specified homomorphism rho maps g to the coset to be lifted.",
+      "verified_by": "The preceding arbitrary homomorphism rho:G→PGL(M), the quotient map pi:GL(M)→PGL(M), and the required choice T(1)=1.",
+      "id": "C119"
+    },
+    {
+      "printed_page": "359",
+      "section": "Chapter VII, §53",
+      "place": "Definition (53.2), multiplication in the multiplier",
+      "original": "$alpha,alpha' in M$",
+      "corrected": "$lr({alpha}),lr({alpha'}) in M$",
+      "reason": "The elements of M are equivalence classes of factor sets, not the factor sets themselves.",
+      "verified_by": "The immediately preceding definition of M and the displayed product {alpha}{alpha prime}={alpha alpha prime}; original printed359 omits the class braces.",
+      "id": "C120"
+    },
+    {
+      "printed_page": "363",
+      "section": "Chapter VII, §53",
+      "place": "Proof of (53.7), representatives after the central embedding",
+      "original": "cosets of $N$ in $G$",
+      "corrected": "cosets of $N$ in $G^*$",
+      "reason": "The representatives are ordered pairs in the constructed extension $G^*$, whose quotient by $N$ is $G$.",
+      "verified_by": "The construction of G*, the embedding of N into G*, and the following isomorphism G*/N to G.",
+      "id": "C121"
+    },
+    {
+      "printed_page": "365",
+      "section": "Chapter VII, §53",
+      "place": "Corollary (53.18)",
+      "original": "Let $H$ be any any abelian normal subgroup of $G$",
+      "corrected": "Let $H$ be any abelian normal subgroup of $G$",
+      "reason": "The word any is duplicated.",
+      "verified_by": "The original corollary on printed365.",
+      "id": "C122"
+    },
+    {
+      "printed_page": "367",
+      "section": "Chapter VIII introduction",
+      "place": "First paragraph",
+      "original": "far more material than that is actually needed",
+      "corrected": "far more material than is actually needed",
+      "reason": "The comparative clause has an intrusive that.",
+      "verified_by": "The full original introductory paragraph; removing the redundant word preserves its meaning.",
+      "id": "C123"
+    },
+    {
+      "printed_page": "376",
+      "section": "Chapter VIII, §54",
+      "place": "Equations (54.17) and (54.18), final summands",
+      "original": "$e M_(i_j)=e A e m_(i_j)+M_(i_j+1)$ and $e M_(i_j)=K m_(i_j)+M_(i_j+1)$",
+      "corrected": "$e M_(i_j)=e A e m_(i_j)+e M_(i_j+1)$ and $e M_(i_j)=K m_(i_j)+e M_(i_j+1)$",
+      "reason": "Applying e to the preceding module equality also multiplies the final summand by e.",
+      "verified_by": "Take A=K×K,M=A,e=(1,0),N=0 and composition series A⊃0×K⊃0. For i1=1 and m_i1=e, each original right side is A, while eM1=K×0. Both corrected displays follow by applying e to the preceding equality; all hypotheses hold.",
+      "id": "C124"
+    },
+    {
+      "printed_page": "377",
+      "section": "Chapter VIII, §55",
+      "place": "Opening paragraph",
+      "original": "that $A$ and each of its submodules possesses a composition series",
+      "corrected": "that $A$ and each of its submodules possess a composition series",
+      "reason": "The compound subject joined by and requires the plural verb.",
+      "verified_by": "The complete opening paragraph of the original section.",
+      "id": "C125"
+    },
+    {
+      "printed_page": "384",
+      "section": "Chapter VIII, §56",
+      "place": "Exercise 3(d), domain of the functional",
+      "original": "for all $f in M$, $x in M$",
+      "corrected": "for all $f in M'$, $x in M$",
+      "reason": "The functional f belongs to the dual module M prime, as defined in the preceding part.",
+      "verified_by": "Parts(c) and(d), the formula u(f tensor x)=f(u)x, and the definition M prime=Hom_A(M,A).",
+      "id": "C126"
+    },
+    {
+      "printed_page": "384",
+      "section": "Chapter VIII, §56",
+      "place": "Exercise 3(e), side of the ideals",
+      "original": "a left ideal; the left ideals",
+      "corrected": "a right ideal; the right ideals",
+      "reason": "Part(c) explicitly regards these endomorphisms as right operators. Multiplication on the right preserves the functional factor in each rank-one operator.",
+      "verified_by": "For right composition, (f tensor x)B=f tensor B(x). Over F2 with M=F2 squared, take N prime spanned by the first coordinate functional, T(u1,u2)=(u1,0), B(u1,u2)=(u2,0). T belongs to N prime tensor M but BT=B does not. Exact exhaustive matrix checks over F2 confirm right closure and the failed left closure. The right-operator convention is also required by(f), since End_A(_A A) is then A, which has the stated left minimum condition.",
+      "id": "C127"
+    },
+    {
+      "printed_page": "384",
+      "section": "Chapter VIII, §56",
+      "place": "Exercise 3(e), bijection hypothesis",
+      "original": "the mapping $N' -> N' ⊗ M$ is a one-to-one correspondence",
+      "corrected": "if $lmodule(A,A)$ is a direct summand of a finite direct sum of copies of $M$, the mapping $N' -> N' ⊗ M$ is a one-to-one correspondence",
+      "reason": "A finitely generated projective module alone need not detect a nonzero submodule of its dual. The added condition supplies the trace identity needed for injectivity.",
+      "verified_by": "Counterexample: A is the upper triangular two-by-two matrix ring over F2, M=Ae11, M prime=e11A, and N prime=F2 e12. Every rank-one operator from N prime is zero since e12 e11=0, so N prime and zero have the same image. Under the added condition choose g_j,x_j with sum g_j(x_j)=1; evaluation by the g_j recovers any f from its rank-one operators. For a right ideal J the inverse submodule is the sum of all g composed with eta, g in M prime, eta in J; the finite dual basis gives J back. Both computations were checked independently.",
+      "id": "C128"
+    },
+    {
+      "printed_page": "384",
+      "section": "Chapter VIII, §56",
+      "place": "Exercise 6, ideal hypothesis",
+      "original": "an ideal $I$ in $R$",
+      "corrected": "a non-zero ideal $I$ in $R$",
+      "reason": "The zero module is projective but the displayed inverse-ideal identity cannot hold for the zero ideal.",
+      "verified_by": "For I=0 all products mu_i alpha_i are zero, so their sum cannot equal1. The later assertion that every ideal of a Dedekind ring is projective remains valid for zero and is unchanged.",
+      "id": "C129"
+    },
+    {
+      "printed_page": "387",
+      "section": "Chapter VIII, §57",
+      "place": "Proof of (57.5), direct-sum case",
+      "original": "by defining $phi'_0$ arbitrarily on $u$",
+      "corrected": "by defining $phi'_0 lr((u))=0$",
+      "reason": "The cyclic summand can have torsion, so its generator cannot be assigned an arbitrary value. The zero map always extends across this direct summand.",
+      "verified_by": "For a cyclic group Zu of order2, P0=0 and divisible target G=Q, the choice phi prime0(u)=1 is not a homomorphism. Zero on Zu and the old map on P0 define a homomorphism on the direct sum.",
+      "id": "C130"
+    },
+    {
+      "printed_page": "387",
+      "section": "Chapter VIII, §57",
+      "place": "Proof of (57.5), scalar ring",
+      "original": "an $A$-homomorphism extending $phi_0$",
+      "corrected": "a $ZZ$-homomorphism extending $phi_0$",
+      "reason": "The modules and the constructed map in this lemma are over the integers; no A-action is given.",
+      "verified_by": "The full lemma begins with Z-modules P,R,G, and its extension satisfies additivity and integer linearity.",
+      "id": "C131"
+    },
+    {
+      "printed_page": "387",
+      "section": "Chapter VIII, §57",
+      "place": "Proof of (57.6), generators of G",
+      "original": "in one-to-one correspondence with the basis ${x_i}$",
+      "corrected": "in one-to-one correspondence with the set of generators ${x_i}$",
+      "reason": "The preceding sentence chooses generators of the arbitrary abelian group $G$, which need not have a basis. The free basis is the set of $y_i$ in $F$.",
+      "verified_by": "The group Z/2 has generators but no Z-basis. The free module F on corresponding y_i maps onto G by y_i to x_i, exactly as the proof needs.",
+      "id": "C132"
+    },
+    {
+      "printed_page": "390",
+      "section": "Chapter VIII, §57",
+      "place": "Lemma (57.12), related extension inside T",
+      "original": "a submodule $N'$ of $T$ containing $N$",
+      "corrected": "a submodule $N'$ of $T$ containing $M$",
+      "reason": "The extension N is abstract and need not itself lie in T. Its constructed image contains the common submodule M.",
+      "verified_by": "The proof extends the identity on M to an embedding epsilon prime:N→T and takes N prime=epsilon prime(N), which is isomorphic to N and contains M.",
+      "id": "C133"
+    },
+    {
+      "printed_page": "392",
+      "section": "Chapter VIII, §57",
+      "place": "Proof of (57.14), ordered pairs",
+      "original": "$(P',eta') >= (P,eta'')$",
+      "corrected": "$(P',eta') >= (P'',eta'')$",
+      "reason": "The second homomorphism has domain P double prime, as the immediately following containment and extension conditions specify.",
+      "verified_by": "The original condition is P prime containing P double prime and eta prime extending eta double prime. Its ordered pair must use that same domain.",
+      "id": "C134"
+    },
+    {
+      "printed_page": "405",
+      "section": "Chapter VIII, §59",
+      "place": "Proof of (59.3), final summand",
+      "original": "This summand together with $M_i$ form a direct summand",
+      "corrected": "This summand together with $M_i$ forms a direct summand",
+      "reason": "The subject This summand is singular; together with does not make it plural.",
+      "verified_by": "The original final paragraph of the proof on printed405.",
+      "id": "C135"
+    },
+    {
+      "printed_page": "406",
+      "section": "Chapter VIII, §59",
+      "place": "Proof of (59.6), double-centralizer lemma",
+      "original": "By Lemmas (26.5) and (59.4)",
+      "corrected": "By Lemmas (26.6) and (59.4)",
+      "reason": "The reduction from a direct sum of copies of M to M uses (26.6), not the preceding regular-module lemma.",
+      "verified_by": "Lemma26.6 states that the double-centralizer property of M to a finite direct power implies it for M. Lemma26.5 concerns only the regular module. The separate correct reference26.5 in59.4 is unchanged.",
+      "id": "C136"
+    },
+    {
+      "printed_page": "406",
+      "section": "Chapter VIII, §59",
+      "place": "Proof of (59.7), idempotent endomorphism",
+      "original": "$P e$ is an $R$-direct summand of $R$",
+      "corrected": "$P e$ is an $R$-direct summand of $P$",
+      "reason": "The idempotent belongs to the endomorphism ring of P and projects P onto Pe.",
+      "verified_by": "P=Pe plus P(1-e), with zero intersection, as R-modules. Taking R=K,P=K squared,e=1 shows that Pe need not even embed in R.",
+      "id": "C137"
+    },
+    {
+      "printed_page": "406",
+      "section": "Chapter VIII, §59",
+      "place": "Proof of (59.7), auxiliary Hom bimodule",
+      "original": "If $N$ happens to be a right $T$-module",
+      "corrected": "If $N$ happens to be an $(R,T)$-bimodule",
+      "reason": "The right T-action must commute with the given left R-action for postmultiplication to preserve R-linear maps.",
+      "verified_by": "For R=K×K acting diagonally on N=K squared and T=M2(K) acting on the right by matrices, P=N and the identity are R-linear, but postcomposition with the coordinate swap is not. The required commutation gives (ft)(rp)=r(ft)(p). The application N=M in the proof already has this bimodule property, so the theorem and subsequent proof are unchanged.",
+      "id": "C138"
+    },
+    {
+      "printed_page": "408",
+      "section": "Chapter VIII, §59",
+      "place": "After (59.10), restriction map",
+      "original": "$(Phi f)(phi a)=f(phi a)$ for $a in A$",
+      "corrected": "$(Phi f)(a)=f(phi a)$ for $a in A$",
+      "reason": "The domain of the restricted map Phi f is A. The element phi a lies in B and is an argument of f.",
+      "verified_by": "The displayed arrow59.10 has codomain Hom_S(A,Hom_R(P,N)); its map is precomposition by phi:A→B, so evaluation is at a, not phi a.",
+      "id": "C139"
+    },
+    {
+      "printed_page": "412",
+      "section": "Chapter IX, §60",
+      "place": "Final coefficient display",
+      "original": "$sum_(i=1)^n (a' tau_i lr((n)))m_i$",
+      "corrected": "$sum_(i=1)^n (a' tau_i)(a)m_i$",
+      "reason": "The transformed coefficient functional is evaluated at the algebra element a, not at the number n of basis vectors.",
+      "verified_by": "The preceding definition is (a prime tau)(a)=tau(a a prime), and the preceding sum has coefficients tau_i(a a prime). The native final display on printed412 instead has n.",
+      "id": "C140"
+    },
+    {
+      "printed_page": "415",
+      "section": "Chapter IX, §61",
+      "place": "Condition (iii) of (61.3)",
+      "original": "con-contains no left or right ideals different from zero",
+      "corrected": "contains no left or right ideals different from zero",
+      "reason": "The previous line ends with con-, but the next line repeats the complete word contains.",
+      "verified_by": "The native original page415 has the duplicated initial syllable across the line break.",
+      "id": "C141"
+    },
+    {
+      "printed_page": "415",
+      "section": "Chapter IX, §61",
+      "place": "Proof of (61.3), non-degeneracy",
+      "original": "Then $f$ is a non-degenerate because $theta$ is a $K$-isomorphism",
+      "corrected": "Then $f$ is non-degenerate because $theta$ is a $K$-isomorphism",
+      "reason": "The article has no following noun.",
+      "verified_by": "The original complete page415 and the immediately preceding definition of f.",
+      "id": "C142"
+    },
+    {
+      "printed_page": "416",
+      "section": "Chapter IX, §61",
+      "place": "Proof of (61.3), implication (ii) to (iv)",
+      "original": "The assertions made in (ii) are now immediate",
+      "corrected": "The assertions made in (iv) are now immediate",
+      "reason": "The preceding annihilator identities establish condition (iv). Condition (ii) is the bilinear-form hypothesis already assumed.",
+      "verified_by": "Conditions(ii) and(iv) on printed415 and the complete implication on416; the dimensions and double-annihilator assertions are exactly(iv).",
+      "id": "C143"
+    },
+    {
+      "printed_page": "416",
+      "section": "Chapter IX, §61",
+      "place": "Proof of (61.3), quasi-Frobenius property",
+      "original": "we know that, $A$ is a quasi-Frobenius algebra",
+      "corrected": "we know that $A$ is a quasi-Frobenius algebra",
+      "reason": "The conjunction that is not separated from its clause by a comma.",
+      "verified_by": "The original complete paragraph proving (iv) implies (i).",
+      "id": "C144"
+    },
+    {
+      "printed_page": "418",
+      "section": "Chapter IX, §61",
+      "place": "Proof of (61.12), number of summands",
+      "original": "a direct sum of certain number $d$ of copies",
+      "corrected": "a direct sum of a certain number $d$ of copies",
+      "reason": "The singular count noun number requires an article here.",
+      "verified_by": "The native original first sentence of this proof.",
+      "id": "C145"
+    },
+    {
+      "printed_page": "421",
+      "section": "Chapter IX, §62",
+      "place": "Tensor-module action, domain of the element",
+      "original": "$a(b ⊗ m)=a b ⊗ m$, $a,b in A$, $m in A$",
+      "corrected": "$a(b ⊗ m)=a b ⊗ m$, $a,b in A$, $m in M$",
+      "reason": "The second tensor factor belongs to the module M, not to the algebra A.",
+      "verified_by": "The immediately preceding construction A tensor_K M and the following mapping from M into that tensor module.",
+      "id": "C146"
+    },
+    {
+      "printed_page": "426",
+      "section": "Chapter IX, §62",
+      "place": "Converse projection construction",
+      "original": "$pi' in Hom_A lr((M,M))$",
+      "corrected": "$pi' in Hom_A lr((N,N))$",
+      "reason": "The displayed projection is an endomorphism of N whose image is M.",
+      "verified_by": "The preceding definition places pi prime in Hom_K(N,N). Applying Lemma62.8 to X pi makes this same endomorphism A-linear, and the following sentence states that it projects N onto M.",
+      "id": "C147"
+    },
+    {
+      "printed_page": "427",
+      "section": "Chapter IX, §63",
+      "place": "Explanation after Definition (63.1)",
+      "original": "a $K H$-module $M$ is $(G,H)$-projective",
+      "corrected": "a $K G$-module $M$ is $(G,H)$-projective",
+      "reason": "Relative projectivity is defined for a KG-module with its restriction to H. The surrounding quotient and splitting maps require its G-action.",
+      "verified_by": "Definition63.1 immediately above, the KG-homomorphism onto M in the same paragraph, and the following theorems all use a KG-module M. A KH-module alone need not have a G-action.",
+      "id": "C148"
+    },
+    {
+      "printed_page": "427",
+      "section": "Chapter IX, §63",
+      "place": "Theorem (63.2), module in the statement",
+      "original": "concerning a left $K G$-modules $M$",
+      "corrected": "concerning a left $K G$-module $M$",
+      "reason": "The statement concerns the single module M.",
+      "verified_by": "The native theorem statement on printed427 and its three equivalent conditions.",
+      "id": "C149"
+    },
+    {
+      "printed_page": "431",
+      "section": "Chapter IX, §64",
+      "place": "Opening paragraph, parenthetical references",
+      "original": "(see, however, Jans [1], and Curtis and Jans [1].",
+      "corrected": "(see, however, Jans [1], and Curtis and Jans [1]).",
+      "reason": "The parenthesis opened before the references is not closed.",
+      "verified_by": "The final sentence of the original opening paragraph on printed431.",
+      "id": "C150"
+    },
+    {
+      "printed_page": "433",
+      "section": "Chapter IX, §64",
+      "place": "Proof of (64.6), algebra of the modules",
+      "original": "there exist $[G:1]$ different indecomposable $K P$-modules",
+      "corrected": "there exist $[G:1]$ different indecomposable $K G$-modules",
+      "reason": "The theorem and the bound being characterized concern KG-modules. Lemma 64.2 instead gives exactly [P:1] indecomposable KP-modules.",
+      "verified_by": "The original line in the proof, the statement64.6, and the argument using64.1. For G=C_p times C_2 in odd characteristic over a splitting field, KG has2p such modules while KP has p.",
+      "id": "C151"
+    },
+    {
+      "printed_page": "434",
+      "section": "Chapter IX, §64",
+      "place": "Proof of (64.6), simple socles",
+      "original": "$M_(i 1)=M_(k 1)$ implies $i=k$",
+      "corrected": "$M_(i 1)≅M_(k 1)$ implies $i=k$",
+      "reason": "The preceding sentence gives isomorphic simple socles, and Theorem 58.12 distinguishes their isomorphism classes.",
+      "verified_by": "The native final paragraph of the proof, its preceding isomorphism, and Theorem58.12. Equality of chosen subspaces does not express the inference used here.",
+      "id": "C152"
+    },
+    {
+      "printed_page": "435",
+      "section": "Chapter IX, §64",
+      "place": "Exercise 1, bibliographical citation",
+      "original": "Wallace [2]",
+      "corrected": "Wallace [3]",
+      "reason": "The bibliography has no Wallace item 2. The retained item 3 contains a lemma that proves the exercise.",
+      "verified_by": "D. A. R. Wallace, Group algebras with central radicals, Proc. Glasgow Math. Assoc. 5 (1962), 103–108, Lemma 2 on page 104; DOI https://doi.org/10.1017/S2040618500034419. Apply the coset decomposition to the augmentation ideal of the normal Sylow subgroup and use the semisimple quotient K[G/P]. This argument does not require the solubility assumption of the later Lemmas 7 and 8; no claim is made about the intended original citation.",
+      "id": "C153"
+    },
+    {
+      "printed_page": "441",
+      "section": "Chapter IX, §66",
+      "place": "Symmetric group algebra, linear functional",
+      "original": "define the linear function $lambda$ on $G$",
+      "corrected": "define the linear function $lambda$ on $A$",
+      "reason": "The functional takes a linear combination of group elements as its argument, so its domain is the group algebra A=KG.",
+      "verified_by": "The original sentence and the immediately following formula lambda(sum alpha_g g)=alpha_1. This is the symmetrizing functional on A.",
+      "id": "C154"
+    },
+    {
+      "printed_page": "444",
+      "section": "Chapter IX, §66",
+      "place": "Proof of (66.13), projection endomorphism",
+      "original": "$pi$ belongs to $Hom_C lr((R,M))$",
+      "corrected": "$pi$ belongs to $Hom_C lr((M,M))$",
+      "reason": "The projection is defined on M with image R, and is used as an endomorphism of M.",
+      "verified_by": "The original sentence calls pi a projection of M upon R and then evaluates pi x for every x in M. The invoked proof of66.9 represents it by left multiplication on M.",
+      "id": "C155"
+    },
+    {
+      "printed_page": "446",
+      "section": "Chapter IX, §66",
+      "place": "Right identity of the nucleus, pairing arguments",
+      "original": "$epsilon=sum tau lr((psi_i^0,x_i^0))$",
+      "corrected": "$epsilon=sum tau lr((x_i^0,psi_i^0))$",
+      "reason": "The pairing takes a module vector first and a dual vector second.",
+      "verified_by": "The domain tau:M times M-star in66.5 and the earlier definition of the same identity element. The original reverses these argument types in this occurrence.",
+      "id": "C156"
+    },
+    {
+      "printed_page": "447",
+      "section": "Chapter IX, §66",
+      "place": "Hypotheses in the module correspondence",
+      "original": "all the hypothesis",
+      "corrected": "all the hypotheses",
+      "reason": "The plural quantifier all requires the plural noun hypotheses.",
+      "verified_by": "The native original sentence on printed447.",
+      "id": "C157"
+    },
+    {
+      "printed_page": "448",
+      "section": "Chapter IX, §66",
+      "place": "Exercise 4, ideal associated with a component",
+      "original": "$tau(R,M^*)={a in A:a M subset R}$",
+      "corrected": "$tau(R,M^*)={a in A_M:a M subset R}$",
+      "reason": "The pairing takes its values in the nucleus $A_M$. Elements of the annihilator of $M$ otherwise satisfy the right-hand condition without belonging to its left-hand side.",
+      "verified_by": "Take A=K times K with symmetrizing functional (a,b) mapping to a+b, M=K acted on by its first coordinate, and R=M. Then A_M=K times0, the left side is K times0, but the original right side is all of A. For a in A_M the identity epsilon of A_M gives a=a epsilon=sum tau(a x_i^0,psi_i^0), which belongs to tau(R,M-star) when aM is contained in R. The reverse inclusion follows from66.12.",
+      "id": "C158"
+    },
+    {
+      "printed_page": "463",
+      "section": "Chapter X, §69",
+      "place": "Hint to Exercise 1, scalar-extension chain",
+      "original": "$C ⊗_K E=K(alpha) ⊗_K E ≅ E(alpha) ≅ E[X] slash (f(X))$",
+      "corrected": "$C ⊗_K E=K(alpha) ⊗_K E ≅ E[X] slash (f(X))$",
+      "reason": "The tensor product can be a product of fields, whereas the compositum E(alpha) is a field. The unnecessary intermediate isomorphism is removed.",
+      "verified_by": "Take C=E=complex numbers and K=real numbers. Then C tensor_R C is isomorphic to C times C, while E(alpha)=C for alpha=i. Base change of K[X]/(f) gives E[X]/(f); the author's following square-free factorization and Chinese-remainder decomposition are preserved exactly.",
+      "id": "C159"
+    },
+    {
+      "printed_page": "464",
+      "section": "Chapter X, §70",
+      "place": "Definition of a representation over k",
+      "original": "a left $k G$-module, In other words,",
+      "corrected": "a left $k G$-module. In other words,",
+      "reason": "The complete sentence ends before the following capitalized sentence.",
+      "verified_by": "The native original opening paragraph on printed464.",
+      "id": "C160"
+    },
+    {
+      "printed_page": "467",
+      "section": "Chapter X, §70",
+      "place": "Proof of (70.5), scalar extension",
+      "original": "$T^F$ is an $F$-representation of $A ⊗_F F$",
+      "corrected": "$T^F$ is an $F$-representation of $A ⊗_K F$",
+      "reason": "The algebra A is defined over K, and its scalar extension to F is formed over K.",
+      "verified_by": "The native original line, the preceding displayed A tensor_K F, and the definition of scalar extension in Section12.",
+      "id": "C161"
+    },
+    {
+      "printed_page": "468",
+      "section": "Chapter X, §70",
+      "place": "Proof of (70.8), central scalar extension",
+      "original": "Then by (70.7), $gamma$ belongs also to the center of $\"env\"(U_i)$.",
+      "corrected": "Since $A_i K^*= \"env\"(U_i)$, $gamma$ belongs also to the center of $\"env\"(U_i)$.",
+      "reason": "The reference is circular: the proof of (70.7) invokes (70.8). Only the already established equality of the scalar span is needed.",
+      "verified_by": "The paragraph before70.8 identifies env(U_i) with the K-star linear span of A_i. A central gamma commutes with A_i and with scalar matrices, hence with their span; no tensor-product isomorphism is assumed.",
+      "id": "C162"
+    },
+    {
+      "printed_page": "471",
+      "section": "Chapter X, §70",
+      "place": "Conjugate representation, Galois group",
+      "original": "$U_i^sigma$, $sigma in G_(L slash k)$",
+      "corrected": "$U_i^sigma$, $sigma in G_(E slash k)$",
+      "reason": "The fixed Galois splitting field in this construction is E. No field L is defined here.",
+      "verified_by": "The first sentence of this construction on printed471 and the definition immediately before70.14 both use G_E/k.",
+      "id": "C163"
+    },
+    {
+      "printed_page": "472",
+      "section": "Chapter X, §70",
+      "place": "Proof of (70.15), irreducible representation",
+      "original": "If $U_i$ is the representation afforded by $M_i$",
+      "corrected": "If $U_i$ is the representation afforded by $M_(i 1)$",
+      "reason": "The irreducible submodule chosen in the preceding sentence is $M_(i 1)$; $M_i$ denotes an entire isotypic component and need not be irreducible.",
+      "verified_by": "The native paragraph begins by choosing M_i1 irreducible inside epsilon_i M^E, then applies70.18 to that same submodule and representation.",
+      "id": "C164"
+    },
+    {
+      "printed_page": "473",
+      "section": "Chapter X, §70",
+      "place": "After (70.20), center of the simple component",
+      "original": "$K_i$ is the center of $A^(K_i)$",
+      "corrected": "$K_i epsilon_i$ is the center of $epsilon_i A^(K_i)$",
+      "reason": "Theorem (70.5) applies to the simple component containing the specified minimal left ideal. The full scalar extension may have several central components.",
+      "verified_by": "The decomposition by conjugate primitive central idempotents in70.14–70.20 gives epsilon_i A^(K_i) simple with center K_i epsilon_i. The ideal A^(K_i) f_i belongs to that component. For t greater than1, the full scalar algebra has a larger product center.",
+      "id": "C165"
+    },
+    {
+      "printed_page": "482",
+      "section": "Chapter X, §71",
+      "place": "Proof before (71.6), bilinear forms",
+      "original": "non-degenerate associative bilinear forms forms on $A times A arrow K$",
+      "corrected": "non-degenerate associative bilinear forms on $A times A arrow K$",
+      "reason": "The word forms is repeated.",
+      "verified_by": "The native second paragraph on printed482.",
+      "id": "C166"
+    },
+    {
+      "printed_page": "490",
+      "section": "Chapter X, §72",
+      "place": "Equation (72.17)",
+      "original": "$a'_i a_i=1$",
+      "corrected": "$sum_(i=1)^n a'_i a_i=1$",
+      "reason": "The separability identity is a sum over the dual elements, not an assertion for each individual product.",
+      "verified_by": "Theorem71.6(iii), explicitly invoked in this proof, has the sum. The proof of72.16 immediately uses the summed identity. The native equation72.17 omits its summation sign.",
+      "id": "C167"
+    },
+    {
+      "printed_page": "496",
+      "section": "Chapter XI, §73",
+      "place": "Purity and completion of a basis",
+      "original": "$N$ is a pure $Z$-submodule of $N$",
+      "corrected": "$N$ is a pure $Z$-submodule of $M$",
+      "reason": "The statement concerns the inclusion N in M and completion of a basis of N to a basis of M.",
+      "verified_by": "The original paragraph, its preceding definition of purity, and the criterion16.17 explicitly cited in this sentence.",
+      "id": "C168"
+    },
+    {
+      "printed_page": "497",
+      "section": "Chapter XI, §73",
+      "place": "Rational span of a submodule",
+      "original": "a non-zero $Q G$-submodule $N$ of smaller $Q$-dimension",
+      "corrected": "a non-zero $Q G$-submodule of smaller $Q$-dimension",
+      "reason": "The subject is QN; the second N is extraneous.",
+      "verified_by": "The preceding sentence introduces the rational span QN of N and compares it with QM.",
+      "id": "C169"
+    },
+    {
+      "printed_page": "498",
+      "section": "Chapter XI, §73",
+      "place": "Corollary (73.12), coefficient ring of T",
+      "original": "Let $T$ be a $Q$-representation of $G$",
+      "corrected": "Let $T$ be a $Z$-representation of $G$",
+      "reason": "The conclusion requires a unimodular integral change of basis of an integral representation.",
+      "verified_by": "For the group of order two, the rational involution with rows (1,1/2) and (0,-1) is rationally equivalent to diag(1,-1), but cannot be conjugate to an integral matrix by a unimodular integral matrix: such conjugation preserves integrality in both directions. The surrounding construction concerns integral lattices.",
+      "id": "C170"
+    },
+    {
+      "printed_page": "499",
+      "section": "Chapter XI, §73",
+      "place": "Proof of (73.13), first two off-diagonal blocks",
+      "original": "We notice first that ... $W_(r 1)=0$. Then, from ... $W_(r 2)=0$.",
+      "corrected": "For $r>1$, we notice first that ... $W_(r 1)=0$. If $r>2$, then from ... $W_(r 2)=0$.",
+      "reason": "The argument compares distinct composition factors only when the indicated block is strictly below the diagonal.",
+      "verified_by": "With r=1 and W=(1), W_r1 is nonzero; with r=2 and W the identity, W_r2 is nonzero. The no-repeated-factor hypothesis instead gives W_rj=0 for j<r, which proves the unchanged upper-triangular conclusion. The cases r=1 and r=2 require no additional argument beyond these limits.",
+      "id": "C171"
+    },
+    {
+      "printed_page": "500",
+      "section": "Chapter XI, §73",
+      "place": "Binding functions, introductory paragraph",
+      "original": "integral representions",
+      "corrected": "integral representations",
+      "reason": "A syllable is omitted.",
+      "verified_by": "The original paragraph before Definition 73.14.",
+      "id": "C172"
+    },
+    {
+      "printed_page": "513",
+      "section": "Chapter XI, §74",
+      "place": "Canonical invariants, zero cyclotomic rank",
+      "original": "Four canonical invariants include the ideal class of $A$; arbitrary $k>=r>=0$, $n>=r>=0$ and an ideal class give those invariants.",
+      "corrected": "If $n=0$, then $M≅Z^k$ and no ideal class occurs. The four-invariant statement and arbitrary ideal-class construction are restricted to $n>0$.",
+      "reason": "A zero-rank cyclotomic part has no ideal-class invariant. The module then has trivial group action and is determined by its integral rank.",
+      "verified_by": "The original list and existence paragraph on printed513 explicitly permit n=0. In that case M_s=0, r=0 and M is the trivial lattice Z^k; choosing different fractional ideals cannot change it. Positive rank retains the original classification and proof.",
+      "id": "C173"
+    },
+    {
+      "printed_page": "517",
+      "section": "Chapter XI, §75",
+      "place": "Theorem (75.2), lattice spanning condition",
+      "original": "of $R$-rank $n$ such $M^*=K M$",
+      "corrected": "of $R$-rank $n$ such that $M^*=K M$",
+      "reason": "The conjunction that is missing.",
+      "verified_by": "The original theorem and its stable-lattice construction.",
+      "id": "C174"
+    },
+    {
+      "printed_page": "517",
+      "section": "Chapter XI, §75",
+      "place": "Proof of (75.2), generators of the lattice",
+      "original": "$M=sum_(j=1)^n G M_j^*$",
+      "corrected": "$M=sum_(j=1)^n G m_j^*$",
+      "reason": "The generators are the lowercase basis vectors introduced in the preceding line.",
+      "verified_by": "The immediately preceding decomposition M*=Km_1*+...+Km_n* and the right-hand set description in the same display.",
+      "id": "C175"
+    },
+    {
+      "printed_page": "523",
+      "section": "Chapter XI, §75",
+      "place": "Proof of (75.11), Step 2, right action",
+      "original": "$theta(p g)=p theta(g)$",
+      "corrected": "$theta(p g)=theta(p) g$",
+      "reason": "The map theta has domain P, and right linearity acts on theta(p).",
+      "verified_by": "The preceding definition of theta on P and the immediately following display g theta(p) - theta(p) g. The generator g is an element of G, so theta(g) is not defined here.",
+      "id": "C176"
+    },
+    {
+      "printed_page": "524",
+      "section": "Chapter XI, §75",
+      "place": "Remark before (75.15), definition of R_S",
+      "original": "the of set of all elements $K$",
+      "corrected": "the set of all elements of $K$",
+      "reason": "The preposition of is displaced.",
+      "verified_by": "The original definition of elements integral at each prime in S.",
+      "id": "C177"
+    },
+    {
+      "printed_page": "529",
+      "section": "Chapter XI, §75",
+      "place": "Equality of cohomology classes",
+      "original": "$[F]=[f]$ in $B(R_P T)$",
+      "corrected": "$[F]=[f]$ in $C(R_P T)$",
+      "reason": "The classes lie in the quotient C = B / B′.",
+      "verified_by": "The preceding line proves that f - F belongs to B′, and the next clause states the resulting surjectivity onto C.",
+      "id": "C178"
+    },
+    {
+      "printed_page": "531",
+      "section": "Chapter XI, §76",
+      "place": "After (76.2), splitting exact sequences of lattices",
+      "original": "Note that $k_0=0$ if and only if every exact sequence of $G$-modules splits.",
+      "corrected": "Note that if $k_0=0$, every exact sequence of $G$-modules splits.",
+      "reason": "The forward implication follows from (76.2). The converse fails for the chapter’s finite torsion-free lattices over an order.",
+      "verified_by": "Take R=Z_3, K=Q_3, A=K(pi) with pi^2=3, and G=R[pi]. This is a discrete valuation ring: v(a+b pi)=min(2v_3(a),2v_3(b)+1). Any finite R-torsion-free G-module is G-torsion-free, since the norm of a nonzero element of G is a nonzero scalar, and hence is free over G. All exact sequences of such lattices split. With the Frobenius form equal to the coefficient of pi in xy, dual bases are (1,pi) and (pi,1); I(G)=D(G)=G and c(x)=2 pi x. Theorem 75.19 therefore gives i(G)=2 pi G intersect R=3R, so k_0=1. Only the valid forward implication is used subsequently.",
+      "id": "C179"
+    },
+    {
+      "printed_page": "534",
+      "section": "Chapter XI, §76",
+      "place": "Theorem (76.11), strict bound",
+      "original": "greater that $2 k_0$",
+      "corrected": "greater than $2 k_0$",
+      "reason": "The comparative construction requires than.",
+      "verified_by": "The original theorem statement on printed page 534.",
+      "id": "C180"
+    },
+    {
+      "printed_page": "534",
+      "section": "Chapter XI, §76",
+      "place": "Proof of (76.11), first lower block",
+      "original": "$N_h^((1))$",
+      "corrected": "$N_g^((1))$",
+      "reason": "The identity is pointwise in the group element g.",
+      "verified_by": "All right-hand blocks are indexed by g. Direct block multiplication gives this lower block of X_1 inverse W_g X_1; the next page already uses N_g^(1).",
+      "id": "C181"
+    },
+    {
+      "printed_page": "535",
+      "section": "Chapter XI, §76",
+      "place": "Proof of (76.11), limit matrix X′",
+      "original": "$pi^(k-k_0)(D_1+pi D_2+dots)$ in the lower-left block",
+      "corrected": "$-pi^(k-k_0)(D_1+pi D_2+dots)$ in the lower-left block",
+      "reason": "The minus sign from each lower unipotent factor must remain in their product and limit.",
+      "verified_by": "The preceding matrices have lower-left blocks -pi^(k+j-1-k_0)D_j. Multiplication of [[I,0],[-a,I]] and [[I,0],[-b,I]] gives lower block -(a+b).",
+      "id": "C182"
+    },
+    {
+      "printed_page": "536",
+      "section": "Chapter XI, §76",
+      "place": "Corollary (76.16), coefficient ring",
+      "original": "$X_1$ unimodular over $R$",
+      "corrected": "$X_1$ unimodular over $R^*$",
+      "reason": "The given matrix X and its normalized unit factor have entries in the completed valuation ring.",
+      "verified_by": "The proof itself concludes correctly with R*. For a one-dimensional trivial representation, a unit in R* outside R cannot equal pi^a times an R-unit: valuation forces a=0.",
+      "id": "C183"
+    },
+    {
+      "printed_page": "538",
+      "section": "Chapter XI, §76",
+      "place": "Equation (76.21), scalar extension",
+      "original": "$hat(M)=hat(R)' ⊗_(hat(R)) hat(M)$",
+      "corrected": "$hat(M)'=hat(R)' ⊗_(hat(R)) hat(M)$",
+      "reason": "The module on the left is the extension to the larger residue ring.",
+      "verified_by": "The definitions just before the display give M′=R′ tensor M and hat(M)′=M′/P^kM′. The next sentence uses this primed module.",
+      "id": "C184"
+    },
+    {
+      "printed_page": "540",
+      "section": "Chapter XI, §76",
+      "place": "Alternative proof after (76.25), nontrivial projection",
+      "original": "an idempotent $phi$ such that $phi!=1$",
+      "corrected": "an idempotent $phi$ such that $phi!=0,1$",
+      "reason": "The chosen projection must be nontrivial to produce a nontrivial lifted decomposition.",
+      "verified_by": "A decomposition supplies a projection different from both zero and identity. The following inference f′!=0,1 requires both exclusions.",
+      "id": "C185"
+    },
+    {
+      "printed_page": "543",
+      "section": "Chapter XI, §77",
+      "place": "Proof of (77.1), condition for F_1",
+      "original": "Since $F_1$ also satisfies condition (75.8)",
+      "corrected": "Since $F_1$ also satisfies condition (75.7)",
+      "reason": "The required condition is the binding-function cocycle identity, not the innerness that is still being proved.",
+      "verified_by": "Equation 75.7 defines the cocycle identity; 75.8 gives the formula for an inner binding function. Subtracting an inner cocycle and dividing the R-linear map by pi preserves 75.7.",
+      "id": "C186"
+    },
+    {
+      "printed_page": "545",
+      "section": "Chapter XI, §77",
+      "place": "Metric on the completed order, diagonal case",
+      "original": "For $y in G^*$, take the maximal $t$ such that $y in x+P^(*t) G^*$ and set $rho(x,y)=2^(-t)$.",
+      "corrected": "For $y in G^*$, $y!=x$, take that maximal $t$ and set $rho(x,y)=2^(-t)$; set $rho(x,x)=0$.",
+      "reason": "For y=x there is no finite maximal exponent. The diagonal value must be defined separately.",
+      "verified_by": "The same paragraph establishes that the intersection of all P-adic neighborhoods is {x}. For distinct elements of the finite free order, the minimum of their coordinate valuations is finite; on the diagonal all differences vanish.",
+      "id": "C187"
+    },
+    {
+      "printed_page": "546",
+      "section": "Chapter XI, §77",
+      "place": "Proof of (77.10), residue of the lifted idempotent",
+      "original": "$overline(e)_1=overline(b)_1=epsilon_1$",
+      "corrected": "$overline(e)_1=overline(b)=epsilon_1$",
+      "reason": "Only $b=e a e$ is defined; no $b_1$ occurs in this argument.",
+      "verified_by": "The preceding computation gives b-bar=epsilon_1, and the limit of f_n(b) has that same residue. Only the extraneous subscript is removed.",
+      "id": "C188"
+    },
+    {
+      "printed_page": "552a",
+      "section": "Chapter XI, §78",
+      "place": "Step 3 of the proof of (78.3), invariant space",
+      "original": "$dim_K (T^* ⊗_K K M')$",
+      "corrected": "$dim_K lr((T^* ⊗_K K M))'$",
+      "reason": "The invariant space is that of the entire tensor product.",
+      "verified_by": "Theorem 43.14 identifies Hom_KH(T,KM) with the invariants of T* tensor KM. The following paragraph sets L=N tensor M and explicitly uses (KL)′. This restores that construction; it does not assert a counterexample to the printed dimension equality under the projectivity hypothesis.",
+      "id": "C189"
+    },
+    {
+      "printed_page": "553",
+      "section": "Chapter XI, §78",
+      "place": "Proof of (78.4), trivial ideal cases",
+      "original": "exclude the trivial case $I=0$",
+      "corrected": "exclude the trivial cases $I=0$ and $I=R$",
+      "reason": "The subsequent torsion argument requires $I$ to be a proper nonzero ideal.",
+      "verified_by": "For I=R, the hypothesis I(M/N)=M/N imposes no torsion condition: take M=R and N=0. The conclusion of the lemma is immediate for I=0 and I=R, so treating both first preserves the proof.",
+      "id": "C190"
+    },
+    {
+      "printed_page": "553",
+      "section": "Chapter XI, §78",
+      "place": "Proof of (78.5), domain of theta",
+      "original": "$theta:K H arrow.r K M$",
+      "corrected": "$theta:K X arrow.r K M$",
+      "reason": "The free module in this proof is $X$, and $theta$ is subsequently applied to $X$.",
+      "verified_by": "The same sentence defines X as a free RH-module of the same R-rank as M; the following image theta(X) uses precisely this domain.",
+      "id": "C191"
+    },
+    {
+      "printed_page": "554",
+      "section": "Chapter XI, §78",
+      "place": "Proof of (78.5), local freeness reference",
+      "original": "Theorem 77.13",
+      "corrected": "Theorem 77.14",
+      "reason": "The rational isomorphism criterion needed here is Theorem 77.14.",
+      "verified_by": "Theorem 77.14 identifies projective RH-modules over the local valuation ring from their K-extensions. Corollary 77.13 instead compares freeness with reduction for a completed order.",
+      "id": "C192"
+    },
+    {
+      "printed_page": "556",
+      "section": "Chapter XI, §78",
+      "place": "Theorem (78.9) and the first reduction in its proof",
+      "original": "Let $M$ be a projective $R H$-module; if $M_1$ and $M_2$ are projective left ideals",
+      "corrected": "Let $M$ be a non-zero projective $R H$-module; if $M_1$ and $M_2$ are non-zero projective left ideals",
+      "reason": "The conclusion requires a summand of full RH-rank and excludes the zero module.",
+      "verified_by": "For R=Z, H={1}, I=2Z and M=0, the asserted decomposition forces F=M_0=0, but I+ann(Z/M_0)=2Z is not Z. In the proof, I=R and M_1=M_2=0 would satisfy the printed hypotheses but cannot give 0≅RH direct-sum M_3. The nonzero ideals obtained from Lemma 78.8 have the required full rank.",
+      "id": "C193"
+    },
+    {
+      "printed_page": "557",
+      "section": "Chapter XI, §78",
+      "place": "Remark (2), both descriptions of projective modules",
+      "original": "a projective $R H$-module; every projective $R H$-module",
+      "corrected": "a non-zero projective $R H$-module; every non-zero projective $R H$-module",
+      "reason": "Both statements restate Theorem 78.9 and require its nonzero hypothesis.",
+      "verified_by": "The same remark specifies KM_0=KH. Thus F direct-sum M_0 and F direct-sum M_i have positive rank and cannot represent the zero module.",
+      "id": "C194"
+    },
+    {
+      "printed_page": "560",
+      "section": "Chapter XI, §79",
+      "place": "The two ideal assertions on pages560–561",
+      "original": "an $D_0$-ideal",
+      "corrected": "a $D_0$-ideal",
+      "reason": "The article before D must be a, not an.",
+      "verified_by": "Both original occurrences are visually confirmed: first X, then the image psi_i(X), is called a D_0-ideal. Only the article changes.",
+      "id": "C195"
+    },
+    {
+      "printed_page": "560",
+      "section": "Chapter XI, §79",
+      "place": "Step 1 of the proof of (79.1), comparison of class numbers",
+      "original": "is the same as the number of classes of $D_0$-ideals in $D$",
+      "corrected": "is at most the number of classes of $D_0$-ideals in $D$",
+      "reason": "The argument gives an injection into ideal classes; a general ideal need not be stable under the action of the entire order.",
+      "verified_by": "Take O=Z[i], A=Q(i) times Q(i), and G={(a,b) in O²:a=b modulo 2O}. On the first simple component D=Q(i), D_0=2O, while the image of G is O. Thus the G-lattices are O-ideals and have one class because O is Euclidean. The D_0-ideals O and N=Z+2iZ are inequivalent: 2O N is contained in N, but N is not O-stable, and multiplication by a nonzero scalar in the commutative field preserves O-stability. Hence there are at least two D_0-ideal classes. The weaker comparison is all that the finiteness proof requires.",
+      "id": "C196"
+    },
+    {
+      "printed_page": "566",
+      "section": "Chapter XI, §80",
+      "place": "Definition of the determinant ideal over K",
+      "original": "$delta_K lr((T))=(K N:T(K M))$",
+      "corrected": "$delta_K lr((T))=op(\"ord\") (K N:T(K M))$",
+      "reason": "The determinant ideal is the order ideal of the quotient, as in the adjacent definitions.",
+      "verified_by": "The preceding definition is delta(T)=ord(N:TM); the following localization definition also has ord. With the restored operator, (80.5) is K det(T), and scalar extension gives (80.6).",
+      "id": "C197"
+    },
+    {
+      "printed_page": "569",
+      "section": "Chapter XI, §81",
+      "place": "Step 3 of the proof of (81.2), fixed localization ideal",
+      "original": "Set $B=delta(T)$, a non-zero ideal in $R$.",
+      "corrected": "The sentence is omitted; $B=B_1 B_2$ remains the fixed ideal.",
+      "reason": "Redefining the fixed ideal can introduce primes outside the prescribed two factors and invalidate the following factorization.",
+      "verified_by": "Take R=Z, G=Z, M=N=Z, B_1=2Z, B_2=3Z, and T multiplication by5. The printed redefinition changes B from6Z to5Z; over Z_(5), the ideal5 cannot factor into ideals supported only at2 and3. Keeping the originally fixed B makes5 a unit in R_B and makes the stated construction valid.",
+      "id": "C198"
+    },
+    {
+      "printed_page": "569",
+      "section": "Chapter XI, §81",
+      "place": "Step 3 of the proof of (81.2), determinant ideal",
+      "original": "$delta_B lr((T))=(R_B N:T(R_B M))$",
+      "corrected": "$delta_B lr((T))=op(\"ord\") (R_B N:T(R_B M))$",
+      "reason": "The operator defining the order ideal is missing.",
+      "verified_by": "The definitions in §80 and the corresponding formula on the next page have ord. The product alpha_1⋯alpha_n R_B is the order ideal of the quotient.",
+      "id": "C199"
+    },
+    {
+      "printed_page": "570",
+      "section": "Chapter XI, §81",
+      "place": "Step 3 of the proof of (81.2), last summand",
+      "original": "$E_m x_m$",
+      "corrected": "$E_n x_n$",
+      "reason": "The basis and the preceding decomposition have n terms; m is not defined here.",
+      "verified_by": "Both preceding decompositions run from1 to n, and the following determinant product also runs from1 to n.",
+      "id": "C200"
+    },
+    {
+      "printed_page": "570",
+      "section": "Chapter XI, §81",
+      "place": "Definition (81.3), rational isomorphism condition",
+      "original": "if for each prime ideal $P$ in $R$, we have $M ∼_P N$",
+      "corrected": "if $M ∼_K N$ and for each prime ideal $P$ in $R$, we have $M ∼_P N$",
+      "reason": "The rational condition is needed when the Dedekind domain is a field.",
+      "verified_by": "The section defines equivalence modulo B only for nonzero ideals, so only nonzero prime ideals occur. For R=K=G=Q, M=Q and N=Q², the printed local condition is vacuous, contradicting the next assertion of K-equivalence. Adding that condition is redundant for a non-field and gives the natural genus for a field without restricting the rest of the section.",
+      "id": "C201"
+    },
+    {
+      "printed_page": "574",
+      "section": "Chapter XI, §81",
+      "place": "Definitions of phi and u, and introduction to (81.9)",
+      "original": "For each integral (non-zero) ideal $I$ in $R$; keeping assumptions (i) and (ii) and the preceding notation",
+      "corrected": "For each integral (non-zero) ideal $I$ in $R$ for which $R slash I$ is finite; keeping assumptions (i) and (ii) and the preceding notation, and assuming that $R slash i(G)$ is finite",
+      "reason": "The displayed numerical quotients of orbit counts require finite residue rings.",
+      "verified_by": "A general Dedekind domain need not have finite residue fields. For R=C[t], K=C(t), A=K×K and the order G={(a,b) in R²:a=b modulo t}, the cohomology of the two distinct rank-one simple factors is R/(t)=C. The elements with annihilator(t) form C*, and phi((t))=u((t))=|C*|, so the printed fraction is an undefined infinite-cardinal quotient, although there are exactly two scalar orbits. Finiteness of R/i(G) makes every R/I for I dividing i(G) finite, as required by the proof.",
+      "id": "C202"
+    },
+    {
+      "printed_page": "574",
+      "section": "Chapter XI, §81",
+      "place": "Proof of (81.8), first component of the image",
+      "original": "t(g(m)",
+      "corrected": "$t(g m)$",
+      "reason": "The extra opening parenthesis leaves the expression unbalanced.",
+      "verified_by": "The first component is alpha F_g m+t(gm), as follows by applying the displayed linear map to (F_g m,gm). The next displayed operator identity has t g.",
+      "id": "C203"
+    },
+    {
+      "printed_page": "575",
+      "section": "Chapter XI, §81",
+      "place": "Step 1 of the proof of (81.9), inner binding function",
+      "original": "$(alpha-alpha_P)[F] in B'(R_P N,R_P M)$",
+      "corrected": "$(alpha-alpha_P)F in B'(R_P N,R_P M)$",
+      "reason": "The group of inner binding functions contains functions rather than their quotient classes.",
+      "verified_by": "The ideal i(G) annihilates the quotient C=B/B′, so i(G)F is contained in B′. The congruence alpha=alpha_P modulo the relevant prime power yields the corrected membership of the function itself.",
+      "id": "C204"
+    },
+    {
+      "printed_page": "577",
+      "section": "Chapter XI, §81",
+      "place": "Step 3 of the proof of (81.9), cohomology indices",
+      "original": "$C(N_(j xi),M_(j eta))$",
+      "corrected": "$C(N_(i xi),M_(j eta))$",
+      "reason": "The fixed genus index of N is i; j indexes M.",
+      "verified_by": "The collection S(i,xi;j,eta) and the surrounding isomorphism both use N_i,xi and M_j,eta. The ranges of i and j need not even coincide. The invariance in (81.7) applies with those fixed genus indices.",
+      "id": "C205"
+    },
+    {
+      "printed_page": "578",
+      "section": "Chapter XI, §81",
+      "place": "Corollary (81.16), strict comparison",
+      "original": "Furthermore, if any $C(N_i,M_j)$ contains an element",
+      "corrected": "Furthermore, if $h$ is finite and any $C(N_i,M_j)$ contains an element",
+      "reason": "A strict finite orbit-count inequality remains strict after multiplication by h² only when h is finite.",
+      "verified_by": "Under the finite residue-ring hypothesis for (81.9), the sums in its two formulas are finite. Multiplication by a finite positive h² preserves strictness; multiplication by an infinite cardinal can identify different positive finite values. The preceding non-strict comparison and its equality condition are unchanged.",
+      "id": "C206"
+    },
+    {
+      "printed_page": "580",
+      "section": "Chapter XI, §81",
+      "place": "Proof of (81.22), multiplicity range",
+      "original": "$n(R_P G)$",
+      "corrected": "$n(R_P^* G)$",
+      "reason": "The multiplicities count indecomposables over the completed local group ring.",
+      "verified_by": "The preceding sentence decomposes R_P^* M into copies of the n(R_P^* G) indecomposables; the following set of multiplicities has precisely the same completed ring.",
+      "id": "C207"
+    },
+    {
+      "printed_page": "580",
+      "section": "Chapter XI, §81",
+      "place": "Proof of (81.22), partially ordered set",
+      "original": "the set of all such $t$-tuples (which arise from $R'G$-modules)",
+      "corrected": "the set of all non-zero such $t$-tuples (which arise from $R'G$-modules); first dispose of the immediate case $G=lr({1})$",
+      "reason": "Including the zero tuple makes it the unique minimal element and invalidates the concluding characterization of indecomposables.",
+      "verified_by": "For a nontrivial finite group, at least one prime divides its order; a nonzero torsion-free lattice has a nonzero completed localization and hence a nonzero tuple. Proper direct summands give strictly smaller tuples, so indecomposables correspond to minimal nonzero tuples. If G={1}, localization at the empty prime set gives R′=K and there is exactly one indecomposable finite-dimensional module; this case is handled before the tuple construction.",
+      "id": "C208"
+    },
+    {
+      "printed_page": "581",
+      "section": "Chapter XI, §81",
+      "place": "Concluding list of further references",
+      "original": "Faddeev [11]",
+      "corrected": "Faddeev [1]",
+      "reason": "The bibliography contains a single Faddeev item, numbered1.",
+      "verified_by": "The original bibliography on page661 lists D. K. Faddeev, On the semigroup of genera in the theory of integral representations, Izvestia Akad. Nauk SSSR28(1964),475–478, as item1. The concluding citation and the bibliography were both inspected.",
+      "id": "C209"
+    },
+    {
+      "printed_page": "583",
+      "section": "Chapter XII, Introduction",
+      "place": "Opening sentence",
+      "original": "a finite group of order of order $g$",
+      "corrected": "a finite group of order $g$",
+      "reason": "The phrase of order is repeated.",
+      "verified_by": "The original opening line below the chapter title on printed583.",
+      "id": "C210"
+    },
+    {
+      "printed_page": "588",
+      "section": "Chapter XII, §82",
+      "place": "Residue class of an integral character",
+      "original": "its residue class $overline(mu(x))$ in in $overline(K)$",
+      "corrected": "its residue class $overline(mu(x))$ in $overline(K)$",
+      "reason": "The preposition in is repeated across the line break.",
+      "verified_by": "The native original paragraph on printed588.",
+      "id": "C211"
+    },
+    {
+      "printed_page": "593",
+      "section": "Chapter XII, §83",
+      "place": "Completion of the ground field",
+      "original": "rather that $K$",
+      "corrected": "rather than $K$",
+      "reason": "The comparative construction requires than.",
+      "verified_by": "The native original paragraph before Theorem83.9 on printed593.",
+      "id": "C212"
+    },
+    {
+      "printed_page": "599",
+      "section": "Chapter XII, §84",
+      "place": "Equation (84.8), elementary divisors over the integers",
+      "original": "$\"el.div.\"(attach(Z,tl:t) Z)={g/g_1,dots,g/g_r}$",
+      "corrected": "$\"el.div.\"(attach(Z,tl:t) Z)=$ prime power factors of ${g/g_1,dots,g/g_r}$",
+      "reason": "Elementary divisors are the prime power factors of the diagonal entries, rather than arbitrary composite entries themselves.",
+      "verified_by": "Definitions16.20 and Proposition16.22, and the explicit rational-integral convention immediately before84.8. For G cyclic of order6 and p=2, r=3 and transpose(Z)Z is6 times a permutation matrix: its elementary divisors are three2s and three3s, not three6s. The corrected statement agrees with the next84.10.",
+      "id": "C213"
+    },
+    {
+      "printed_page": "602",
+      "section": "Chapter XII, §84",
+      "place": "Proof of (84.17), determination of the coefficient matrix",
+      "original": "since $Z$ has $p$-rank $r$",
+      "corrected": "by the orthogonality relations for ordinary characters",
+      "reason": "Full column rank does not permit cancellation on the right of a rectangular matrix. The ordinary character inner products determine each coefficient instead.",
+      "verified_by": "Z has s rows and r columns. For cyclic C6 at p=2, pairs of ordinary characters agree on the regular classes, giving a nonzero left kernel. The preceding lemma defines theta_i=p^e phi_i on regular classes and zero elsewhere. Ordinary character orthogonality gives a_im=(theta_i,zeta_m)=p^e/g times sum over regular classes of g_k phi_i(x_k) zeta_m(x_k inverse). Using84.1 and84.12, this equals p^e times sum_j (C inverse)_ij d_mj, proving the unchanged formula A=p^e C inverse transpose(D).",
+      "id": "C214"
+    },
+    {
+      "printed_page": "603",
+      "section": "Chapter XII, §84",
+      "place": "Proof of (84.18)",
+      "original": "let $q$ by any prime",
+      "corrected": "let $q$ be any prime",
+      "reason": "The verb is misspelled.",
+      "verified_by": "The first line on printed page 603.",
+      "id": "C215"
+    },
+    {
+      "printed_page": "603",
+      "section": "Chapter XII, §84",
+      "place": "Exercise 5, coefficient range",
+      "original": "complex numbers $alpha_1, dots, alpha_n$",
+      "corrected": "complex numbers $alpha_1, dots, alpha_r$",
+      "reason": "There is one coefficient for each of the r principal indecomposable characters.",
+      "verified_by": "Equation 84.19 and the accompanying hint sum over j from 1 to r.",
+      "id": "C216"
+    },
+    {
+      "printed_page": "604",
+      "section": "Chapter XII, §85",
+      "place": "Equation (85.2), block membership",
+      "original": "$delta_i in I_i$",
+      "corrected": "$delta_i in B_i$",
+      "reason": "The block idempotent belongs to the corresponding block $B_i$; the printed membership uses an undefined symbol.",
+      "verified_by": "The preceding decomposition defines the ideals B_i, and the same display identifies B_i with the group algebra times delta_i.",
+      "id": "C217"
+    },
+    {
+      "printed_page": "605",
+      "section": "Chapter XII, §85",
+      "place": "Equation (85.3), summand index",
+      "original": "$delta_j=sum_i epsilon_j$",
+      "corrected": "$delta_j=sum_i epsilon_i$",
+      "reason": "The summation ranges over the primitive idempotents indexed by $i$ in the block $B_j$.",
+      "verified_by": "The first equality in the same display is the direct sum of the corresponding principal indecomposable ideals. Its identity is the sum of their identities epsilon_i.",
+      "id": "C218"
+    },
+    {
+      "printed_page": "607",
+      "section": "Chapter XII, §85",
+      "place": "Quotient by the central-character kernel after (85.9)",
+      "original": "$overline(Lambda) slash ker overline(omega)^((j))$",
+      "corrected": "$overline(Lambda) slash ker overline(omega)^((i))$",
+      "reason": "The irreducible module is $Z_i$ and its central character has index $i$; $j$ indexes its block.",
+      "verified_by": "The preceding paragraph chooses Z_i in B_j and gives the kernel of omega-bar^(i) in (85.9). The quotient is by precisely that kernel.",
+      "id": "C219"
+    },
+    {
+      "printed_page": "609",
+      "section": "Chapter XII, §85",
+      "place": "Reference before (85.18)",
+      "original": "From equations (85.15) and (86.16)",
+      "corrected": "From equations (85.15) and (85.16)",
+      "reason": "The matrix block identity needed here is (85.16).",
+      "verified_by": "Equation (85.16), displayed at the top of this same page, states C_j=transpose(D_j)D_j. The character block restrictions in (85.15) give the following formulas (85.18) and (85.19).",
+      "id": "C220"
+    },
+    {
+      "printed_page": "623",
+      "section": "Chapter XII, §87",
+      "place": "End of the proof of (87.17), class index",
+      "original": "$psi_i(C_r)!=0$ for at least one $n$ for which $C'_n=0$",
+      "corrected": "$psi_i(C_n)!=0$ for at least one $n$ for which $C'_n=0$",
+      "reason": "The nonzero term is indexed by n in the preceding sum.",
+      "verified_by": "The immediately preceding equality 1=sum_n b-bar_in psi_i(C_n), restricted to C′_n=0, guarantees that at least one of those summands is nonzero.",
+      "id": "C221"
+    },
+    {
+      "printed_page": "624",
+      "section": "Chapter XII, §87",
+      "place": "Proof of (87.23), rewritten coefficient sum",
+      "original": "$sum_n b_(j n) psi_i(C_n)=overline(1)$",
+      "corrected": "$sum_n overline(b)_(j n) psi_i(C_n)=overline(1)$",
+      "reason": "The coefficients must be their residue classes in the same field as the central character values.",
+      "verified_by": "The hypothesis and Corollary 87.22 both have b-bar_jn. The rewritten sum changes its index condition, not its coefficients.",
+      "id": "C222"
+    },
+    {
+      "printed_page": "626",
+      "section": "Chapter XII, §87",
+      "place": "Proof of (87.29), intersection describing a normalizer class",
+      "original": "$cal(C)'=cal(C)_k inter N(H)$",
+      "corrected": "$cal(C)'=cal(C)_k inter C_G lr((H))$",
+      "reason": "Lemma 87.12 describes the intersection with the centralizer. Intersection with the whole normalizer can contain additional classes.",
+      "verified_by": "For G=A_7, p=2, x=(123), let H be the Klein four subgroup on {4,5,6,7}. Then C_G(x)=C_3 times A_4 and H is its Sylow 2-subgroup. The conjugate y=(456) normalizes H but acts nontrivially on H, so it does not centralize H. Thus the two intersections are different. Conversely, a p-regular class in N(H) with defect H has H as a Sylow subgroup of its centralizer in G: a larger p-subgroup S would have N_S(H)>H, contradicting that H is already Sylow in the centralizer inside N(H). Lemma 87.12 then gives precisely the corrected intersection as a single N(H)-class.",
+      "id": "C223"
+    },
+    {
+      "printed_page": "626",
+      "section": "Chapter XII, §87",
+      "place": "Proof of (87.29), concluding sentence",
+      "original": "Therefor we have shown",
+      "corrected": "Therefore we have shown",
+      "reason": "The concluding adverb is Therefore.",
+      "verified_by": "The original sentence following the class intersection.",
+      "id": "C224"
+    },
+    {
+      "printed_page": "628",
+      "section": "Chapter XII, §88",
+      "place": "Characterization of domination after (88.1)",
+      "original": "for each $F in B_i$ and each $F^* in B_j^*$",
+      "corrected": "for some $F in B_i$ and some $F^* in B_j^*$",
+      "reason": "Domination requires a corresponding pair of irreducible representations, not every pair.",
+      "verified_by": "If delta_i dominates delta_j*, inflate any simple representation F* of B_j*. Then F(delta_i)=F*(delta-hat_i)=I, so F belongs to B_i. Conversely such a pair detects delta_j* as a summand of delta-hat_i. Independent choices need not satisfy (88.1), even for H={1}: in characteristic three the principal block of S_3 contains the distinct trivial and sign representations. A block may also dominate several quotient blocks, as S_3 with H=C_3 shows.",
+      "id": "C225"
+    },
+    {
+      "printed_page": "632",
+      "section": "Chapter XII, §88",
+      "place": "Proof of (88.6), valuation of the multiplicity",
+      "original": "$nu(q)!=0$",
+      "corrected": "$nu(q)=0$",
+      "reason": "The multiplicity q is prime to p.",
+      "verified_by": "Here z=qnm, nu(m)=nu(w)-b, nu(n)=nu([G:W]), and nu(z)≤e-b. Additivity gives nu(z)=e-b+nu(q). Since q is a positive integer, nu(q)≥0, and hence nu(q)=0 and nu(z)=e-b.",
+      "id": "C226"
+    },
+    {
+      "printed_page": "634",
+      "section": "Chapter XII, §88",
+      "place": "Theorem (88.8), choice of orbit representatives",
+      "original": "choose a subsystem",
+      "corrected": "choose a complete subsystem",
+      "reason": "The chosen subsystem must meet every conjugacy orbit in order to give all blocks.",
+      "verified_by": "Pairwise nonconjugacy gives at most one representative per orbit, but does not guarantee existence. An empty or partial subsystem satisfies the printed condition and cannot give all blocks as the conclusion requires. Completeness supplies exactly the missing orbit-representative condition.",
+      "id": "C227"
+    },
+    {
+      "printed_page": "634",
+      "section": "Chapter XII, §88",
+      "place": "Hint to Exercise 1, central idempotent",
+      "original": "there is only one central idempotent",
+      "corrected": "there is only one non-zero central idempotent",
+      "reason": "Zero is also a central idempotent.",
+      "verified_by": "The group algebra of a finite p-group in characteristic p is local, with nilpotent augmentation ideal and residue field. Its only idempotents are0 and1. The block idempotents under consideration are nonzero, so the hint needs precisely that qualification.",
+      "id": "C228"
+    },
+    {
+      "printed_page": "634",
+      "section": "Chapter XII, §88",
+      "place": "Exercise 2, algebra containing the quotient block",
+      "original": "the block $B^*$ of $overline(K) G$",
+      "corrected": "the block $B^*$ of $overline(K) G^*$",
+      "reason": "$W$ is a representation of the quotient group $G^*$.",
+      "verified_by": "The exercise defines the representation Z of G by inflation from W of G*. Its two blocks therefore belong respectively to K-bar G and K-bar G*.",
+      "id": "C229"
+    },
+    {
+      "printed_page": "636",
+      "section": "Chapter XII, §89",
+      "place": "After (89.6), property of the decomposition matrix",
+      "original": "Both $D_j$ and $Phi_(j j)$ are unimodular over $R_P$",
+      "corrected": "$D_j$ has maximal $p$-rank and $Phi_(j j)$ is unimodular over $R_P$",
+      "reason": "The decomposition matrix can be rectangular, whereas unimodularity as defined in §16 requires a square inverse.",
+      "verified_by": "For G=C_p the only decomposition block is a column of p ones. The maximal p-rank y_j is already established after (85.20). It gives a unit maximal minor and hence a left inverse over R_P, which together with the inverse of Phi_jj justifies the divisibility conclusion in (89.6).",
+      "id": "C230"
+    },
+    {
+      "printed_page": "639",
+      "section": "Chapter XII, §90A",
+      "place": "Proof of (90.2), final Gram identity",
+      "original": "$overline(overline(Phi))^((x)) C^((x)) Phi^((x))$",
+      "corrected": "$attach(overline(overline(Phi))^((x)), tl: t) C^((x)) Phi^((x))$",
+      "reason": "The first factor must be transposed, as in the immediately preceding Gram product.",
+      "verified_by": "The preceding display has the transpose. Substituting Z=D Phi into the conjugate-transpose Gram product gives transpose(conjugate(Phi)) transpose(conjugate(D)) D Phi. The Cartan matrix replaces the two middle factors.",
+      "id": "C231"
+    },
+    {
+      "printed_page": "640",
+      "section": "Chapter XII, §90A",
+      "place": "After the block diagonal matrix",
+      "original": "Since every $z in C$ is conjugate",
+      "corrected": "Since every $z in G$ is conjugate",
+      "reason": "The group is G; no group C is defined here.",
+      "verified_by": "The preceding paragraph explicitly decomposes each element z of G into commuting p-singular and p-regular parts, giving a conjugate of one of the elements x_i y_j.",
+      "id": "C232"
+    },
+    {
+      "printed_page": "641",
+      "section": "Chapter XII, §90A",
+      "place": "Exercise 1, explicit sum",
+      "original": "$hat(n)_alpha$",
+      "corrected": "$hat(n)_alpha^(-1)$",
+      "reason": "The explicit sum must use the inverse diagonal matrix in the preceding matrix identity.",
+      "verified_by": "The exercise first states D=Z diag(n-hat) inverse transpose(conjugate(Phi)) C. For G=C_2, p=2 and x=1, Phi=(1), C=(2), D=(1,1) transposed and n-hat=2. The printed sum gives4 instead of1; the inverse factor gives1.",
+      "id": "C233"
+    },
+    {
+      "printed_page": "643",
+      "section": "Chapter XII, §90B",
+      "place": "Theorem (90.11), number of conjugacy orbits",
+      "original": "$v=m+1$",
+      "corrected": "$n=m+1$",
+      "reason": "Here n is the number of p-conjugacy orbits in the block; v is the size of one orbit.",
+      "verified_by": "The beginning of §90B defines n as the number of non-p-conjugate representatives, and (90.8) gives D⁰ exactly n rows. For G=C_5 and p=5 the sole block has m=1 and n=2; its trivial character has orbit size v=1 and the nontrivial characters have v=4. All degrees have valuation e−1=0, so neither orbit size satisfies the printed equality.",
+      "id": "C234"
+    },
+    {
+      "printed_page": "646",
+      "section": "Chapter XII, §90D",
+      "place": "Dimension bound for the radical",
+      "original": "$(N:K)$",
+      "corrected": "$(N:overline(K))$",
+      "reason": "The radical of the modular group algebra is a vector space over the residue field.",
+      "verified_by": "The same sentence defines N=rad(K-bar G). Here K has characteristic zero and K-bar has characteristic p, so the stated dimension must be over K-bar.",
+      "id": "C235"
+    },
+    {
+      "printed_page": "646",
+      "section": "Chapter XII, §90D",
+      "place": "Reference for further discussion of radical bounds",
+      "original": "see Wallace [2]",
+      "corrected": "see Wallace [1]",
+      "reason": "The bibliography has no Wallace item 2. Item 1 is the relevant discussion of bounds for the dimension of the radical.",
+      "verified_by": "The first page128 of Wallace, Note on the radical of a group algebra (1958), explicitly recalls the Brauer–Nesbitt upper bound before developing lower bounds. That actual publisher first-page image has been read. The inequality remains attributed to Brauer and Nesbitt [3], exactly as printed. This supplies a verified related reference without claiming to reconstruct the author’s intended missing item. The full1958 article was not inspected.",
+      "id": "C236"
+    },
+    {
+      "printed_page": "648",
+      "section": "Chapter XII, §91A",
+      "place": "Degrees of the principal indecomposable modules, p=2",
+      "original": "degrees 4 and 2, respectively",
+      "corrected": "degrees 4 and 4, respectively",
+      "reason": "The second principal indecomposable has dimension four.",
+      "verified_by": "The preceding decomposition matrix has four rows(1,0) and two rows(0,1), so its Cartan matrix is diag(4,2). The two simple dimensions are1 and2; multiplication gives projective dimensions4 and4. The displayed regular decomposition then has dimension4+2·4=12, the order of D_6.",
+      "id": "C237"
+    },
+    {
+      "printed_page": "648",
+      "section": "Chapter XII, §91A",
+      "place": "Normality of the defect group, p=2",
+      "original": "In both cases, the defect group is normal in G",
+      "corrected": "In the latter case, the defect group is normal in G",
+      "reason": "The Sylow two-subgroup in the first case is not normal.",
+      "verified_by": "In D_6 with a of order6 and b a reflection, P=⟨a³,b⟩ is a Sylow two-subgroup. Its conjugate contains a inverse b a=a⁴b, which is outside P. The latter defect group ⟨a³⟩ is central, so it is normal.",
+      "id": "C238"
+    },
+    {
+      "printed_page": "651",
+      "section": "Chapter XII, §92A",
+      "place": "Extremal case of the linear-group bound",
+      "original": "$G ≅ \"PSL\"(2,p)$",
+      "corrected": "$G slash C(G) ≅ \"PSL\"(2,p)$",
+      "reason": "The identified group is the quotient by the center.",
+      "verified_by": "Brauer, Über endliche lineare Gruppen von Primzahlgrad, Math. Ann.169(1967), Theorem(2C), explicitly identifies G/Z(G); the original pages73–75, including the hypotheses of(2B), were inspected. The faithful complex representation of degree2 of the binary icosahedral group SL(2,5) gives a counterexample to the printed identification of G itself: its order is120 and its center has order2, whereas PSL(2,5) has order60. SageMath10.9 independently verifies these orders and that its Sylow5 subgroup is not normal. These finite computations do not prove the general theorem. The cited1942 paper itself was not inspected. Brauer1967 uses Z(G) for the center; the book uses C(G). Primitivity in the extremal case follows by induction on degree: an imprimitivity kernel embeds faithfully into smaller constituent images, whose Sylow p-subgroups must be normal by the smaller-degree bound, forcing a normal Sylow p-subgroup in G. The determinant-one scalar lift has the same central quotient, a kernel of order n prime to p, and the same primitivity, so Theorem(2C) applies. This reduction was independently checked.",
+      "id": "C239"
+    },
+    {
+      "printed_page": "651",
+      "section": "Chapter XII, §92A",
+      "place": "Statement about two distinct prime divisors",
+      "original": "distict primes",
+      "corrected": "distinct primes",
+      "reason": "The adjective is misspelled.",
+      "verified_by": "The original sentence about the two prime divisors of the group order.",
+      "id": "C240"
+    },
+    {
+      "printed_page": "653",
+      "section": "Chapter XII, §92B",
+      "place": "Order of the exceptional Mathieu group",
+      "original": "Mathieu group of order 7912",
+      "corrected": "Mathieu group of order 7920",
+      "reason": "The exceptional group is M11, of order7920.",
+      "verified_by": "Its sharply four-transitive action on11 points gives11·10·9·8=7920. SageMath10.9 independently computes MathieuGroup(11).order()=7920. The centralizer GL(2,3) in the same discussion has order48, which does not divide the printed7912.",
+      "id": "C241"
+    },
+    {
+      "printed_page": "654",
+      "section": "Chapter XII, §92C",
+      "place": "Abelian-centralizer condition in Suzuki’s result",
+      "original": "the centralizer of every element is abelian",
+      "corrected": "the centralizer of every non-identity element is abelian",
+      "reason": "The identity must be excluded, since its centralizer is the whole group.",
+      "verified_by": "For a nonabelian group, C_G(1)=G is not abelian. Thus the printed condition has no nonabelian examples and even excludes the groups SL(2,2^a) that the next sentence says satisfy it. In SL(2,4), isomorphic to A_5, the centralizers of nonidentity elements are V_4, C_3 or C_5, all abelian. The following strengthened theorem explicitly says non-identity element; the same qualification is required here and is inherited by this condition in the next sentence.",
+      "id": "C242"
+    },
+    {
+      "printed_page": "656",
+      "section": "Bibliography",
+      "place": "Berman, item 12, final page",
+      "original": "Uspehi Mat. Nauk 16 (1961), 95–100.",
+      "corrected": "Uspehi Mat. Nauk 16 (1961), 95–99.",
+      "reason": "The journal archive and issue contents give the range 95–99.",
+      "verified_by": "Official Math-Net article rm6594 and volume16,issue2(98) contents: https://www.mathnet.ru/rus/rm6594 . The indexed complete original text also concludes on99. The direct PDF request returned403; this is bibliographic verification, not a claim of local native-page inspection.",
+      "id": "C243"
+    },
+    {
+      "printed_page": "659",
+      "section": "Bibliography",
+      "place": "Burnside, item 3, article title",
+      "original": "a group of linear substitution of finite order",
+      "corrected": "a group of linear substitutions of finite order (Second Paper)",
+      "reason": "The original article title has the plural substitutions and identifies this as the Second Paper.",
+      "verified_by": "Original first page1 and last9 in Proceedings of the London Mathematical Society, second series4; DOI https://doi.org/10.1112/plms/s2-4.1.1. The earlier first paper is in volume3,239–252. The citation year is retained because the bound-volume year alone does not establish individual fascicle dates.",
+      "id": "C244"
+    },
+    {
+      "printed_page": "660",
+      "section": "Bibliography",
+      "place": "Diederichsen, item 1",
+      "original": "14 (1938), 357–412",
+      "corrected": "13 (1939), 357–412",
+      "reason": "The publisher identifies the article in volume 13, with publication date December 1939.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF02940768",
+      "id": "C245"
+    },
+    {
+      "printed_page": "660",
+      "section": "Bibliography",
+      "place": "Eichler, item 2, title",
+      "original": "Über die Idealklassenzahl hyperkomplexer Zahlen",
+      "corrected": "Über die Idealklassenzahl hyperkomplexer Systeme",
+      "reason": "The original article title ends with Systeme.",
+      "verified_by": "Original article, first page 481, in the Göttingen journal copy, Mathematische Zeitschrift43,481–494; DOI https://doi.org/10.1007/BF01181104. The publisher title independently agrees.",
+      "id": "C246"
+    },
+    {
+      "printed_page": "661",
+      "section": "Bibliography",
+      "place": "Feit and Thompson, item 2",
+      "original": "Pacific J. Math. 4 (1961), 1257–1262",
+      "corrected": "Pacific J. Math. 11 (1961), 1257–1262",
+      "reason": "The article cover and issue contents give volume 11, number 4.",
+      "verified_by": "Publisher PDF: https://msp.org/pjm/1961/11-4/pjm-v11-n4-p09-s.pdf",
+      "id": "C247"
+    },
+    {
+      "printed_page": "661",
+      "section": "Bibliography",
+      "place": "Fitting, item 1, title",
+      "original": "und ihr Analogen bei nicht kommutativen Gruppen",
+      "corrected": "und ihr Analogon bei nicht kommutativen Gruppen",
+      "reason": "The original title has the singular noun Analogon.",
+      "verified_by": "Original article, first page 514, Göttingen copy of Mathematische Annalen107,514–542; DOI https://doi.org/10.1007/BF01448909. Only the verified title spelling is changed; the original citation year is retained pending issue-date evidence.",
+      "id": "C248"
+    },
+    {
+      "printed_page": "661",
+      "section": "Bibliography",
+      "place": "Feit, item 4, page range",
+      "original": "22–27",
+      "corrected": "22–28",
+      "reason": "The registered chapter and the National Academy of Sciences bibliography give pages 22–28.",
+      "verified_by": "DOI registry10.1090/pspum/001/0120282 matches Walter Feit, exact title and1959 proceedings. Leonard Scott and Ronald Solomon, Walter Feit, NAS Biographical Memoirs(2021), bibliography entry1959 and reference3 also give22–28: https://www.nasonline.org/wp-content/uploads/2024/06/feit-walter.pdf . This is bibliographic verification; the original article was not inspected.",
+      "id": "C249"
+    },
+    {
+      "printed_page": "662",
+      "section": "Bibliography",
+      "place": "Frobenius [1], article title",
+      "original": "Über Relationen zwischen den Characteren einer Gruppe und denen ihrer Untergruppen",
+      "corrected": "Über Relationen zwischen den Charakteren einer Gruppe und denen ihrer Untergruppen",
+      "reason": "The original title uses Charakteren with k.",
+      "verified_by": "Original offprint first page501, ETH-Bibliothek Rar1524, https://doi.org/10.3931/e-rara-18872. The article pagination501–515 and locator506 are retained.",
+      "id": "C250"
+    },
+    {
+      "printed_page": "664",
+      "section": "Bibliography",
+      "place": "Higman, item 8",
+      "original": "106–125",
+      "corrected": "107–125",
+      "reason": "The first article page is 107; the last is 125.",
+      "verified_by": "Publisher article: https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/on-representations-of-orders-over-dedekind-domains/F80EA71AE68A37E25906BEF16462FC0F",
+      "id": "C251"
+    },
+    {
+      "printed_page": "664",
+      "section": "Bibliography",
+      "place": "Hochschild, item 1, publication year",
+      "original": "Am. J. Math. 64 (1941), 677–694.",
+      "corrected": "Am. J. Math. 64 (1942), 677–694.",
+      "reason": "The article was published in 1942; 1941 is its received year.",
+      "verified_by": "Original Johns Hopkins/JSTOR copy has journal cover volume64(1942),677–694, title on677 and final694. The first-page footnote says Received May1,1941. DOI https://doi.org/10.2307/2371713 and the publisher volume contents agree.",
+      "id": "C252"
+    },
+    {
+      "printed_page": "664",
+      "section": "Bibliography",
+      "place": "Higman, item 7, page range",
+      "original": "255–258",
+      "corrected": "255–257",
+      "reason": "The author bibliography in the Michigan memorial article and the DOI registry agree on pages 255–257.",
+      "verified_by": "The Mathematics of Donald Gordon Higman, author publication list[H11], complete bibliography page23 visually read in the University of Michigan copy. DOI10.1307/mmj/1028998231 independently matches the title, author, journal6 and1959, pages255–257. This is bibliographic verification; the original1959 article was not inspected.",
+      "id": "C253"
+    },
+    {
+      "printed_page": "664",
+      "section": "Bibliography",
+      "place": "Heller and Reiner, item 3",
+      "original": "Indecomposable representations of cyclic groups",
+      "corrected": "On groups with finitely many indecomposable integral representations",
+      "reason": "The cited authors, journal, volume and pages identify a paper with a different title.",
+      "verified_by": "Original AMS article title on page210 and final page212; DOI https://doi.org/10.1090/S0002-9904-1962-10751-4. The separate Annals paper on cyclic groups remains item2.",
+      "id": "C254"
+    },
+    {
+      "printed_page": "665",
+      "section": "Bibliography",
+      "place": "Jacobson, item 2",
+      "original": "Lectures on abstract algebra II. Van Nostrand, New York, 1952.",
+      "corrected": "Lectures in abstract algebra II. Linear algebra. Van Nostrand, New York, 1953.",
+      "reason": "The title uses in rather than on, and the original publication year is 1953.",
+      "verified_by": "The publisher states “Originally published by Van Nostrand Publishing Company 1953”; the title and copyright page agree: https://link.springer.com/book/10.1007/978-1-4684-7053-6 and its front matter. The DOI of this later reprint is not substituted for a DOI of the cited Van Nostrand edition.",
+      "id": "C255"
+    },
+    {
+      "printed_page": "665",
+      "section": "Bibliography",
+      "place": "Ito, item 5, title and final page",
+      "original": "On a theorem of H. Blichfeldt. Nagoya Math. J. 5 (1953), 75–78.",
+      "corrected": "On a theorem of H. F. Blichfeldt. Nagoya Math. J. 5 (1953), 75–77.",
+      "reason": "The original title includes the second initial F., and the article ends on page 77.",
+      "verified_by": "Original publisher PDF, title page75 and final page77; DOI https://doi.org/10.1017/S0027763000015452. Cambridge volume5 table of contents independently confirms75–77.",
+      "id": "C256"
+    },
+    {
+      "printed_page": "666",
+      "section": "Bibliography",
+      "place": "Kawada, item 1",
+      "original": "6 (1951), 12–15",
+      "corrected": "6 (1955), 12–15",
+      "reason": "The publisher gives 1955 for this article.",
+      "verified_by": "https://www.ams.org/proc/1955-006-01/S0002-9939-1955-0067108-7/",
+      "id": "C257"
+    },
+    {
+      "printed_page": "667",
+      "section": "Bibliography",
+      "place": "Ledermann",
+      "original": "Ledermann, H.",
+      "corrected": "Ledermann, W.",
+      "reason": "The author of the cited textbook is Walter Ledermann.",
+      "verified_by": "CiNii catalog https://ci.nii.ac.jp/ncid/BA18900672 and https://mathshistory.st-andrews.ac.uk/Extras/Ledermann_notes/",
+      "id": "C258"
+    },
+    {
+      "printed_page": "667",
+      "section": "Bibliography",
+      "place": "Mann, item 1",
+      "original": "Über die Erzeugung von Gruppen durch Darstellungen von Untergruppen",
+      "corrected": "Über die Erzeugung von Darstellungen von Gruppen durch Darstellungen von Untergruppen",
+      "reason": "Words are omitted from the article title.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01792666",
+      "id": "C259"
+    },
+    {
+      "printed_page": "668",
+      "section": "Bibliography",
+      "place": "Maschke, item 1",
+      "original": "482–498",
+      "corrected": "492–498",
+      "reason": "The publisher gives the article range 492–498.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01444297",
+      "id": "C260"
+    },
+    {
+      "printed_page": "668",
+      "section": "Bibliography",
+      "place": "Nagao and Nakayama",
+      "original": "Nagao, H., Nakayama, H.",
+      "corrected": "Nagao, H., Nakayama, T.",
+      "reason": "The coauthor is Tadasi Nakayama.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01180248",
+      "id": "C261"
+    },
+    {
+      "printed_page": "669",
+      "section": "Bibliography",
+      "place": "Nesbitt and Scott, item 1",
+      "original": "Matrix algebras over an algebraically closed field. Ann. Math. 44 (1943), 147–160.",
+      "corrected": "Some remarks on algebras over an algebraically closed field. Ann. Math. 44 (1943), 534–553.",
+      "reason": "The title and pages were confused with the Scott article of 1942.",
+      "verified_by": "Publisher journal issue contents https://www.jstor.org/stable/i307214",
+      "id": "C262"
+    },
+    {
+      "printed_page": "669",
+      "section": "Bibliography",
+      "place": "Noether, item 2",
+      "original": "513–541",
+      "corrected": "514–541",
+      "reason": "The publisher gives the article range 514–541.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01474591",
+      "id": "C263"
+    },
+    {
+      "printed_page": "670",
+      "section": "Bibliography",
+      "place": "Pollard, item 1",
+      "original": "Theory of algebraic numbers. John Hopkins, Baltimore, 1950.",
+      "corrected": "The theory of algebraic numbers. Mathematical Association of America, Buffalo, 1950.",
+      "reason": "The first edition was issued by the Mathematical Association of America as Carus Mathematical Monograph 9. The publisher and place in the entry are incorrect.",
+      "verified_by": "CiNii catalog https://ci.nii.ac.jp/ncid/BA07644854",
+      "id": "C264"
+    },
+    {
+      "printed_page": "672",
+      "section": "Bibliography",
+      "place": "Schur, item 10",
+      "original": "6–10",
+      "corrected": "7–10",
+      "reason": "The publisher gives the article range 7–10.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01203151",
+      "id": "C265"
+    },
+    {
+      "printed_page": "672",
+      "section": "Bibliography",
+      "place": "Scott, item 1",
+      "original": "Matrix algebras over an algebraically closed field. Ann. Math. 43 (1942), 534–553.",
+      "corrected": "On matrix algebras over an algebraically closed field. Ann. Math. 43 (1942), 147–160.",
+      "reason": "The page range belongs to the Nesbitt–Scott article of 1943. The title also omits its initial word.",
+      "verified_by": "Publisher journal issue contents https://www.jstor.org/stable/i307209",
+      "id": "C266"
+    },
+    {
+      "printed_page": "673",
+      "section": "Bibliography",
+      "place": "Solomon, item 3",
+      "original": "97–115",
+      "corrected": "122–125",
+      "reason": "The publisher gives the article range 122–125.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF01195157",
+      "id": "C267"
+    },
+    {
+      "printed_page": "675",
+      "section": "Bibliography",
+      "place": "Wallace author heading",
+      "original": "Items 1, 3 and 4 follow the Walter entry without an author heading.",
+      "corrected": "Wallace, D. A. R. (items 1, 3 and 4).",
+      "reason": "These three papers are by D. A. R. Wallace. Their original item numbers are retained.",
+      "verified_by": "Publisher entries, including https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/note-on-the-radical-of-a-group-algebra/FF3F3DE06609E012FDF9CC2EB7BCA2AA",
+      "id": "C268"
+    },
+    {
+      "printed_page": "675",
+      "section": "Bibliography",
+      "place": "Wallace, item 1",
+      "original": "54 (1957), 128–130",
+      "corrected": "54 (1958), 128–130",
+      "reason": "The publisher gives 1958 for this article.",
+      "verified_by": "https://doi.org/10.1017/S0305004100033259",
+      "id": "C269"
+    },
+    {
+      "printed_page": "675",
+      "section": "Bibliography",
+      "place": "Wallace, item 3",
+      "original": "103–106",
+      "corrected": "103–108",
+      "reason": "The publisher gives the article range 103–108.",
+      "verified_by": "https://www.cambridge.org/core/journals/glasgow-mathematical-journal/article/group-algebras-with-central-radicals/E07027A9C7D036217E734AF9C484E44C",
+      "id": "C270"
+    },
+    {
+      "printed_page": "675",
+      "section": "Bibliography",
+      "place": "Wigner, item 1",
+      "original": "its applications",
+      "corrected": "its application",
+      "reason": "The title uses the singular form.",
+      "verified_by": "Publisher preview https://api.pageplace.de/preview/DT0400.9781483275765_A26552417/preview-9781483275765_A26552417.pdf",
+      "id": "C271"
+    },
+    {
+      "printed_page": "675",
+      "section": "Bibliography",
+      "place": "Witt, item 1",
+      "original": "1930",
+      "corrected": "1931",
+      "reason": "The publisher dates the cited article to 1931.",
+      "verified_by": "https://link.springer.com/article/10.1007/BF02941019",
+      "id": "C272"
+    },
+    {
+      "printed_page": "676",
+      "section": "Bibliography",
+      "place": "Zassenhaus, item 4",
+      "original": "The theory of groups. 2nd ed., Chelsea, New York, 1949.",
+      "corrected": "The theory of groups. 2nd ed., Dover Publications, Mineola, New York, 1999. Unabridged republication of the second edition, Chelsea, New York, 1958.",
+      "reason": "The bibliographical note identifies the second edition as 1958 and this reprint as 1999. The citation is given for the available unabridged reprint, whose relevant theorem and locator have been checked.",
+      "verified_by": "Publisher title page, bibliographical note and CIP; ISBN 0-486-40922-8; https://books.google.com/books?id=5TaoAAAAQBAJ",
+      "id": "C273"
+    },
+    {
+      "printed_page": "677",
+      "section": "Index",
+      "place": "Abelian group of ideal classes",
+      "original": "Abelian group of ideal classes, 112",
+      "corrected": "Abelian group of ideal classes, 126 (with the new pagination computed from its definition)",
+      "reason": "Page 112 defines the group of fractional ideals. Its quotient by the principal ideals, the ideal class group, is defined on page 126.",
+      "verified_by": "The group construction after (20.5) and the earlier fractional-ideal group following (18.13).",
+      "id": "C274"
+    },
+    {
+      "printed_page": "685",
+      "section": "Index",
+      "place": "Natural homomorphism",
+      "original": "Natural homorphism",
+      "corrected": "Natural homomorphism",
+      "reason": "A syllable is omitted. The main text uses the correct term.",
+      "verified_by": "The index entry and the definition on printed page 6.",
+      "id": "C275"
+    }
+  ]
+}

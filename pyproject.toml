@@ -1,0 +1,13 @@
+[project]
+name = "curtis-repr-0"
+version = "1.0.0"
+description = "Build and validate Curtis and Reiner, Representation Theory of Finite Groups and Associative Algebras (1962)"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "pypdf==6.14.2",
+    "PyMuPDF==1.27.2.3",
+    "Pillow==12.3.0",
+]
+
+[tool.uv]
+package = false

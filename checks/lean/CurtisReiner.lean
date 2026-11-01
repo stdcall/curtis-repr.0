@@ -1,0 +1,2 @@
+import CurtisReiner.Dihedral
+import CurtisReiner.CompletionDiagonal

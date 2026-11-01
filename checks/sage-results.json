@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-11-01",
+  "system": "SageMath 10.9",
+  "command": "sage -python checks/sage/linear-groups.py",
+  "script_sha256": "f84cc2e67fdd2ff5dea3e68fc7c2b4262792e2c8e9aef2b6e834f3c584d635f1",
+  "passages": [
+    "ss:groups-of-a-given-order",
+    "ss:characterizations-of-simple-groups"
+  ],
+  "parameters": [
+    "MathieuGroup(11)",
+    "GL(2,3)",
+    "SL(2,5)",
+    "PSL(2,5)"
+  ],
+  "results": [
+    "M11.order()=7920=11*10*9*8",
+    "GL(2,3).order()=48",
+    "7912 not divisible by 48; 7920 divisible by 48",
+    "SL(2,5).order()=120; center.order()=2; Sylow 5 not normal",
+    "faithful complex irreducible character degrees [2, 2, 4, 6]",
+    "PSL(2,5).order()=60"
+  ],
+  "limitations": "Exact finite examples and a counterexample to G≅PSL(2,p), not a proof of the general Brauer bound or classification."
+}

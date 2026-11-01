@@ -1,0 +1,114 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Curtis\u2013Reiner: PDF",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Curtis\u2013Reiner: prepare export",
+        "Curtis\u2013Reiner: export (Tinymist)",
+        "Curtis\u2013Reiner: validate PDF"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: prepare export",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "editor-prepare"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: export (Tinymist)",
+      "type": "typst",
+      "command": "export",
+      "export": {
+        "format": "pdf",
+        "inputPath": "${workspaceFolder}/content/main.typ",
+        "pdf.pdfTags": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: validate PDF",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "editor-finish"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: check",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: lint",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "lint"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: PDF without editorial notes",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "build-no-notes"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: corrections",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "corrections"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Curtis\u2013Reiner: format",
+      "type": "process",
+      "command": "just",
+      "args": [
+        "fmt"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

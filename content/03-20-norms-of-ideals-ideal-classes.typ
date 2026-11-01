@@ -1,0 +1,587 @@
+#import "main-defs.typ": *
+#import "statements.typ": *
+
+== Norms of Ideals; Ideal Classes <sec:norms-of-ideals-ideal-classes>
+
+We assume throughout this section that $R$ is the ring of all algebraic integers
+in an algebraic number field $K$. For $P$ a prime ideal in $R$, we let $N(P)$
+(_norm_ of $P$) denote the number of residue classes into which $R$ splits
+modulo $P$. Thus $N(P)$ is the index $[R: P]$ of the subgroup $P$ in the
+additive group $R$. We have seen that $P inter Z = p Z$ where $Z$ is the ring of
+rational integers and $p$ is a rational prime. The prime $p$ is in fact the
+unique rational prime contained in $P$. We then have
+$ p R subset P subset R $
+so that $N(P) = [R: P] <= [R: p R] = p^n$, where $n = (R: Z)$ is the number of
+elements in a $Z$-basis for $R$. Since $P$ is also a maximal ideal in $R$, the
+residue class ring $R slash P$ is a finite field with $N(P)$ elements. Further,
+$p(R slash P) = 0$ shows that $R slash P$ is a field of characteristic $p$.
+#idx("Norms of ideals")#idx("Ideals", "norm of")
+
+#definition[
+  Let $A$ be an ideal in $R$. The number of ele#source(136)ments in $R slash A$
+  is the _norm_ of $A$ and is denoted by $N(A)$.
+]<def:ideal-norm>
+
+#theorem[
+  If $A$, $B$ are integral ideals, then $N(A B) = N(A) N(B)$. Consequently,
+  $ N(P_1^(a_1) dots P_n^(a_n)) = {N(P_1)}^(a_1) dots {N(P_n)}^(a_n) $
+  where the ${P_i}$ are prime ideals, the ${a_i}$ non-negative integers.
+]<th:ideal-norm-multiplicative>
+
+#proof[
+  We give two separate proofs of this basic result.
+  #enum(
+    numbering: "(i)",
+    [We have $R supset B supset A B$, all regarded as additive groups. Therefore
+      [using Corollary~@cor:ideal-quotient-additive-isomorphism],
+      $
+        N(A B) = [R: A B] = [R: B][B: A B]
+        = [R: B][R: A] = N(B) N(A).
+      $],
+    [The second proof furnishes an insight into the structure of $R slash P^m$
+      where $P$ is prime. From Corollary~@cor:ideal-chinese-remainder-rings, we
+      see that $N(A B) = N(A) N(B)$ whenever $A + B = R$. To prove our theorem,
+      we need only show that, for $P$ a prime ideal and $m$ a positive integer,
+      we have $N(P^m) = {N(P)}^m$. We use induction on $m$. The result is clear
+      for $m = 1$; assume it holds for $m <= r - 1$. We shall prove then that it
+      holds for $m = r$.
+
+      Let $alpha_1, dots, alpha_s in R$ be a complete residue system mod $P$;
+      then $s = N(P)$, and $alpha_i ≢ alpha_j quad (mod P)$ for $i != j$. Let
+      $beta_1, dots, beta_t$ be a complete residue system mod $P^(r-1)$; by the
+      induction hypothesis, $t = {N(P)}^(r-1)$. Choose $rho in P^(r-1)$ such
+      that $rho in.not P^r$. Then the set of numbers
+      $ S = {alpha_i rho + beta_j: 1 <= i <= s, 1 <= j <= t} $
+      will be shown to form a complete residue system mod $P^r$, which will
+      imply the desired result.
+
+      First, we note that
+      $ alpha_i rho + beta_j ≡ alpha_k rho + beta_l quad (mod P^r) $
+      implies $beta_j ≡ beta_l quad (mod P^(r-1))$, and so $j = l$. Therefore
+      $rho(alpha_i - alpha_k) in P^r$, whence $(alpha_i - alpha_k) in P$, and so
+      $i = k$. This shows that no two distinct members of $S$ can be congruent
+      mod $P^r$.
+
+      On the other hand, let $xi$ be any element of $R$. We must show that
+      $xi ≡ alpha_i rho + beta_j quad (mod P^r)$ for some choice of $i$ and $j$.
+      Choose $j$ such that $xi ≡ beta_j quad (mod P^(r-1))$, and set
+      $lambda = xi - beta_j in P^(r-1)$. From @th:ideal-sum-intersection-factors
+      we have
+      $ P^r + rho R = P^(r-1), $
+      and therefore we can find $tau in P^r$ and $mu in R$ such that
+      $tau + rho mu = lambda$. Choose $i$ so that $mu ≡ alpha_i quad (mod P)$.
+      Then $lambda ≡ rho alpha_i quad (mod P^r)$, and so
+      $xi ≡ rho alpha_i + beta_j quad (mod P^r)$. This completes the proof.],
+  )
+]
+
+#source(137)We shall next obtain an expression for the norm of an ideal in terms
+of its conjugates and shall make the simplifying assumption that $K$ is normal
+over $Q$. If $G$ is the Galois group of $K$ over $Q$, then $G$ contains $n$
+elements ${sigma_1, dots, sigma_n}$ where $n = (K: Q)$. Setting
+$R = op("alg. int."){K}$, we see that each $sigma in G$ maps $R$ onto itself and
+carries each ideal $A$ in $R$ onto a _conjugate ideal_ $A^sigma$. Since $sigma$
+induces an isomorphism
+$ R slash A ≅ R^sigma slash A^sigma, $
+we deduce that
+$ N(A) = N(A^sigma), quad sigma in G. $<eq:conjugate-ideal-norm>
+#idx("Conjugate ideal")
+
+Now we may prove
+
+#theorem[
+  For $A$ an ideal in $R$ we have
+  $ product_(sigma in G) A^sigma = N(A) R. $
+]<th:ideal-conjugates-product>
+
+#proof[
+  By @cor:ideal-two-generators we may choose $alpha$ and $beta$ in $R$ so that
+  $A = R alpha + R beta$, and therefore
+  $ A^sigma = R alpha^sigma + R beta^sigma, quad sigma in G. $
+  Set $f(x) = alpha + beta x in R[x]$; by @def:polynomial-ideal-content the
+  content of $f(x)$ is the ideal $R alpha + R beta$ generated by the
+  coefficients of $f(x)$. Thus we have, for $sigma in G$,
+  $ "content of" f^sigma(x) = A^sigma. $
+  On the other hand, the product
+  $ product_(sigma in G) f^sigma(x) = F(x) $
+  lies in $Z[x]$; thus its content is of the form $a R$, where $a$ is the
+  positive rational integer which is the G.C.D. of the coefficients of $F(x)$.
+  By Theorem~@th:ideal-content-multiplicative we conclude that
+  $ product_(sigma in G) A^sigma = a R. $
+  Taking norms and using @eq:conjugate-ideal-norm, we obtain
+  $ N(A)^n = "number of elements in" R slash a R = a^n. $
+  This shows that $a = N(A)$ and completes the proof.
+]
+
+#definition[
+  Two fractional ideals $A$, $B$ are _equivalent_ if there exists $gamma in K$,
+  $gamma != 0$ such that $A = gamma B$.
+  #idx("Equivalent ideals")
+]<def:equivalent-ideals>
+
+#source(138)We see at once that this equivalence is reflexive, symmetric, and
+transitive, and so we may partition the set of fractional ideals into _ideal
+classes_ with respect to this equivalence relation. The ideal class of $A$ then
+contains all fractional ideals of the form $gamma A$, $gamma in K$,
+$gamma != 0$. We note that, if $A_i$ is equivalent to $B_i$ $(i = 1, 2)$, then
+$A_1 A_2$ is equivalent to $B_1 B_2$. We may therefore define multiplication of
+ideal classes by choosing as a representative of the product of two classes, the
+product of the representatives. With respect to this multiplication, the class
+containing $R$ is the identity element, and the class of $A^(-1)$ is the inverse
+of the class of $A$. Thus, the ideal classes form an abelian multiplicative
+group.#idx("Abelian group of ideal classes") The number of ideal classes is
+called the _class number_ of the field $K$ (or of the ring $R$). We shall now
+show that this class number is finite. This result does not hold for an
+arbitrary Dedekind domain, although it is valid for the special case of the
+integers in an algebraic number field. We shall actually prove a more general
+theorem that will be needed later, which includes this result as a special case.
+#idx("Ideal classes")#idx("Class number of a field")
+#idx("Field, class number of")
+
+Let $L$ be a skewfield of finite dimension over the rational field $Q$, say
+$(L: Q) = n$. Let $L_0$ be a subring of $L$ such that
+#enum(
+  numbering: "(i)",
+  [$L_0$ has a finite $Z$-basis,],
+  [$L_0$ contains a $Q$-basis for $L$.],
+)
+In that case, it is clear that $(L_0: Z) = (L: Q)$. An $L_0$-ideal shall mean a
+non-zero left $L_0$-submodule of $L$ which has a finite $Z$-basis. If $X$ is an
+$L_0$-ideal, then $Q X supset Q L_0 X = L X = L$, and so $X$ also contains a
+$Q$-basis of $L$, and $(X: Z) = n$. For any pair of $L_0$-ideals $X$, $Y$, there
+exists a positive integer $m in Z$ such that $m X subset Y$.
+
+Now let us say that two $L_0$-ideals $X$, $Y$ are in the _same class_ if
+$X = Y alpha$ for some non-zero $alpha in L$.
+
+#theorem[
+  The number of classes of $L_0$-ideals is finite. (In the special case where
+  $L$ is an algebraic number field and $L_0$ the ring of all algebraic integers
+  in $L$, this shows that the class number of $L$ is finite.)
+]<th:finite-ideal-class-number>
+
+#proof[
+  Since $L_0$ has a $Z$-basis of $n$ elements, we may choose
+  $u_1, dots, u_n in L_0$ such that
+  $ L_0 = Z u_1 ⊕ dots ⊕ Z u_n. $<eq:order-integral-basis>
+  For any $u in L_0$, we have
+  $
+    u_i u = sum_(j=1)^n rho_(i j) lr((u)) u_j,
+    quad rho_(i j) lr((u)) in Z.
+  $<eq:order-multiplication-matrix>
+  #source(139)Let $bold(R)(u) = (rho_(i j) lr((u)))$; we find at once that
+  $bold(R)(u v) = bold(R)(u) bold(R)(v)$, $u, v in L_0$. Now define the _norm_
+  of $u$ as#footnote(numbering: _ => "†")[
+    In this section we write $det A$ instead of $abs(A)$ for the determinant of
+    a matrix and $abs(x)$ for the absolute value of the rational number $x$.
+  ]
+  $ N(u) = det bold(R)(u). $
+  [When $L$ is an algebraic number field, this norm coincides with the usual
+  norm $N_(L slash Q)$; see §@ss:norm-algebraic-number at the end of this
+  section.] Then $N(u v) = N(u) N(v)$, and
+  $
+    N(alpha_1 u_1 + dots + alpha_n u_n)
+    = det(alpha_1 bold(R)(u_1) + dots + alpha_n bold(R)(u_n)),
+    quad alpha_i in Z.
+  $
+  On the other hand, let $X$ be an $L_0$-ideal contained in $L_0$, and define
+  $ N(X) = [L_0: X], $
+  the number of residue classes of $L_0$ modulo the additive subgroup $X$. Since
+  there exists a positive integer $q$ such that $q L_0 subset X$, we have
+  $ [L_0: X] <= [L_0: q L_0] = q^n, $
+  the latter equality holding because $(L_0: Z) = n$. Thus $N(X)$ is always
+  finite.
+
+  To complete the proof of Theorem~@th:finite-ideal-class-number, we shall need
+  several lemmas.
+  #idx("Norm")
+]
+
+#lemma[
+  For $u in L_0$, $u != 0$, we have $N(L_0 u) = abs(N(u))$.
+]<lem:principal-order-ideal-norm>
+
+#proof[
+  From @eq:order-integral-basis and @eq:order-multiplication-matrix, we have
+  $ L_0 = Z u_1 ⊕ dots ⊕ Z u_n, quad L_0 u = Z v_1 ⊕ dots ⊕ Z v_n $
+  where
+  $
+    vec(delim: "[", v_1, dots.v, v_n)
+    = bold(R)(u) vec(delim: "[", u_1, dots.v, u_n).
+  $
+  If $bold(P)$ and $bold(F)$ are unimodular matrices over $Z$, then, setting
+  $
+    vec(delim: "[", overline(u)_1, dots.v, overline(u)_n)
+    = bold(P)^(-1) vec(delim: "[", u_1, dots.v, u_n), quad
+    vec(delim: "[", overline(v)_1, dots.v, overline(v)_n)
+    = bold(F) vec(delim: "[", v_1, dots.v, v_n),
+  $
+  we have #source(140)$
+    L_0 = Z overline(u)_1 + dots + Z overline(u)_n, quad
+    L_0 u = Z overline(v)_1 + dots + Z overline(v)_n,
+  $
+  and
+  $
+    vec(delim: "[", overline(v)_1, dots.v, overline(v)_n)
+    = bold(F) bold(R)(u) bold(P)
+    vec(delim: "[", overline(u)_1, dots.v, overline(u)_n).
+  $
+  By Theorem~@th:matrix-invariant-factors, we may choose $bold(F)$ and $bold(P)$
+  so that $bold(F) bold(R)(u) bold(P) = op("diag"){m_1, dots,
+    m_n}$, $m_i in Z$. Then $abs(product_i m_i) = abs(det bold(R)(u))
+  = abs(N(u))$ and $overline(v)_i = m_i overline(u)_i$. Therefore
+  $
+    L_0 = Z overline(u)_1 ⊕ dots ⊕ Z overline(u)_n, quad
+    L_0 u = Z m_1 overline(u)_1 ⊕ dots ⊕ Z m_n overline(u)_n,
+  $
+  and so $L_0 slash L_0 u ≅ Z slash Z m_1 ∔ dots ∔ Z slash Z m_n$ (as
+  $Z$-modules). Since $[Z: Z m_i] = abs(m_i)$, this shows that
+  $ N(L_0 u) = (L_0: L_0 u) = product_i abs(m_i) = abs(N(u)). $
+]
+
+#lemma[
+  There exists a real positive constant $c$ (depending on $L$ and $L_0$) such
+  that for each $L_0$-ideal $X$ in $L_0$, there exists a non-zero $x in X$ for
+  which
+  $ abs(N(x)) <= c dot N(X). $<eq:small-norm-ideal-element>
+]<lem:bounded-norm-ideal-element>
+
+#proof[
+  Let $xi_1, dots, xi_n$ denote real variables. Then
+  $
+    det(xi_1 bold(R)(u_1) + dots + xi_n bold(R)(u_n))
+    = F(xi_1, dots, xi_n)
+  $
+  is a homogeneous polynomial of degree $n$ in the variables $xi_1, dots, xi_n$.
+  Hence there exists a positive real constant $c$ that depends on the matrices
+  ${bold(R)(u_i)}$ such that
+  $
+    abs(F(xi_1, dots, xi_n)) <= c dot a^n
+    quad "for" abs(xi_1) <= a, dots, abs(xi_n) <= a.
+  $
+  We shall show that this $c$ is the desired constant.
+
+  Let $X$ be an $L_0$-ideal contained in $L_0$. The set of elements
+  $ {b_1 u_1 + dots + b_n u_n, b_i in Z, 0 <= b_i <= {N(X)}^(1 slash n)} $
+  is a set of more than $N(X)$ distinct elements of $L_0$; hence two of them
+  must be congruent mod $X$. Their difference is a non-zero element $x in X$
+  such that
+  $
+    x = a_1 u_1 + dots + a_n u_n, quad a_i in Z,
+    abs(a_i) <= {N(X)}^(1 slash n).
+  $
+  Then #source(141)$
+    abs(N(x)) = abs(det(a_1 bold(R)(u_1) + dots + a_n bold(R)(u_n)))
+    = abs(F(a_1, dots, a_n)) <= c dot N(X),
+  $
+  and Lemma~@lem:bounded-norm-ideal-element is proved.
+]
+
+#lemma[
+  Corresponding to each $L_0$-ideal $X$, there exists an $L_0$-ideal $X'$ in the
+  same class as $X$ such that $X' supset L_0$ and $[X': L_0] <= c$.
+]<lem:bounded-index-class-representative>
+
+#proof[
+  For $m in Z$, $m != 0$, we observe that $X$ and $m X$ are in the same class.
+  Because $X$ has finite $Z$-rank, we may choose $m$ so that $m X subset L_0$.
+  For the remainder of the proof we may therefore assume that $X$ is an
+  $L_0$-ideal in $L_0$. Using Lemma~@lem:bounded-norm-ideal-element, we may find
+  a non-zero $x in X$ such that $abs(N(x)) <= c N(X)$. Setting $X' = X x^(-1)$,
+  we see that $X'$ is an $L_0$-ideal in the same class as $X$. Further $x in X$
+  implies $L_0 x subset X$, or $L_0 subset X x^(-1)$. Finally, by
+  @lem:principal-order-ideal-norm we have
+  $
+    [X': L_0] = [X x^(-1): L_0] = [X: L_0 x]
+    = [L_0: L_0 x] slash [L_0: X] = abs(N(x)) slash N(X) <= c.
+  $
+  [The second equality holds because if $y_1, y_2 in X$, then
+  $y_1 x^(-1) ≡ y_2 x^(-1) (mod L_0)$ if and only if $y_1 ≡ y_2 (mod L_0 x)$.]
+]
+
+We are now ready to complete the proof of Theorem~@th:finite-ideal-class-number.
+We have shown the existence of a positive constant $c$ (which depends on $L$ and
+$L_0$) such that every ideal class contains an ideal $X'$ for which
+$X' supset L_0$ and $[X': L_0] <= c$. If we show that there are only a finite
+number of $L_0$-ideals $X'$ which contain $L_0$ and for which $[X': L_0] <= c$,
+the theorem will be proved. We see that $[X': L_0]$ can assume only a finite
+number of values, namely, those positive integers which are less than or equal
+to $c$. Let $m$ be such a positive integer, and suppose $[X': L_0] = m$. Then
+$ m L_0 subset m X' subset L_0, $
+so $m X'$ is a subgroup of $L_0$ which contains $m L_0$. The subgroups of $L_0$
+which contain $m L_0$ are in one-to-one correspondence with the subgroups of
+$L_0 slash m L_0$. However, $[L_0: m L_0] = m^n$, and therefore there are only a
+finite number of possible groups $m X'$. Each $m X'$ determines $X'$ uniquely
+since all modules are $Z$-torsion-free. Thus there are only finitely many
+possibilities for $X'$. This completes the proof of
+@th:finite-ideal-class-number.
+
+For our later discussion, we shall require some additional results from
+algebraic number theory, which we collect in three addenda to this section.
+
+=== A further result on ideal classes <ss:further-ideal-classes>
+
+#source(142)Let $R$ be the ring of all algebraic integers in an algebraic number
+field $K$, and let $R'$ be the ring of all algebraic integers in a finite
+extension $K'$ of $K$. Every $R$-ideal $A$ in $K$ determines an $R'$-ideal $A'$
+in $K'$ defined by
+$ A' = {sum xi_i a_i: xi_i in R', a_i in A}. $
+Thus $A'$ consists of all $R'$-linear combinations of the elements of $A$; we
+shall therefore write $A' = R' A$. It is easily verified that $A'$ is indeed an
+$R'$-ideal in $K'$.
+
+If $A$ is a principal ideal, so is $A'$. For if $A = a R$, $a in K$, then
+$A' = A R' = a R'$. However, it may happen that $A'$ is principal even though
+$A$ is not. Furthermore, if $A$, $B$ are $R$-ideals in $K$, then
+$ (A + B)' = A' + B', quad (A B)' = A' B'. $
+
+#lemma[
+  For each $R$-ideal $A$ in $K$ we have $R' A inter K = A$. Consequently,
+  distinct ideals in $K$ induce distinct ideals in $K'$.
+]<lem:extended-ideal-contraction>
+
+#proof[
+  Suppose that there are $N$ isomorphisms of $K'$ into extensions of $K$ which
+  leave each element of $K$ fixed, and let the images of an element $xi in K'$
+  under these isomorphisms be denoted by $xi^((1)), dots, xi^((N))$ (where
+  $xi^((1)) = xi$). Of course $N$ is finite. Now let $b in R' A inter K$; we may
+  write
+  $ b = xi_1 a_1 + dots + xi_n a_n, quad xi_i in R', a_i in A, $
+  and so
+  $
+    b = b^((j)) = xi_1^((j)) a_1 + dots + xi_n^((j)) a_n,
+    quad 1 <= j <= N.
+  $
+  Therefore
+  $ b^N = product_(j=1)^N (xi_1^((j)) a_1 + dots + xi_n^((j)) a_n). $
+  After the multiplications on the right-hand side have been performed, the
+  coefficient of any term $a_(i_1) dots a_(i_N)$ is unchanged by all the
+  $K$-isomorphisms of $K'$ and hence lies in $K$. On the other hand, each such
+  coefficient is a polynomial with rational integral coefficients in the
+  ${xi_i^((j))}$, hence is an algebraic integer. Therefore, each such
+  coefficient lies in $R$, which shows that $b^N in A^N$. Therefore
+  $A^N supset b^N R$, whence $A supset b R$, and so $b in A$. This completes the
+  proof.
+]
+
+We are now ready to prove the main result of §@ss:further-ideal-classes.
+
+#theorem[
+  Let $h$ be the class number of $R$. Then there #source(143)exists an extension
+  field $K'$ of $K$ such that $(K': K) <= h$ and such that all $R'$-ideals of
+  $K'$ which are induced by $R$-ideals of $K$ are principal; that is, for every
+  $R$-ideal $A$ in $K$, there exists an element $alpha in K'$ such that
+  $R' A = R' alpha$.
+]<th:principalizing-finite-extension>
+
+#proof[
+  The classes of ideals in $K$ form an abelian multiplicative group of order
+  $h$. We may write this group as a direct product of cyclic subgroups
+  $S_1, dots, S_r$, say, where $S_i$ is of order $n_i$. For each $i$,
+  $1 <= i <= r$, we may choose an $R$-ideal $A_i$ in $K$ whose ideal class
+  generates $S_i$. Then $h = n_1 dots n_r$, and every non-zero $R$-ideal $A$ in
+  $K$ is expressible as
+  $
+    A = b dot A_1^(m_1) dots A_r^(m_r),
+    quad 0 <= m_i <= n_i - 1, b in K.
+  $<eq:ideal-class-generators>
+  Now we have $A_i^(n_i) = a_i R$, $a_i in K$, $i = 1, dots, r$. For each $i$,
+  adjoin to $K$ one value of $root(n_i, a_i)$, say $alpha_i$, and let
+  $K' = K(alpha_1, dots, alpha_r)$. Clearly $(K': K) <= n_1 dots n_r = h$.
+  Furthermore, we have $A_i^(n_i) = alpha_i^(n_i) R$, so
+  $ (A_i R')^(n_i) = (alpha_i R')^(n_i), $
+  whence $A_i R' = alpha_i R'$, $1 <= i <= r$. Using @eq:ideal-class-generators
+  we then obtain
+  $ A R' = b alpha_1^(m_1) dots alpha_r^(m_r) R', $
+  which proves the result.
+]
+
+=== On the norm of an algebraic number <ss:norm-algebraic-number>
+
+In the proof of Theorem~@th:finite-ideal-class-number, we defined the norm of an
+algebraic number as follows: Let $K$ be an algebraic number field with
+$(K: Q) = n$, and let
+$ K = Q u_1 ⊕ dots ⊕ Q u_n $
+where ${u_1, dots, u_n}$ forms a $Z$-basis for the ring
+$R = op("alg. int."){K}$. Let $u in K$; for each $i$, $1 <= i <= n$, there exist
+$rho_(i j) lr((u)) in Q$ such that
+$ u_i u = sum_(j=1)^n rho_(i j) lr((u)) u_j. $
+Letting $bold(R)(u)$ be the matrix ${rho_(i j) lr((u))}$, we defined the _norm_
+of $u$ by
+$ N(u) = det bold(R)(u) $
+and proved that $N(u v) = N(u) N(v)$. Since $N(1) = 1$, it follows that $u != 0$
+implies $N(u) != 0$. Further, if $u in R$, each $rho_(i j) lr((u)) in Z$, and
+hence $N(u) in Z$. Thus the norm of a non-zero algebraic integer is a non-zero
+rational integer. We may further remark that $N(u)$ is independent of the choice
+of $Z$-basis of $R$. Indeed, had we used in place of #source(
+  144,
+)${u_1, dots, u_n}$ any $Q$-basis of $K$, the matrix $bold(R)(u)$ would have
+been replaced by $bold(T)^(-1) bold(R)(u) bold(T)$ for some $bold(T)$, and we
+have $det bold(T)^(-1) bold(R)(u) bold(T) = det bold(R)(u)$. #idx(
+  "Algebraic number, norm of",
+)#idx("Norm of an algebraic number")
+
+It is the purpose of §@ss:norm-algebraic-number to show that $N(u)$ may be
+expressed as a product of conjugates of $u$. Choose $alpha in K$ such that
+$K = Q(alpha)$, where $op("Irr")(alpha, Q)$ has degree $n$. Then any $u in K$ is
+uniquely expressible as
+$ u = sum_(j=0)^(n-1) b_j alpha^j, quad b_j in Q. $
+Let $L$ be the splitting field of $op("Irr")(alpha, Q)$ over $Q$, and let
+$alpha_1 (= alpha), alpha_2, dots, alpha_n$ be the zeros of
+$op("Irr")(alpha, Q)$ in $L$. The map $alpha -> alpha_i$ induces a
+$Q$-isomorphism of $K$ onto $Q(alpha_i)$. These $n$ maps $alpha -> alpha_i$
+$(1 <= i <= n)$ give all possible isomorphisms of $K$ onto subfields of $L$. Set
+$ u_i = sum_(j=0)^(n-1) b_j (alpha_i)^j, quad 1 <= i <= n, $
+and call $u_1, dots, u_n$ the _conjugates_ of $u$ (in $L$). Obviously,
+$op("Irr")(u, Q) = op("Irr")(u_i, Q)$ for each $i$.
+
+We now prove that
+$ N(u) = u_1 dots u_n. $
+Let $X$ denote an indeterminate over $Q$, and set
+$ op("Irr")(u, Q) = f(X) = X^m + c_1 X^(m-1) + dots + c_m. $
+Since $Q(u)$ is a subfield of $Q(alpha)$, we may write $n = m r$ for some
+$r in Z$. We then have
+$ product_(i=1)^n (X - u_i) = {f(X)}^r, $
+since the left-hand side is unchanged by all isomorphisms $alpha -> alpha_i$ and
+hence lies in $Q[X]$. Therefore
+$ (-1)^n u_1 dots u_n = c_m^r, $
+and so we need show only that $N(u) = (-1)^n c_m^r$.
+
+Now we have
+$ (K: Q(u)) = r, quad (Q(u): Q) = m. $
+Let ${xi_1, dots, xi_r}$ be a $Q(u)$-basis for $K$. Then
+$ {xi_i u^j: 1 <= i <= r, 0 <= j <= m - 1} $
+is a $Q$-basis for $K$. Let us compute $N(u)$ by using this basis. We note that
+#source(145)$
+  (xi_i u^j) u = xi_i u^(j+1),
+  quad 1 <= i <= r, 0 <= j <= m - 2,
+$
+$
+  (xi_i u^(m-1)) u = xi_i (-c_1 u^(m-1) - dots - c_m),
+  quad 1 <= i <= r.
+$
+Therefore
+$
+  N(u) = abs(
+    mat(
+      delim: #none,
+      0, 1, 0, dots, 0;
+      0, 0, 1, dots, 0;
+      dot, dot, dot, dots, dot;
+      -c_m, -c_(m-1), -c_(m-2), dots, -c_1;
+    )
+  )^r = {(-1)^m c_m}^r = (-1)^n c_m^r,
+$
+which establishes the formula $N(u) = u_1 dots u_n$.
+
+=== Extensions of ideals <ss:extensions-of-ideals>
+
+Let $K subset K'$ be any pair of algebraic number fields which are normal over
+$Q$, and set $R = op("alg. int."){K}$, $R' = op("alg. int."){K'}$. If $A$ is any
+non-zero ideal in $R$, we have seen in Theorem~@th:ideal-conjugates-product that
+$ N(A) R = product_(sigma in G) A^sigma $
+where $G$ is the Galois group of $K$ over $Q$. We now consider the ideal $A R'$
+of $R'$; its conjugates over $Q$ are precisely
+$ {A^sigma R': sigma in G}, $
+each occurring with multiplicity $m = (K': K)$. Therefore
+$
+  N(A R') dot R' = {product_(sigma in G) A^sigma R'}^m
+  = N(A)^m dot R',
+$
+which implies that
+$ N(A R') = {N(A)}^m. $<eq:extended-ideal-norm>
+(As we shall see in Exercise~@exc:extension-norm-without-normality, this result
+holds even without the hypothesis that $K$ and $K'$ are normal over $Q$.) #idx(
+  "Extension",
+  "of an ideal",
+)#idx("Ideals", "extensions of")
+
+Now let $P$ be any prime ideal of $R$, and let
+$ P R' = product_(i=1)^t P'_i^(e_i) $<eq:extended-prime-factorization>
+be the factorization of $P R'$ into powers of distinct prime ideals ${P'_i}$ of
+$R'$. For each $i$, we have $P subset P'_i$, and so we may embed the residue
+class field $R slash P$ in the residue class field $R' slash P'_i$. Define
+$ f_i = (R' slash P'_i: R slash P). $
+#source(146)Since $R slash P$ has $N(P)$ elements, it follows at once that
+$R' slash P'_i$ has $N(P)^(f_i)$ elements; that is,
+$ N(P'_i) = {N(P)}^(f_i), quad 1 <= i <= t. $
+Taking norms in @eq:extended-prime-factorization and using
+@eq:extended-ideal-norm, we obtain
+$
+  N(P)^m = N(P R') = product_i N(P'_i)^(e_i)
+  = N(P)^(sum_i e_i f_i).
+$
+This yields the important equality
+$ sum_(i=1)^t e_i f_i = (K': K). $<eq:ramification-residue-degree-sum>
+A simple consequence of this fact, which we shall need in the following section,
+is
+
+#claim[
+  Let $alpha in R$ be such that $nu_P lr((alpha)) = 1$, and suppose that
+  $ alpha = beta^s gamma, quad beta, gamma in R', $
+  where $gamma$ is a unit in $R'$. Then $(K': K) >= s$.
+]<prop:ramification-power-degree-bound>
+
+#proof[
+  From $nu_P lr((alpha)) = 1$ we conclude [using the notation of
+  @eq:extended-prime-factorization] that
+  $ nu_(P'_1) lr((alpha)) = e_1. $
+  But
+  $ nu_(P'_1) lr((alpha)) = s dot nu_(P'_1) lr((beta)), $
+  and thus
+  $ s <= e_1 <= (K': K). $
+  This completes the proof.
+]
+
+#heading(level: 3, numbering: none, outlined: false)[Exercises]
+
+#exercise[
+  Which ideals have norm 1?
+]<exc:ideals-norm-one>
+
+#exercise[
+  Prove that an ideal whose norm is prime is a prime ideal. Is the converse
+  true?
+]<exc:prime-ideal-norm>
+
+#exercise[
+  Let $K = Q(i)$, $R = Z ⊕ Z i$. Show that $R$ is the ring of all algebraic
+  integers in $K$. Prove that $R$ is a Euclidean ring and hence has class
+  number 1. Find $N(a + b i)$ for $a, b in Z$. Show that $(1 + i) R$,
+  $(2 + i) R$, and $3 R$ are prime ideals but $(3 + i) R$ and $(5 + i) R$ are
+  not. What are the characteristics of the fields $R slash (1 + i) R$,
+  $R slash (2 + i) R$, $R slash 3 R$?
+]<exc:gaussian-integer-norms>
+
+#exercise[
+  Let $R$ be the ring of algebraic integers in an algebraic number field $K$,
+  and let $theta: K -> K_1$ be a $Q$-isomorphism of $K$ onto $K_1$. Let
+  $theta(R) = R_1$. Show #source(147)that $R_1$ is the ring of all algebraic
+  integers in $K_1$. Prove that $theta$ carries prime ideals into prime ideals
+  and preserves sums, products, and norms of ideals.
+]<exc:field-isomorphism-ideals>
+
+#exercise[
+  Let $K$ be a normal extension of $Q$, $(K: Q) = h$. For each $alpha in K$, let
+  $overline(alpha)$ denote the complex conjugate of $alpha$, and set
+  $R = op("alg. int."){K}$. For $alpha in K$, let
+  $alpha_1 (= alpha), alpha_2, dots, alpha_h$ be its conjugates over $Q$. Prove
+  that if $alpha in R$, $alpha != 0$, then
+  $ sum_(i=1)^h alpha_i overline(alpha)_i >= h. $
+  #hint[@exc:conjugate-absolute-squares-bound][
+    If $alpha != 0$, $alpha in R$, then
+    $abs(N(alpha)) = abs(alpha_1 dots alpha_h) >= 1$. In addition,
+    $abs(overline(alpha)_1 dots overline(alpha)_h) >= 1$, so that
+    $ 1 <= product_(i=1)^h (alpha_i overline(alpha)_i), $
+    But $alpha_1 overline(alpha)_1, dots, alpha_h overline(alpha)_h$ are a set
+    of positive real numbers, and so their geometric mean is less than or equal
+    to their arithmetic mean:
+    $
+      {product_(i=1)^h alpha_i overline(alpha)_i}^(1 slash h)
+      <= (sum_(i=1)^h alpha_i overline(alpha)_i) slash h.
+    $
+    Combining this with the previous inequality, the desired result follows at
+    once. (A special case of this theorem is due to Burnside
+    [@bib:Burnside1904]: this simple proof was furnished us by P. T. Bateman.)
+  ]<hint:conjugate-absolute-squares-bound>
+]<exc:conjugate-absolute-squares-bound>

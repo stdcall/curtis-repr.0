@@ -1,0 +1,39 @@
+{
+  "max_line_length": 80,
+  "chapter_files": "content/[0-9]{2}-[a-z0-9-]+\\.typ",
+  "cited_helpers": [
+    "bib-item"
+  ],
+  "literal_references": {
+    "content/05-32-simple-applications-of-the-orthogonality-relations.typ": {
+      "§20 of van der": "Section 20 of van der Waerden's Gruppen von linearen Transformationen, not a section of this book."
+    },
+    "content/05-33-central-idempotents.typ": {
+      "Example 3, p.318": "Example 3 on page 318 of Burnside's Theory of Groups of Finite Order, second edition."
+    },
+    "content/06-41-applications.typ": {
+      "Th. 9.1.1": "Theorem 9.1.1 of Marshall Hall's Theory of Groups, not a result of this book."
+    },
+    "content/07-47-applications-representations-of-metacyclic-groups.typ": {
+      "§9.4": "Section 9.4 of Marshall Hall's Theory of Groups, cited in the same sentence."
+    },
+    "content/07-52-applications.typ": {
+      "Theorem (9.4.3)": "Theorem 9.4.3 of Marshall Hall's Theory of Groups, cited in both passages."
+    },
+    "content/10-69-separable-extensions-of-the-base-field.typ": {
+      "Corollary to Theorem 22": "Corollary to Theorem 22 on page 95 of Zariski and Samuel's Commutative Algebra I, cited in the preceding sentence."
+    },
+    "content/12-84-orthogonality-relations.typ": {
+      "[@bib:Brauer1941e], §25": "Section 25 of the cited paper by Brauer and Nesbitt, not a section of this book."
+    },
+    "content/12-90-miscellaneous-topics.typ": {
+      "[@bib:Brauer1956, II, Theorem 6A]": "Theorem 6A in part II of the cited Brauer paper.",
+      "[@bib:Brauer1942, Theorem 8]": "Theorem 8 of the cited Brauer paper."
+    },
+    "content/12-92-literature-on-applications-to-group-theory.typ": {
+      "([@bib:Brauer1941d], §9)": "Section 9 of the cited Brauer paper.",
+      "([@bib:Suzuki1955], §4)": "Section 4 of the cited Suzuki paper."
+    }
+  },
+  "local_markup": {}
+}

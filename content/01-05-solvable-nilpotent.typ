@@ -1,0 +1,216 @@
+#import "main-defs.typ": *
+#import "statements.typ": *
+
+== Solvable and Nilpotent Groups <sec:solvable-nilpotent>
+
+#source(26)
+For no other general class of groups do we have structure theorems as definitive
+as those just stated for commutative groups. There are nevertheless important
+classes of groups more general than the commutative ones, about which our
+knowledge is more penetrating than in the general case.
+
+We begin with
+
+#definition[
+  A _normal series_#idx(
+    "Normal series",
+    target: [@def:normal-series-solvability],
+  ) for a group $G$ is a chain of subgroups
+
+  $ G = G_1 supset G_2 supset dots.c supset G_r = {1} $<eq:normal-series>
+
+  in which $G_(i+1) △ G_i$, $1 <= i <= r - 1$. The _factors of the normal
+  series_#idx(
+    "Normal series",
+    "factors of",
+    target: [@def:normal-series-solvability],
+  ) #idx(
+    "Factors of the normal series",
+    target: [@def:normal-series-solvability],
+  ) are the factor groups $G_1 slash G_2, dots.c, G_(r-1) slash G_r$. We say
+  that $G$ is _solvable_#idx(
+    "Solvable groups",
+    target: [@def:normal-series-solvability],
+  ) if $G$ has a normal series in which all of the factor groups are abelian.
+]<def:normal-series-solvability>
+
+Some basic properties of solvable groups are given in the following, which we
+state without proof:
+
+#theorem[
+  #enum(
+    numbering: "(i)",
+    [Subgroups of solvable groups are solvable.],
+    [Homomorphic images of solvable groups are solvable.],
+    [If $H △ G$ is such that both $H$ and $G slash H$ are solvable, then $G$ is
+      also solvable.],
+  )
+]<th:solvability-properties>
+
+For example, the alternating group $A_n$ is not solvable when $n >= 5$. On the
+other hand, every abelian group is solvable. Let us show, by induction on the
+order of $G$, that every $p$-group $G$ is solvable. By @th:p-group-center, the
+center $C(G)$ of $G$ is non-trivial. If $C(G) = G$, then $G$ is abelian and
+hence solvable. If not, then $C(G)$ and $G slash C(G)$ are $p$-groups of orders
+less than $[G: 1]$ and so are solvable by the induction hypothesis. From (iii)
+of Theorem @th:solvability-properties, we conclude that $G$ is also solvable.
+
+Burnside proved that if $[G: 1] = p^alpha q^beta$, where $p$ and $q$ are primes,
+then $G$ is solvable. In Chapter @ch:group-characters we shall give a fairly
+simple proof of this based on the theory of group characters. A purely
+group-theoretical, but more complicated, proof has recently been found by
+Thompson for the case where $p$ and $q$ are both odd.
+
+Let $H △ G$; we call $H$ a _maximal normal subgroup_ of $G$ if $H$ is a proper
+subgroup of $G$ not properly contained in any proper normal subgroup of $G$. A
+_composition series_#idx("Composition series") for $G$ is a series
+@eq:normal-series in which for $1 <= i <= r - 1$, $G_(i+1)$ is a maximal normal
+subgroup of $G_i$. If $G$ is a finite group, it is well known that every normal
+series without
+#source(27)
+repetitions can be “refined” into a composition series by inserting additional
+groups at strategic places. The factors of a composition series are called the
+_composition factors_#idx("Composition factors") of $G$. Of basic importance is
+
+#theorem(title: [Jordan–Hölder Theorem])[
+  #idx("Jordan–Hölder theorem", target: [@th:jordan-holder])
+  Any two composition series of a finite group $G$ have the same length, and the
+  composition factors obtained from the two series are the same (up to order of
+  occurrence and isomorphism).
+]<th:jordan-holder>
+
+This permits us to speak of the composition factors of $G$ in an unambiguous
+manner. In particular, we find that a finite group $G$ is solvable if and only
+if the composition factors of $G$ are cyclic of prime order.
+
+Before going into a further discussion of $p$-groups, we shall introduce some
+additional concepts.
+
+#definition[
+  The _(ascending) central series_#idx(
+    "Ascending central series",
+    target: [@def:ascending-central-series],
+  ) #idx(
+    "Central series",
+    "ascending",
+    target: [@def:ascending-central-series],
+  ) of a finite group $G$ is the sequence of subgroups
+
+  $ {1} = Z_0 subset Z_1 subset Z_2 subset dots.c $
+
+  where $Z_(i+1)$ is the uniquely determined normal subgroup of $G$ such that
+  $Z_(i+1) slash Z_i$ is the center of $G slash Z_i$. We call $G$
+  _nilpotent_#idx("Nilpotent groups", target: [@def:ascending-central-series])
+  if $G = Z_n$ for some $n$.
+]<def:ascending-central-series>
+
+It follows at once from @th:p-group-center that
+
+#claim[
+  Every $p$-group is nilpotent.
+]<prop:p-groups-nilpotent>
+
+The suspicion that solvability and nilpotency are not independent concepts is
+not unfounded. The link between the two is the important notion of commutator
+groups.
+
+If $x$ and $y$ are elements of a group $G$, their _commutator_ $[x, y]$ is
+defined by
+
+$ [x, y] = x y x^(-1) y^(-1). $
+
+It measures the extent to which $x y$ differs from $y x$; in fact,
+
+$ x y = [x, y] y x. $<eq:commutator-switch>
+
+#definition[
+  The subgroup of $G$ generated by all commutators $[x, y]$, $x, y in G$, is
+  called the _commutator subgroup_#idx(
+    "Commutator subgroup",
+    target: [@def:commutator-subgroup],
+  ) of $G$ and is denoted by $[G, G]$.
+]<def:commutator-subgroup>
+
+If $eta$ is any endomorphism of $G$, then
+
+$ eta [x, y] = [eta x, eta y]. $
+
+In particular, each inner automorphism of $G$ maps commutators onto
+#source(28)
+commutators, and therefore $[G, G] △ G$. The _factor commutator group_
+#idx("Factor commutator group")
+of $G$ is defined as $G slash [G, G]$; in view of @eq:commutator-switch, this
+factor commutator group is abelian. Conversely, it also follows from
+@eq:commutator-switch that, if $H △ G$ is such that $G slash H$ is abelian, then
+$H supset [G, G]$.
+
+#definition[
+  Let $G' = [G, G]$, $G'' = [G', G']$, and so on. The sequence
+
+  $ G supset G' supset G'' supset dots.c $
+
+  is called the _derived series_#idx(
+    "Derived series",
+    target: [@def:derived-series],
+  ) of $G$.
+]<def:derived-series>
+
+#theorem[
+  A group $G$ is solvable if and only if $G^((n)) = {1}$ for some $n$.
+]<th:derived-series-solvability>
+
+#proof[
+  If $G^((n)) = {1}$, then
+
+  $ G supset G' supset G'' supset dots.c supset G^((n)) = {1} $
+
+  is a normal series for $G$ with abelian factors, and so $G$ is solvable.
+  Conversely, let $G$ be solvable, and let
+
+  $ G = G_1 supset G_2 supset dots.c supset G_r = {1} $
+
+  be a normal series with abelian factors. A simple induction argument
+  establishes that $G^((i)) subset G_(i+1)$ for each $i$, whence
+  $G^((r-1)) = {1}$.
+]
+
+#theorem[
+  Every nilpotent group is solvable.
+]<th:nilpotent-solvable>
+
+#proof[
+  Let $G$ be nilpotent, and let
+
+  $ {1} = Z_0 subset Z_1 subset dots.c subset Z_n = G $
+
+  be a central series terminating in $G$. Since $Z_n slash Z_(n-1)$ is the
+  center of $G slash Z_(n-1)$, it follows that $G slash Z_(n-1)$ is abelian and
+  $G' subset Z_(n-1)$. An induction argument yields $G^((i)) subset Z_(n-i)$ for
+  each $i$, and hence $G^((n)) = {1}$. From @th:derived-series-solvability, it
+  follows that $G$ is solvable.
+]
+
+The converse of the above theorem is false. For example, the symmetric group
+$S_3$ is solvable, but its central series never reaches past the subgroup ${1}$.
+This example also shows that the analogue of (iii) of Theorem
+@th:solvability-properties is false for nilpotent groups. Specifically, if
+$H △ G$ is such that $H$ and $G slash H$ are both nilpotent, it is false, in
+general, to conclude that $G$ is nilpotent. However, it is true that subgroups
+and factor groups of nilpotent groups are nilpotent, though we shall not prove
+these facts here.
+
+#heading(level: 3, numbering: none, outlined: false)[Exercises]
+
+#exercise[
+  If $A, B$ are normal subgroups of a finite group $G$ such that $[A: 1]$ and
+  #source(29)
+  $[B: 1]$ are relatively prime, show that $A inter B = {1}$. If $a in A$ and
+  $b in B$, prove that $a b a^(-1) b^(-1) in A inter B$ and hence that
+  $a b = b a$, $a in A$, $b in B$. Consequently $A B ≅ A times B$.
+]<exc:coprime-normal-product>
+
+#exercise[
+  Let $H$ be a normal subgroup of a finite group $G$. The set of composition
+  factors of $G$ is the union of the set of composition factors of $H$ with that
+  of $G slash H$.
+]<exc:composition-factors-extension>
